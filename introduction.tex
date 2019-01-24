@@ -1,0 +1,212 @@
+%
+%  created  introduction.tex  2018-11-30  Elizabeth Benitez beniteze@purdue.edu
+%
+%  This is the introduction chapter for my prelim.
+%
+
+
+\section{Introduction}
+
+The hypersonic regime (generally defined by flow with a Mach number greater than 5) is of growing interest to our nation and the world.  Hypersonic vehicles are being developed by the US, China, and Russia for scientific and defense purposes, while the ever-growing number of launch vehicles in the expanding space industry also encounter hypersonic flow.  However, despite the large interest, transition in hypersonic flow is not well understood.  In particular, separated flow due to shock-boundary interactions on a compression corner may be creating instabilities in the high speed flow.  This scenario is a common occurrence on control surfaces, and understanding transition on such surfaces is extremely important for computing heating and other aerodynamic properties that affect controllability and material survivability.  This dissertation research is helping to explore this problem.
+
+Traditional high-speed wind tunnels are frequently used in hypersonic research, but are not entirely accurate representations of real flight.  Turbulent boundary layers on the tunnel wall can radiate noise onto the model being tested, causing transition and ultimately altering the heating and separation conditions of the model.  The Boeing/Air Force Mach 6 Quiet Tunnel (BAM6QT) at Purdue maintains laminar boundary layers on the tunnel wall, significantly reducing the radiated noise and allowing for results that better match what has been measured in flight tests.  This unique facility coupled with a new interferometer are what allow this research to take place.
+
+Many experimental tests performed used surface-based sensors such as PCBs, Kulites, and Schmidt-Boelters.  These sensors work well, but are limited in the fact that they can only measure pressure or temperature fluctuations along the model surface.  Off-the-surface options such as pitot probes or hot wires introduce an intrusion to the flow, which can change the features of the flow they were designed to measure.  Current optical techniques also have drawbacks.  For example, Schlieren imaging integrates signal across the flowfield, while PIV requires seeding the flow with particles; both techniques are limited in time resolution by the speed of the camera used.  This research involves developing a fast, non-intrusive optical technique called focused laser differential interferometry (FLDI) to obtain high-speed, spatially resolved measurements of density fluctuations in the flow off the surface of the model.  An FLDI is a common-path interferometer that is unique in that it has the ability to suppress a signal outside of its sensitive region.  This ability allows it to effectively reduce the impact of the boundary layer of a wind tunnel on desired measurements.  The FLDI will allow previously never before done high speed measurements to be made inside a hypersonic separation bubble in quiet flow, and from that data the instabilities of the separated region and their effects on hypersonic transition can be studied.
+
+\subsection{Research Objectives}
+The proposed research project involves creating a focused laser differential interferometer and then using it to study the instability effects of flow separation.  This data will add to what is already known of pressure and heat transfer fluctuations along the surface at separation, and will provide high-speed, spatially resolved measurements of density fluctuations inside the separated flow itself.
+
+\begin{enumerate}
+	\item Build an FLDI system that has a spatial sensitivity (as defined by a $1/e$ falloff of signal amplitude) of less than 100 mm in the optical axis direction and 0.75 mm perpendicular to the optical axis, as well as a frequency sensitivity (as defined by a 3 dB falloff) of at least 8 MHz.  Confirm the performance of the FLDI by bench tests and using it with the shock tube.
+	
+	\item Demonstrate the FLDI is functional in the BAM6QT by running it with a simple 7$^{\circ}$ straight cone.  Obtain density fluctuation measurements off the model surface and compare to computed eigenfunctions.
+	
+	\item Characterize the flow instabilities along an axisymmetric compression corner without flow separation.  Obtain pressure and heat transfer data along the surface with PCB pressure transducers and temperature sensitive paint, as well as density fluctuations above the surface with the FLDI.
+	
+	\item Characterize the flow instabilities along an axisymmetric compression corner with flow separation.  Study how the separation bubble affects boundary layer transition, and take off-the-surface density measurements inside the bubble with the FLDI.
+	
+	\item Install plasma perturbers to the separating axisymmetric model to input controlled perturbations.  Run the model in the BAM6QT to study perturbation amplification due to separation.  Use the FLDI to see if the controlled inputs extend to all parts of the separation bubble.
+	
+	\item Run the 3D compression corner model with the FLDI to compare the axisymmetric results to 3D ones.
+\end{enumerate}
+
+\FloatBarrier
+\subsection{Theory}
+\subsubsection{Hypersonic Laminar-Turbulent Transition}
+\hl{todo}
+
+\FloatBarrier
+\subsubsection{Shock-Boundary Layer Interactions (SBLIs)}
+Shock-boundary layer interactions (SBLIs) are common occurrences on supersonic vehicles.  They can occur along the external as well as internal flows, and result in complex flow structures that are difficult to compute.  When a shock encounters a boundary layer, it is affected by the viscous and rotation effects of that layer, while the boundary layer must traverse a strong adverse pressure gradient upon encountering the shock.  \cite{babinsky14}
+
+When supersonic flow encounters a compression corner, an oblique shock is formed above the ramp.  This shock results in an adverse pressure gradient that decelerates the flow going through it; this deceleration causes a thickening of the boundary layer.  As the boundary layer gets thicker, it can act as a further source of compression, forming compression waves in the flow, which are actually what join to form the shock.  Figure \ref{fig:nonsep_ramp} dispays a showgraph and illustration of this process when the flow does not separate, known as a "weakly interacting flow". \cite{babinsky14}
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Shadowgraph of oblique shock produced by an 8$^{\circ}$ ramp in Mach 2.85 turbulent flow \cite{settles76}]{\label{fig:settles_shock}  \includegraphics[width=0.45\textwidth]{figures/settles_shock_ramp.png}}%
+	\hskip 0.25truein
+	\subfigure[Illustration of physical fluid interaction due to oblique shock formed from the ramp \cite{babinsky14}]{\label{fig:nonseparating_ramp}\includegraphics[width=0.45\textwidth]{figures/ramp_nonseparated_flow.png}}
+	\caption{Non-separating ramp flow}
+	\label{fig:nonsep_ramp}
+\end{figure}
+
+While in general information in supersonic flows cannot propagate upstream, the presence of the boundary layer with its reduced velocity and subsonic sublayer allow for an upstream interaction length to exist.  Figure \ref{fig:upstream_interaction} shows a plot of how this upstream transmission corresponds to pressure variation as compared to an inviscid solution.  The length of this upstream influence region can be effected by a variety of properties, such as the upstream Mach number $M_0$ (increasing $M_0$ decreases $L/\delta_0$), flow deflection angle $\Delta\phi_1$ (increasing $\Delta\phi_1$ increases $L/\delta_0$), or Reynolds number $Re_{\delta_0}$.  $Re_{\delta_0}$ has an interesting relationship on the upstream influence region in that it affects two competing physical effects: increasing the Reynolds number means viscous forces are less influential than inertial forces, implying an increase in upstream influence as the boundary layer can better resist the adverse pressure gradient, but it also means the boundary layer profile tends to be more full, implying a smaller subsonic sublayer with which to transmit the upstream influence.  Therefore, $L/\delta_0$ tends to increase with increasing $Re_{\delta_0}$ for lower Reynolds numbers, while it decreases with increasing $Re_{\delta_0}$ at higher ones. \cite{babinsky14, settles76}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.5\textwidth]{figures/upstream_interaction.png}
+	\caption{Pressure distribution caused by supersonic interaction \cite{babinsky14}}
+	\label{fig:upstream_interaction}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figures/ramp_separated_flow.png}
+	\caption{Illustration of supersonic separated ramp flow \cite{babinsky14}}
+	\label{fig:sep_ramp}
+\end{figure}
+
+When the shock to be traversed is sufficiently strong, the boundary layer can separated from the wall.
+\cite{stewartson69}
+\hl{todo}
+
+\FloatBarrier
+\subsubsection{FLDI Theory}
+The focused laser differential interferometer (FLDI) at its most basic consists of a laser, two polarizers of some sort, two birefringent prisms to split the beam, one concave lens, and three convex lenses.  Figure \ref{fig:basic_fldi} displays an illustration of this most basic FLDI.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/fldi_setup_basic_zoom.png}
+	\caption{Basic FLDI optical setup, beam separation is exaggerated for clarity}
+	\label{fig:basic_fldi}
+\end{figure}
+
+The beam is sent through the first polarizer (P1) to polarize the light and then passes through the concave lens (L1) to expand.  Note, the order of these two optical components is not fixed, the laser light can go through the beam expanding lens followed by the polarizer if desired.  Next, the light passes through the birefringent prism (Pr1) and is split into two closely-spaced, orthogonally-polarized beams.  This prism can split at a fixed angle, such as a Wollaston prism (as used by Parziale in \cite{parziale12,parziale13,parziale15}), or can vary the angle, such as a Sanderson prism (as used by Fulghum in \cite{fulghum_thesis}).  These two beam are parallelized at a constant beam separation distance and also focused by the first convex lens (L2).  The most sensitive part of the device is the region along the beams immediately around the focal point; this is the area where the flow to be measured should be located.
+
+After passing through the focal point, the beams go through the second convex lens (L3), which focuses them in the region of the second birefringent prism (Pr2).  This prism collocates the beams so that they travel along the same space.  However, they cannot yet interfere with each other as they are still orthogonally-polarized.  The final convex lens (L4) focuses the beam on the photodiode, but not before it passes through the last polarizer (P2).  This polarizer is what allows the beams the interfere and produce the desired signal on the photodiode.
+
+When setting up an FLDI, it is important to observe the interference fringe at the photodetector.  To do this, L4 can be moved such that the beam at the photodiode is large.  By placing a detector card at the photodiode, stripes caused by interference should be seen.  If the beams are separated horizontally, the stripes should be vertical, and if they are separated vertically the stripes should be horizontal.  By moving Pr2 in along the axis of beam separation, the fringe should traverse along that same axis.  To obtain a quantitative measurement with the FLDI, the fringe must be "zoomed in" until infinite fringe diameter is achieved (in other words, the stripes become so wide that only a single shade can be seen in the beam).  The fringe can be "zoomed" into or out of by changed the distances between L3 and Pr2.  This step is important, as the data processing assumes the intensity of the beams at the detector is linear to the phase shift.  This assumption is made to prevent aliasing.  As can be seen in Figure \ref{fig:sine_linear}, this linear region is most accurate in the range of $-\pi/10$ to $\pi/10$, with a less than 1\% difference between $\sin(\theta)$ and $\theta$ \cite{fulghum_thesis}.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/sine_linear.png}
+	\caption{Sinusoidal function highlighting linear region about $\theta=0$}
+	\label{fig:sine_linear}
+\end{figure}
+
+FLDI is a common-path interferometer, which means both beams pass through the test chamber rather than one being redirected as a reference.  Common-path interferometry, as opposed to double-path interferometry, benefits from a reduction in vibration sensitivity and measures the finite difference in phase between the two beams $\Delta\phi/\Delta x$, rather than the phase directly as the double-path interferometer does.  Shrinking the distance between the two beams ($\Delta x$) makes the measure a value approaching the derivative of the phase, but it also lowers the signal amplitude. \cite{fulghum_thesis}
+
+FLDI is unique in that, in addition to both passing through the test area, both beams actually share the same physical position for a majority of their path.  This overlap allows signals generated in the shared regions to be rejected, as there would be no difference in phase between the two beams.  Additionally, the FLDI focuses the beams to small (generally 20-100 $\mu$m) points, with much wider beamwidths further from the focus.  This variation in beam diameter also helps spatially filter the signal, giving a more "point-like" measurement near the focus.  \cite{fulghum_thesis}
+
+The FLDI measures density fluctuations in the flow by using constructive and destructive interference to determine the phase shift of the beams, and from that compute the density change necessary to produce that shift.  Since the optical beams are electromagnetic radiation, their electric fields $\vec{E_1}$ and $\vec{E_2}$ can be defined by Equations \ref{eq:electric1} and \ref{eq:electric2}, where $\vec{E_{0i}}$ is the field amplitude, $k$ is the wavenumber, $\omega$ is the angular frequency, and $\phi_{0i}$ is the phase at the reference plane \cite{pedrotti07}.
+
+\begin{align}
+	\vec{E_1} &= \vec{E_{01}}\cos{(ks_1-\omega t+\phi_{01})}        \label{eq:electric1}	\\
+	\vec{E_2} &= \vec{E_{01}}\cos{(ks_1-\omega t+\phi_{01})}		\label{eq:electric2}
+\end{align}
+The wavenumber, $k$, is related to the laser wavelength, $\lambda_0$ by $k = \frac{2\pi}{\lambda_0}$
+
+The irradiance $I_d$ of these beams at the photodetector is due to their superposition, $\vec{E_d} = \vec{E_1} + \vec{E_2}$ \cite{pedrotti07}:
+\begin{align}
+	I_d &= \epsilon_0c\langle \vec{E_d}\cdot\vec{E_d}\rangle = \langle (\vec{E_1}+\vec{E_2})\cdot (\vec{E_1}+\vec{E_2})\rangle        \label{eq:irrad1}	\\
+	&=\epsilon_0c\langle\vec{E_1}\cdot\vec{E_1} + \vec{E_2}\cdot\vec{E_2} + 2\vec{E_1}\cdot\vec{E_2}\rangle	    \label{eq:irrad2}		\\
+	&= I_1 + I_2 + I_{12}											\label{eq:irrad3}
+\end{align}
+Since the FLDI is set up such that the energy in the two beams is equal, the irradiances of each beam should be equal as well ($I_1 = I_2 = I_0$).  This assumptions leave us with the irradiance at the photodetector being described by Equation \ref{eq:irrad4}:
+\begin{align}
+	I_d &= 2I_0 + I_{12}        \label{eq:irrad4}
+\end{align}
+with the irradiance due to interference, $I_{12}$ defined by:
+\begin{align}
+	I_{12} &= 2\epsilon_0c\langle\vec{E_1}\cdot\vec{E_2}\rangle		\label{eq:i12a}	\\
+	&= 2\epsilon_0c\langle\vec{E_{01}}\cdot\vec{E_{02}}[\cos(ks_1 - \omega t + \phi_{01})\cos(ks_2 - \omega t + \phi_{02})]\rangle											\label{eq:i12b}	\\
+	&= \epsilon_0c(\vec{E_{01}}\cdot\vec{E_{02}})\{\langle\cos[k(s_1+s_2) + \phi_{01}+\phi_{02} - 2\omega t]\rangle + \langle\cos[k(s_2-s_1) + \phi_{02} - \phi_{01}]\rangle\}	\label{eq:i12c}	\\
+	&= \epsilon_0c(\vec{E_{01}}\cdot\vec{E_{02}})\{\langle\cos[k(s_1+s_2) + \phi_{01}+\phi_{02} - 2\omega t]\rangle + \langle\cos(k\Delta s + \Delta\phi_{0})\rangle\}	\label{eq:i12d}
+\end{align}
+
+The first $\cos$ term has a time average of 0, making $\langle\cos[k(s_1+s_2) + \phi_{01}+\phi_{02} - 2\omega t]\rangle=0$.    Additionally, as the beams are collocated at the reference plane, the fields and the phases at the reference plane should also be equal.  This means $\vec{E_{01}}=\vec{E_{02}}=\vec{E_0}$, so $\vec{E_{01}}\cdot\vec{E_{02}}=E_0^2$.  $\Delta\phi_0=0$ as well.  Plugging these in, the irradiance due to interference is now:
+\begin{align}
+	I_{12} &= \epsilon_0cE_0^2\langle\cos(k\Delta s)\rangle			\label{eq:i12e}
+\end{align}
+
+The phase shift at the photodetector, $\Delta\phi$ is equal to the value in the $\cos$ term of Equation \ref{eq:i12e}.  This means that $\Delta\phi$ is only affected by the change in optical path length between the two beam:
+\begin{align}
+	\Delta\phi &= k\Delta s \approx \frac{2\pi}{\lambda_0} L\Delta n      \label{eq:phase}
+\end{align}
+where $\Delta s$ is the change in optical path length, $L$ is the integration length, and $\Delta n$ is the change in index of refraction.
+
+The photodetector obtains a voltage based on the irradiance of the beam hitting it, its receptivity $\mathcal{R}$, and load resistance $R_L$ \cite{parziale13}:
+\begin{align}
+	V = I\mathcal{R}R_L        \label{eq:photovoltage}
+\end{align}
+
+Combining equations \ref{eq:irrad4}, \ref{eq:i12e}, \ref{eq:phase}, and \ref{eq:photovoltage}, a relationship between the photodetector voltage and signal phase change is obtained:
+\begin{align}
+	\Delta\phi = \sin^{-1}\left(\frac{V}{V_0} - 1\right)        \label{eq:phase_change}
+\end{align}
+where $V$ is the voltage measured from the single photodiode and $V_0$ is the baseline voltage magnitude (when no signal is present).  If a balanced photoreceiver is used in place of a single photodiode, as in this research, the signal voltage $V$ is instead defined by Equation \ref{eq:voltage_comp}:
+\begin{align}
+	V = \frac{V_{pr}}{2} + V_0        \label{eq:voltage_comp}
+\end{align}
+where $V_{pr}$ is the voltage from the photoreceiver.  For this case, since the photoreceiver has no voltage with no signal, the baseline voltage $V_0$ is found by blocking either one of the two photodiodes.
+
+Gladstone and Dale determined the relationship between the density of a fluid and its refractive index in 1863 \cite{gladstone1863}.  This relationship is shown in Equation \ref{eq:gladstone}:
+\begin{align}
+	n-1 = K\rho        \label{eq:gladstone}
+\end{align}
+with $n$ being the refractive index, $K$ being the Gladstone-Dale constant, and $\rho$ being the density of the fluid.
+
+From Equations \ref{eq:gladstone} and \ref{eq:phase_change}, a relationship between density and phase change can be determined:
+\begin{align}
+	\Delta\rho = \frac{\lambda_0}{2\pi KL}\Delta\phi        \label{eq:density_flux1}
+\end{align}
+This equation combined with Equation \ref{eq:phase_change} can be used to relate the voltages from the photodetector to the density changes of the fluid:
+\begin{align}
+	\Delta\rho = \frac{\lambda_0}{2\pi KL}\sin^{-1}\left(\frac{V}{V_0} - 1\right)	 \label{eq:density_flux2}
+\end{align}
+
+\FloatBarrier
+\subsection{Literature Review}
+\subsubsection{Separation from Shock-Boundary Layer Interactions}
+The serious study of shock wave-boundary layer interactions as they pertain to boundary layer separation
+began in 1951 with a study by Bogdonoff and Solarski \cite{bogdonoff51}.  At Princeton University, they performed an experimental investigation of a turbulent boundary layer on a flat wall in Mach 2.97 flow with different wedges generating incident shocks to study how the shock affects separation.  Meanwhile at the Langley Aeronautical Laboratory with NACA, Donaldson and Lange performed a dimensional and experimental study on how adverse pressure affects separation \cite{donaldson52}.  Their study looked at the boundary layer on a tube at Mach 3.03 and at a range of Reynolds numbers, while their dimensional study found that the critical pressure rise to cause separation was dependent on both the skin friction and on whether the boundary layer was laminar or turbulent.  They found through their experiments a relationship between inverse square of the Reynolds number and the pressure rise necessary to cause separation.
+
+One year later in 1953, Gadd published his results on the interactions between boundary layers and shock waves as they relate to separation \cite{gadd53}.  He found a relationship between Mach number, boundary layer thickness, and the pressure rise required to separate the flow.  The next year, Gadd released a study with Holder and Regan describing an experimental investigation including the effects of various Mach numbers, Reynolds numbers, and shock strengths on separation \cite{gadd54}.  Clauser experimentally tested the relationship between Reynolds number, pressure gradient and roughness on skin friction, and looked at how the conventional methods of separation prediction poorly matched their experimental results \cite{clauser54}.  Lange summarized the current status on shock-induced boundary-layer separation in a NACA technical note, stating that there is a dependence on Reynolds number for laminar cases, but not turbulent ones \cite{lange54}.  He also noted that caution should be taken when trying to predict separation on geometries that vary greatly from current experimental results.  Similar studies to these were conducted by Bogdonoff and Kepler \cite{bogdonoff55} and Love \cite{love55} in 1955.
+
+Chapman, Kuehn, and Larson conducted an experimental and theoretical study of separated flows at NACA in 1958 \cite{chapman58}.  They were the first to look at "free interaction" of the boundary layer with the external flow in supersonic cases as they relate to separation and also looked at a large number of freestream conditions to compare.  In 1959 Kuehn performed an experimental survey of a variety of geometries and freestream conditions on turbulent boundary-layer separation \cite{kuehn59}.  He determined that Reynolds number only had an effect at high Mach numbers or low Reynolds numbers.  Kuehn's study was also the first to specifically look at incipient separation; he found that model geometry was very important for determining separation onset.
+
+\hl{todo}
+
+\subsubsection{Hypersonic Transitional Separation}
+The 1958 study by Chapman, Kuehn, and Larson was the first to focus primarily on the aspects of transition that affect separation from SBLIs \cite{chapman58}.  While it did not specifically study the hypersonic regime, it did cover Mach numbers from 0.4 to 3.6 and a large scale of Reynolds numbers.  Their work pointed out the Mach number effect on separated laminar boundary layer stability, with higher Mach numbers shifting the Reynolds number at transition in the separated region towards the value of an attached laminar boundary layer.  Larson and Keating found that wall cooling, increasing Mach number, and increasing unit Reynolds number all decreased the transition Reynolds number of a supersonic separated flow in 1960 \cite{larson60}.
+
+In 2016 through 2018, a series of tests have been conducted by McKiernan in the Boeing/AFOSR Mach 6 Quiet Tunnel at Purdue \cite{mckiernanxx}.
+
+\cite{knight17}
+\hl{todo}
+
+\FloatBarrier
+\subsubsection{FLDI Research}
+Laser differential interferometry (LDI) was invented by Smeets and George of the German-French Research Institute in Saint-Louis, France in the 1970s.  Through a series of papers and technical reports, they describe several methods that a simple He-Ne laser can be used to measure gas density disturbances \cite{smeets71,smeets72,smeets73,smeets77}.  These iterations of the LDI, including versions with 2 or more sets of double beams as well as common-path and versions with a reference beam shielded from the flow, include well-documented schematics and demonstrated results showing the plausibility and usefulness of each LDI form.
+
+In 1976, Laderman and Demestriades were the first to apply a laser interferometry technique to the problem of boundary-layer transition \cite{laderman76}.  Their setup had a single He-Ne laser beam aimed through the boundary layer on the tunnel wall at Mach 3 and used the natural divergence of the beam to broaden it.  They then sampled two locations within the beam to get the RMS intensity fluctuations as a function of distance from the beam center.  Laderman and Demestriades found that these fluctuations trended with transition, as the RMS of the intensity fluctuations was essentially zero for laminar flow, peaked during transition, and then at some lower non-zero value when the boundary layer was turbulent.
+
+O'Hare used what he termed the "Boundary-Layer Transition Detector (BLTD)" to measure the frequency spectrum in the boundary layer of models of supersonic and hypersonic tunnels in 1986 \cite{ohare85}.  The BLTD was an LDI that had two beams, one which traversed the boundary layer and other "reference" beam that passed above it.  An image of the interference fringes was created on the opposite side of the wind tunnel, and the fringes would move with density packets passing through the region of best focus.  The BLTD was able to obtain spectra that agreed with hot wire readings, and was succesfully used to characterize the flow in the boundary layer.
+
+Azzazy et al. created an LDI very similar to a setup described by Smeets and George in the late 1980s \cite{azzazy87,azzazy89}.  A unique improvement they made was bouncing the two laser beams off of the surface of the model and recombining them using the same optics that were used to split the beams.  The researchers used this setup to perform experiments in a transonic tunnel at Machs 0.7 and 0.8, and they looked at both natural and forced transition.  The signal RMS peaked during transition, and they were able to see how the location shifted due to changes in Mach or the presence of a roughness element.
+
+Salyer used the LDI technique in a series of blunt body receptivity experiments \cite{salyer97,salyer00,salyer02}.  These experiments were conducted in the Mach 4 Purdue Quiet-Flow Ludwieg Tube (PQFLT).  He uses a laser-generated hot spot created behind the bow shock in the hypersonic flow about a blunt body with an LDI to measure the response of the flow to the known disturbance.  Salyer also introduced a feedback-stabilized version of the LDI that uses active compensation to remove any unwanted phase offsets and ultimately increased the maximum usable phase shift of the LDI from $\lambda/10$ to $\lambda/2$.  In 2007, Segura used this LDI to measure fluctuations due to a forward-facing cavity at the PQFLT, with the added improvement of a commercial balanced photoreceiver \cite{segura07}.
+
+Harris et al. did more work with the LDI technique in 2018.  Using an ND-Yag laser, they generated controlled hot spots similar to Salyer in the University of Tennessee's Mach 2 blowdown tunnel.  Pairing the LDI data with Schlieren images and unsteady pressure transducers, they were able to correlate the LDI and Kulite pressure results, as well as get a global image of the flow from the Schlieren.  In particular, they used LDI to measure the propagation of the forced disturbances, and found the LDI measurements to respond best to fluctuations between 4 and 100 kHz. \cite{harris18}
+
+The focusing variant of LDI, focused laser differential interferometry (FLDI)has only recently appeared in the literature.  The first published use of it was by Parziale et al. in 2012, and his subsequent work in 2013 and 2015 \cite{parziale12, parziale13, parziale15}.  Parziale measured the sensitivity decrease moving away from the focus of the beams and used the technique to measure fluctuations in a hypervelocity boundary layer.  In 2013 he submitted his thesis documenting the development and testing of the technique and its application to hypersonic instability testing \cite{parziale_thesis}.  He was successful in using the setup to measure 2nd mode fluctuations at higher frequencies than was previously possible; before, 1 MHz was the maximum frequency obtainable, but due to advancements in technology and the use of this optical technique, he was able to surpass that limit.
+
+In 2014, Fulghum submitted a detailed thesis analyzing the FLDI technique and applying it to turbuluence measurements in high-speed tunnels \cite{fulghum_thesis}.  He investigates using a Sanderson prism in place of the traditional Wollaston used with LDI to allow for varying beam separation distances and performs detailed analyses looking at spatial and frequency sensitivity.  His data obtained from traversing a turbulent jet through the beams clearly shows the signal falloff as the flow moves away from the focus.  Fulghum's results are summarized in his 2016 paper with Settles \cite{fulghum16}.
+
+Ceruzzi and Cadou in 2017 and Lawson et al. in 2019 published papers characterizing FLDI.  Ceruzzi used a turbulent jet of known properties to compare the sensitivities of FLDI compared to its non-focusing counterpart, LDI \cite{ceruzzi17}.  He found similar profiles perpendicular to the optical axis, with the FLDI being additionally sensitive along the optical axis, and compared his data to Fulghum's.  Lawson et al. used a laminar helium jet to study the steady characterstics of the FLDI and an ultrasonic acoustic beam to look at the dynamic response \cite{lawson19}.  Their work is the first to look at the steady phase change picked up by the FLDI and compared their experimental data to a simulated FLDI response.
+
+Houpt and Leonov conducted an FLDI experiment to measure the boundary layer over a flat plate in Mach 2 flow in 2018 \cite{houpt18}.  They implemented the Sanderson prism version used by Fulghum, but modified the system with a cylindrical lens as opposed to a spherical one for focusing.  This allowed the beam to not be cut off by the model as it was not expanded in the direction normal to the model wall.  However, this method limits the minimum height of the beam to be several millimeters normal to the model wall, which would be too wide for hypersonic boundary layers.  However, they were still able to see a noticeable high frequency falloff away from the focal point as would be expected from a regular FLDI.
+
+A variant of the FLDI where two sets of coupled beams are traversed through the test chamber to compute the velocity of disturbances in the flow has recently been shown to provide good results.  This "Double FLDI" (or D-FLDI) was first attempted by Parziale in 2013.  Parziale set up two FLDI systems approximately 90 mm apart and showed that a peak in cross-correlation time lag corresponded with this displacement distance \cite{parziale13}.  Jewell et al. was the first to successfully use the D-FLDI cross-correlation technique to determine phase speed in 2016 \cite{jewell16}.  In that study, they used focusing Schlieren and D-FLDI  to measure shocks formed with various conditions, and were able to cross-correlate the D-FLDI signals to determine a phase speed.  In addition, they use this technique to measure the local phase speed in a hypervelocity boundary layer.  In 2019, both Jewell et al. and Ceruzzi and Cadou performed similar experiments where they used D-FLDI with displacements on the order of 1 mm.  Both papers cover D-FLDI measurements of a turbulent jet of known parameters passing through the interferometer.  Jewell showed the high correlation that D-FLDI can achieve at the focus and the effect of the FLDI beam bundle orientations \cite{jewell19}.  Ceruzzi focused on the jet disturbance velocity measurements from the D-FLDI and showed that they matched with predicted jet velocity \cite{ceruzzi19}.
+
+Past work on FLDI has all been performed with tunnel windows that are thin and flat.  The windows of the tunnel used in this work, the BAM6QT, are curved to match the contour of the nozzle and are also several inches thick.  Additionally, FLDI has not yet been applied to measuring density fluctuations in separated hypersonic flow.  This study will address both of these challenges.

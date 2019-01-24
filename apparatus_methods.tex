@@ -1,0 +1,153 @@
+%
+%  created  introduction.tex  2018-11-30  Elizabeth Benitez beniteze@purdue.edu
+%
+%  This is the apparatus and methods chapters for my prelim.
+%
+
+
+\FloatBarrier
+\section{Facilities and Instrumentation}
+\subsection{Boeing/AFOSR Mach 6 Quiet Tunnel (BAM6QT)}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/BAM6QTschematic-english.png}
+	\caption{Schematic of the BAM6QT}
+	\label{fig:bam6qt}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/quiet_trace.png}
+	\caption{Stagnation pressures and hot film AC voltages during quiet run}
+	\label{fig:quiet_trace}
+\end{figure}
+
+\FloatBarrier
+\subsection{FLDI Optical Setups}
+Three different FLDI optical setups are defined to be used for the different tests, displayed in Figure \ref{fig:fldi_setup}.  All setups utilize a Research Electro-Optics (REO), Inc., 1.5 mW linearly polarized, frequency-stabilized 633 nm laser system (part number 32734).  Two different balanced photoreceivers were used for the various tests:  a ThorLabs PDB210A Large-Area Balanced Photodetector with a 1 MHz 3 dB bandwidth was used for the sensitivity bench tests and an Ultrafast Sensors \& Applications SDX318 Balanced Photodetector with an 8-15 MHz 3 dB bandwidth (depending on the amplification) was used for everything else.  The distances between optical components were determined with ZEMAX, and ray-tracing optical analysis software.  The criteria used for finding these values were minimizing beamwidth at the focal point, centering the focal point inside the shock tube/BAM6QT, parallizing the two beams inside the shock tube/BAM6QT, and having a beam spacing on the order of 300 $\mu$m.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[FLDI optical setup for bench testing (setup A)]{
+		\label{fig:fldi_basic_setup}
+		\includegraphics[width=1.0\textwidth]{figures/fldi_setup2.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[FLDI setup used with shock tube (setup B)]{
+		\label{fig:fldi_shock_setup}
+		\includegraphics[width=1.0\textwidth]{figures/fldi_shocktube_clean.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[FLDI setup used with BAM6QT (setup C)]{
+		\label{fig:fldi_tunnel_setup}
+		\includegraphics[width=1.0\textwidth]{figures/fldi_tunnel.png}
+	}
+	\caption{Various FLDI optical setups used}
+	\label{fig:fldi_setup}
+\end{figure}
+
+Figure \ref{fig:fldi_basic_setup} displays setup A, the simplest iteration of the FLDI that was primarily used for the bench testing of the system.  This setup is based on the FLDI used by Parziale in his thesis \cite{parziale13}.  The linearly polarized HeNe laser beam first encounters a quarter-wave plate, adjusting the polarization from linear to circularized.  This circularly-polarized beam then is expanded through a -15 mm singlet lens.  Then comes the first Wollaston prism, which splits the beam into two orthogonally-polarized beams separated by 2 arcminutes.  The prism is oriented such the the two beams are located on the y-z plane and are symmetric about the z-axis.  These beams get parallelized and focused by the 300 mm singlet lens.  The focal point, which is the area of highest signal sensitivity, is located 480 mm from the center of this lens; at this point, the beam spacing is 344 $\mu$m and the RMS beam radius is 183 $\mu$m.  Next, the 120.2 mm singlet lens refocuses the beam towards the second 2 arcminute Wollaston prism, which recombines the two beams in space.  However, the beams are still orthogonally polarized at this point, so they will not interfere until they pass through the second quarter-wave plate, which is oriented so that the beams will now interfere.  A 125 mm singlet lens focuses the beams through that quarter-wave plate as well as a 20$^{\circ}$ Wollaston prism, that creates two beams for the two photodiodes on the balanced photoreceiver.
+
+Setup B (shown in Figure \ref{fig:fldi_shock_setup}) adds some complexity to setup A.  This setup was used with the shock tube.  To get the laser light to the tube, a pair of mirrors were used to bounce the two beams up and through the plexiglass windows on either side of the shock tube.  The distances between the -15 mm lens, the first 2 arcminute Wollason prism, and the 300 mm lens are adjusted such that the focal point of the beams will be located in the center of the windows.  After passing back out of the shock tube, two more mirrors are used to bounce the light back to the 120.2 mm lens, after which the system is the same as setup A.
+
+Finally, setup C is the FLDI version used with the BAM6QT.  The primary change between this version and setup B is the decoupling of the parallelizing the focusing aspects of the 300 mm lens.  In setup C, the 300 mm lens is replaced by 2 cylindrical lenses; one (L2, focal length 250 mm) is oriented to parallelize the beams and focus them in the y-direction while the other (L3, focal length 300 mm) is perpendicular to the first to focus the beams in the x-direction.  The decoupling allows the beams to compensate for the curvature of the tunnel windows, creating a focal point halfway through the tunnel that is circular in shape.  In addition to this change, the -15 mm lens is changed to a -25 mm one (denoted by L1).
+
+Some key features that each of these FLDI setups share is the use of quarter-wave plates for polarization and a balanced photoreceiver for detection.  The quarter-wave plates turn the linearly-polarized laser light to circularly-polarized light.  When adjusted properly, this polarization allows for independent beam rotation at Wollaston prisms by simply rotating those prisms without any further adjustments.  The balance photoreceiver also provides the benefit of increasing the signal to noise ratio by essentially doubling the signal.  Additionally, it makes calibrating the system easier as the linear portion of the infinite fringe location can be found by simply adjusting the second Wollaston until the signal is zero, indicating that the energy received by each balanced photodiode is equal.
+
+\FloatBarrier
+\subsubsection{Coordinate System} \hfill\\
+To simplify explanations a coordinate system for the optical and aerodynamic systems described is defined in Figure \ref{fig:coordinates}.  Both the laser beam and the flow are mostly in the horizontal plane with the beam traveling along the z-axis (optical axis) and the flow along y-axis (in the positive direction).  Therefore, moving in the positive y-direction is moving downstream.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Coordinate system looking upstream]{
+		\label{fig:coordinates1}
+		\includegraphics[width=0.45\textwidth]{figures/coordinate_system_small.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Coordinate system looking down from above]{
+		\label{fig:coordinates2}
+		\includegraphics[width=0.45\textwidth]{figures/coordinate_system_small_looking_down.png}
+	}
+	\caption{Coordinate system from two different orientations}
+	\label{fig:coordinates}
+\end{figure}
+
+\FloatBarrier
+\subsection{Models}
+\subsubsection{7$^{\circ}$ Straight Cone}
+An aluminum 7$^{\circ}$ half-angle straight cone model with a stainless steel nosetip was used to do initial testing on the FLDI apparatus.  This simple shape was chosen due to the its low-complexity; the flowfield around it is relatively well studied and therefore the density fluctuations measured with the FLDI can be checked computationally.  A drawing of this model can be found in Figure \ref{fig:7degcone}.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/mark2.png}
+	\caption{7$^{\circ}$ straight cone model \cite{edelman16}}
+	\label{fig:7degcone}
+\end{figure}
+
+Roughness inserts were not used during these tests, so a smooth inert was placed near the nosetip.  Additionally, no heat transfer measurements were made during the FLDI testing entries, so the position marked for the Schmidt-Boelter heat transfer gauge ("SB Position") was used instead by another PCB, labeled "PCB 0".  This position is located 11.09 inches downstream of the nose and 1.34$^{\circ}$ offset in the azimuthal direction.  PCBs 1-5 are located 12.33, 13.32, 14.31, 14.81, and 15.30 inches downstream, and -7.54$^{\circ}$, -4.73$^{\circ}$, -2.24$^{\circ}$, -1.09$^{\circ}$, and 0$^{\circ}$ off-axis, respectively.  Locations for PCBs 6-14 were not used, and instead filled with dental plaster.
+
+\FloatBarrier
+\subsubsection{3.5$^{\circ}$ Cone-Cylinder-Cone}
+
+\FloatBarrier
+\subsubsection{10$^{\circ}$ Cone-Cylinder-Cone}
+
+\FloatBarrier
+\subsection{PCB Piezotronics Pressure Sensors}
+To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B38 sensors were utilized, manufactured by PCB Piezotronics.  These sensors are high-pass filtered above 11 kHz and have a high frequency response limit of 1 MHz.  Therefore, their output is always sampled at 2 MHz with the Tektronix oscilloscopes to satisfy the Nyquist criterion.  The PCB factory calibrations provide a single conversion ratio to reference when converting voltages to pressure fluctuations; this value was used to scale the voltages to pressure measurements.  The PCB sensors have a stated resolution of 0.001 psi with a rise time of less than 3 $\mu$s.
+
+\FloatBarrier
+\subsection{Temperature Sensitive Paint (TSP)}
+Temperature sensitive paint (TSP) is a type of paint that allows for temperature measurements to be made across the surface of a model.  Using TSP involves coating the model in a paint that contains the molecule 99.95\% Tris(2,22-bipyridine) dichlororuthenium(II) Hexahydrate (known as Ru(bpy)).  Ru(bpy) is a luminophore molecule that emits light in a way that it is related to its temperature.  Using TSP is advantageous due to its high spatial resolution when compared to placing sensors on the surface of a model \cite{sullivan12}.
+
+The paint is formed by dissolving the Ru(Bpy) molecule in a solvent (ethanol).  A polymer coating of Urethane Clearcoat is then added to the solution, followed by an activator of paint hardener.  It is applied to the surface of the model with a paint gun after applying an insulating layer of white paint.  The white paint helps to thermally isolate the TSP from the model as well as increase the signal-to-noise ratio.
+
+There are two mechanisms by which the Ru(bpy) molecule returns to the ground state after absorbing photons.  The first way is by the radiative process, which results in high intensity release of photons.  The second way is by the radiationless process, where the photons are released at a lower intensity.  It has been showing by Sullivan et al.  that in the BAM6QT the radiationless process is the one that dominates \cite{sullivan12}.  The TSP can be used to measure temperature when the radiationless process is dominant.  When this happens, the intensity of the photons released from the Ru(bpy) is inversely proportional to the surface temperature at a wavelength longer than 460 nm.
+
+Figure 3, from Sullivan et al., demonstrates how the TSP works.  The model is coated with the insulating layer of white paint (with primer below that if the model is new), on top of which the TSP is painted.  Short-wave incident light strikes the surface of the TSP, where the molecule Ru(bpy) luminesces.  This light passes through a band-pass filter and is captured by a camera.  The purpose of the filter is to reduce the amount of the excitation light from the LEDs that gets through to the camera, while allowing the lower frequency emission from the Ru(bpy) to pass.  The images can then be post-processed to back out the surface temperature.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.7\textwidth]{figures/tsp_process.PNG}
+	\caption{TSP system \cite{sullivan12}.}
+	\label{fig:tsp_process}
+\end{figure}
+
+The process of setting up the model with TSP involves several steps over the course of three days.  On the first day, the model is taped and dowel pins are inserted into the sensor ports to prevent paint from getting where it should not.  It is then painted with 2-3 coats of a self-etching primer, followed by 3-4 coats of white model paint (see Figure \ref{fig:tsp_white}).  The tape and dowel pins are removed, and the model is left to dry overnight.  The next day, the TSP is mixed by combining the Ru(Bpy) with ethanol, clear-coat, and an activator.  The model is sanded to achieve a smooth surface, with extra focus on the step at the top edge of the white paint.  It is then taped with the dowel pins being reinserted into the sensor ports.  The TSP is applied over the white-coat from the previous day using a paint gun to air-spray the model evenly.  8-10 coats are applied, until the model appears to be a glossy yellow (see Figure \ref{fig:tsp_final}).  The tape and dowel pins are then removed, and the model is left to dry overnight once more.  On the third day, the TSP is carefully sanded with wet sandpaper, focusing again on the step at the front edge of the paint. After the model is sufficiently smooth, the model setup process is complete.
+
+The system for acquiring the TSP signal is shown in Figure \ref{fig:TSP_setup}.  Two 460 nm blue-light LED arrays were utilized to excite the Ru(bpy) in the TSP:  a water-cooled ISSI LM2xLZ-465 LED array (on right of image) and an air-cooled ISSI LMA LM4 LED array (left).  A 14-bit ISSI PSP-CCD-M camera (center) was used with a long-pass filter to capture the images.  Both the LEDs and the camera are triggered with an Agilent 33220A Function Generator.  The entire setup was enclosed under black cloths to prevent external light sources from interfering with the signal.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[White coat]{
+		\label{fig:tsp_white}
+		\includegraphics[width=0.45\textwidth]{figures/white.jpg}
+	}%
+	\hskip 0.25truein
+	\subfigure[Completed TSP]{
+		\label{fig:tsp_final}
+		\includegraphics[width=0.45\textwidth]{figures/tsp.jpg}
+	}
+	\caption{Temperature Sensitive Paint}
+	\label{fig:tsp}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figures/tsp_setup.jpg}
+	\caption{TSP acquisition system}
+	\label{fig:TSP_setup}
+\end{figure}
+
+Prior to each run, several images with all lights off were captured, as well as several other images with the LEDs illuminated, for later comparison to the TSP images taken during the tunnel run.  The camera would then be set to trigger with the beginning of the run, and would capture around 80 images at a frequency of 15 Hz during the run itself.  After the run, all the images would be read and post-processed in Matlab to find the surface temperatures and heat flux along the model. Temperature changes were found based on the changes in reflected intensity from the surface of the TSP between images taken before and during runs. The Schmidt-Boelter signal is read in and used to calibrate the TSP temperature change measurements and to determine heat flux values along the model surface.
+
+\FloatBarrier
+\subsection{Schmidt-Boelter Heat Transfer Gauges}
+One Schmidt-Boelter (SB) gauge was utilized in this experiment to calibrate the TSP data.  SB gauges measure heat transfer with a thermopile, which is a series of thermocouples.  The temperature difference between these thermocouples can be measured, and from that difference heat transfer can be computed.  The primary output from the SB gauge, the heat transfer signal, was connected to a Stanford Research Systems Model SR560 amplifier with a gain of 100 and a 30 kHz filter, and the amplified signal was passed to a Tektronix oscilloscope.  Output from one of the two thermocouples was connected to an Omega MCJ cold junction compensator, whose voltage signal was sent to a multimeter.  Prior to each run, the thermocouple voltage was recorded to compute a model surface reference temperature for TSP post-processing.
+
+\FloatBarrier
+\subsection{Infrared Camera Measurements}
+\hl{todo}

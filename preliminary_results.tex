@@ -1,0 +1,142 @@
+%
+%  created  abstract.tex  2018-11-30  Elizabeth Benitez beniteze@purdue.edu
+%
+%  This is the abstract chapter for my prelim.
+%
+
+
+\section{Preliminary Results}
+\subsection{FLDI Sensitivity}
+\subsubsection{Minimum Optical Path Length Difference}
+The minimum change in optical path length that the FLDI can obtain is computed by finding the optical path difference (OPD) of the noise floor and comparing that to the wavelength of the laser.  Figure \ref{fig:fldi_noise} displays a sample measurement of noise from the FLDI.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Raw trace of optical path difference]{
+		\label{fig:noise_raw}
+		\includegraphics[width=1.0\textwidth]{figures/noise_raw.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Trace with the mean OPD subtracted out]{
+		\label{fig:noise_nomean}
+		\includegraphics[width=1.0\textwidth]{figures/noise_nomean.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Power spectrum of the noise]{
+		\label{fig:noise_psd}
+		\includegraphics[width=1.0\textwidth]{figures/noise_psd.png}
+	}
+	\caption{FLDI noise}
+	\label{fig:fldi_noise}
+\end{figure}
+
+The RMS of the trace with the mean subtracted out is 0.018 nm.  Therefore, it can be assumed that a disturbance which causes an optical path length change greater than 0.018 nm can be picked up by the FLDI.  Since the laser used has a wavelenth of 632 nm, this corresponds to a sensitivity of approximately $\lambda/34,000$.
+
+It should be noted that this was a best-case measurement made with setup A and no external noise-producing events (such as the air conditioning or vacuum pump running).  When these environmental noise generators are included, the sensitivity drops to $\lambda/14,000$.  However, this value is still sufficient for these tests.
+
+\FloatBarrier
+\subsubsection{Spatial Sensitivity}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[RMS of phase change normalized by maximum value]{
+		\label{fig:spatial_rms}
+		\includegraphics[width=0.45\textwidth]{figures/z_sensitivity.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum14}]{
+		\label{fig:spatial_rms_normal}
+		\includegraphics[width=0.45\textwidth]{figures/fulghum_z_sensitivity.png}
+	}
+	\caption{Normalized RMS of phase change caused by a small turbulent jet translated along the optical axis.}
+	\label{fig:spatial_sensitivity}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[RMS of phase change normalized by area under the curve]{
+		\label{fig:spatial_x_rms}
+		\includegraphics[width=0.45\textwidth]{figures/x_sensitivity_norm.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum14}]{
+		\label{fig:spatial_x_rms_normal}
+		\includegraphics[width=0.45\textwidth]{figures/fulghum_x_sensitivity.png}
+	}
+	\caption{Normalized RMS of phase change caused by a small turbulent jet translated perpendicular to optical axis.  Note that Fulghum's y-axis is equivalent to this project's x-axis.}
+	\label{fig:spatial_x_sensitivity}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/3dsensitivity.png}
+	\caption{Sensitivity around focal point as a function of x- and z-distance with nozzle located 4mm away from beam (in y-direction)}
+	\label{fig:3dsensitivity}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{Frequency Sensitivity}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/sine_tones.png}
+	\caption{PSDs in response to pure sine tones of various frequencies}
+	\label{fig:tone_psds}
+\end{figure}
+
+\FloatBarrier
+\subsection{FLDI Sensitivity through Tunnel Windows}
+\subsubsection{Beam Uniformity}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Unexpanded beams near focus]{
+		\label{fig:unexpanded}
+		\includegraphics[width=0.45\textwidth]{figures/unexpanded_beams.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Expanded beams near focus]{
+		\label{fig:expanded}
+		\includegraphics[width=0.45\textwidth]{figures/expanded_beams.png}
+	}
+	\caption{Comparison of unexpanded vs. expanded beams through tunnel windows}
+	\label{fig:tone_psds}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{Frequency Sensitivity}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/setup2_overlap.png}
+	\caption{Beam overlap (as a percent of total beam area) about the focal point of the FLDI (setup A)}
+	\label{fig:setup2_overlap}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{Spatial Sensitivity}
+\hl{todo}
+
+\FloatBarrier
+\subsection{Shock Tube Measurements}
+\hl{todo}
+
+\FloatBarrier
+\subsection{7$^{\circ}$ Straight Cone Measurements}
+\subsubsection{Eigenfunction Signal Estimation}
+\hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/eigenfunction_diagram2.png}
+	\caption{Diagram showing density eigenfunctions along the model surface.  Beam vertical diameter is taken from measured data, while eigenfunction values and boundary layer thickness is from STABL computations.  A zoomed-in view of the focal area is shown below the plot to get an idea of the size of the focus as compared to the boundary layer.}
+	\label{fig:eigen_diagram}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{FLDI Results}
+\hl{todo}

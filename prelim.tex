@@ -1,0 +1,60 @@
+%  To make a final copy of your thesis put a '%'
+%  in front of the \includeonly command and run:
+%    latex thesis
+%    latex thesis
+%    latex thesis
+%    bibtex prelim
+%    latex thesis
+%    latex thesis
+
+% for documentclass options.
+\documentclass[letter,12pt]{article}
+
+% Mathematical Formatting Packages
+%\usepackage{mathtools} % For nice mathematical formulas (don't need amsmath if this is loaded)
+%\usepackage{xfrac} % Allows for creation of slanted fractions with command \sfrac
+
+% Other Formatting Packages
+\usepackage{multicol}  % Allows rows spanning multiple columns
+\usepackage{multirow}  % Allows columns spanning multiple rows
+\usepackage{textcomp}  % Supports other fonts for Euro, degrees, etc.
+\usepackage{booktabs}  % For fancy tables
+\usepackage{placeins}  % Creates float barrier
+\usepackage{subfigure} % Define "subfigure" environment
+\usepackage{graphicx}  % Expands graphics package
+\usepackage{capt-of}   % Put caption on something that is not a float
+\usepackage{dcolumn}   % Decimal-aligned tabular math columns
+%\usepackage{subfigmat} % Matrices of similar subfigures, aka small mulitples
+\usepackage{wrapfig}   % Wrap figures/tables in text (i.e., Di Vinci style)
+%\usepackage{csquotes}  % Allows use of \enquote
+\usepackage{fullpage}
+\usepackage{rotating}
+
+\title{Measurements of Transition and Separation in Mach 6 Hypersonic Flow using Focused Laser Differential Interferometry}   % type title between braces
+\author{\normalsize A Proposal Submitted to the Faculty of Purdue University \\ \normalsize by \\ \normalsize Elizabeth K. Benitez \\ \normalsize In Partial Fulfillment of the Requirements for the Degree  of Doctor of Philosophy} 
+\date{\normalsize September 2019}        % type author(s) between braces
+% type date between braces
+
+% My custom definitions
+\input{mydefs}
+
+\begin{document}
+\maketitle
+%\tableofcontents
+
+\input{abstract}
+%
+\input{introduction}
+%
+\clearpage
+\input{apparatus_methods}
+%
+\input{preliminary_results}
+%
+\input{research_plan}
+%
+\clearpage
+\bibliographystyle{aiaa}
+\bibliography{sources}
+
+\end{document}

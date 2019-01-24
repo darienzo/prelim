@@ -1,0 +1,214 @@
+\begin{thebibliography}{10}
+\newcommand{\enquote}[1]{``#1''}
+
+\bibitem{babinsky14}
+Babinsky, H. and Harvey, J., {\em Shock wave-boundary-layer interactions\/},
+  Cambridge University Press, 2014.
+
+\bibitem{settles76}
+Settles, G., {\em An experimental study of compressible turbulent boundary
+  layer separation at high reynolds numbers\/}, Ph.D. thesis, Princeton
+  University, Princeton, New Jersey, 1976.
+
+\bibitem{stewartson69}
+Stewartson, K. and Williams, P., \enquote{Self-Induced Separation,} {\em
+  Proceedings of the Royal Society of London Series A, Mathematical and
+  Physical Sciences\/}, Vol.~312, No. 1509, September 1969, pp.~181--206.
+
+\bibitem{parziale12}
+Parziale, N., \enquote{Reflected shock tunnel noise measurement by focused
+  differential interferometry,} {\em AIAA\/}, June 2012.
+
+\bibitem{parziale13}
+Parziale, N., {\em Slender-body hypervelocity boundary-layer instability\/},
+  Ph.D. thesis, California Institute of Techology, Pasadena, California, 2013.
+
+\bibitem{parziale15}
+Parziale, N., Shepherd, J., and Hornung, H., \enquote{Observations of
+  hypervelocity boundary-layer instability,} {\em Journal of Fluid
+  Mechanics\/}, Vol.~~781, 2015, pp.~~87--112.
+
+\bibitem{fulghum_thesis}
+Fulghum, M., {\em Turbulence measurements in high-speed wind tunnels using
+  focusing laser differential interferometry\/}, Ph.D. thesis, The Pennsylvania
+  State University, State College, Pennsylvania, 2014.
+
+\bibitem{pedrotti07}
+Pedrotti, F., Pedrotti, L., and Pedrotti, L., {\em Introduction to optics\/},
+  Pearson Prentice Hall, 2007.
+
+\bibitem{gladstone1863}
+Gladstone, J. and Dale, T., \enquote{Researches on the Refraction, Dispersion,
+  and Sensitiveness of Liquids.} {\em Proceedings of the Royal Society of
+  London\/}, Vol.~12, Mar 1863, pp.~448–453.
+
+\bibitem{bogdonoff51}
+Bogdonoff, G. and Solarski, A., \enquote{A Preliminary Investigation of a Shcok
+  Wave-Turbulent Boundary Layer Interaction,} Tech. Rep. 184, Princeton
+  University Aeronautical Engineering Laboratory, November 1951.
+
+\bibitem{donaldson52}
+Donaldson, C. and Lange, R., \enquote{Study of the Pressure Rise Across Shock
+  Waves Required to Separate Laminar and Turbulent Boundary Layers,} Tech. Rep.
+  2770, NACA, September 1952.
+
+\bibitem{gadd53}
+Gadd, G., \enquote{Interactions between wholly laminar or wholly turbulent
+  boundary layers and shock waves strong enough to cause separation,} {\em
+  JAS\/}, November 1953.
+
+\bibitem{gadd54}
+Gadd, G., Holder, D., and Regan, J., \enquote{An experimental investigation of
+  the interaction between shock waves and boundary layers,} {\em Royal
+  Society\/}, Vol.~~226, No. 1165, November 1954.
+
+\bibitem{clauser54}
+Clauser, F., \enquote{Turbulent Boundary Layers in Adverse Pressure Gradients,}
+  {\em JAS\/}, August 1954.
+
+\bibitem{lange54}
+Lange, R., \enquote{Present status of information relative to the prediction of
+  shock-induced boundary-layer separation,} Tech. Rep. 3065, NACA, February
+  1954.
+
+\bibitem{bogdonoff55}
+Bogdonoff, S. and Kepler, C., \enquote{Separation of a Supersonic Turbulent
+  Boundary Layer,} {\em JAS\/}, Vol.~~22, No.~~6, 1955, pp.~~414--430.
+
+\bibitem{love55}
+Love, E., \enquote{Pressure rise associated with shock-induced boundary-layer
+  separation,} Tech. Rep. 3601, NACA, December 1955.
+
+\bibitem{chapman58}
+Chapman, D., Kuehn, D., and Larson, H., \enquote{Investigation of separated
+  flows in supersonic and subsonic streams with emphasis on the effect of
+  transition,} Tech. Rep. 1356, NACA, January 1958.
+
+\bibitem{kuehn59}
+Kuehn, D., \enquote{Experimental Investigation of the pressure rise required
+  for the incipient separation of turbulent boundary layers in two-dimensional
+  supersonic flow,} Tech. Rep. 1-21-59A, NASA.
+
+\bibitem{larson60}
+Larson, H. and Keating, S., \enquote{Transition reynolds numbers of separated
+  flows at supersonic speeds,} Tech. Rep. D-349, NASA, January 1958.
+
+\bibitem{knight17}
+Knight, D. and Mortazavi, M., \enquote{Hypersonic Shock Wave Transitional
+  Boundary Layer Interactions - A Review,} {\em AIAA Aviation Forum\/}, June
+  2017.
+
+\bibitem{smeets71}
+Smeets, G. and George, A., \enquote{Gas-Dynamic Investigations in a Shock Tube
+  using a Highly Sensitive Interferometer,} Tech. Rep. 14/71, Institut
+  Saint-Louis, 1971.
+
+\bibitem{smeets72}
+Smeets, G., \enquote{Laser interferometer for high sensitivity measurements on
+  transient phase objects,} {\em IEEE Trans. Aerosp. Electron. Syst.\/},
+  Vol.~8, No.~2, March 1972, pp.~~186--190.
+
+\bibitem{smeets73}
+Smeets, G. and George, A., \enquote{Laser-differential interferometer
+  applications in gas dynamics,} Tech. Rep. 28/73, Institut Saint-Louis, 1973.
+
+\bibitem{smeets77}
+Smeets, G., \enquote{Flow diagnostics by laser interferometry,} {\em IEEE
+  Trans. Aerosp. Electron. Syst.\/}, Vol.~13, No.~2, March 1977, pp.~~82--90.
+
+\bibitem{laderman76}
+Laderman, A. and Demetriades, A., \enquote{Detection of Boundary-Layer
+  Transition with a Laser Beam,} {\em AIAA\/}, Vol.~14, No.~1, January 1976,
+  pp.~~102--104.
+
+\bibitem{ohare85}
+{O'Hare}, J., \enquote{A Nonperturbing Boundary-Layer Transition Detector,}
+  {\em SPIE 0569, High Speed Photography, Videography, and Photonics III\/},
+  January 1985.
+
+\bibitem{azzazy87}
+Azzazy, M., Modarress, D., and Hall, R., \enquote{Optical Boundary-Layer
+  Transition Detection in a Transonic Wind Tunnel,} {\em AlAA 19th Fluid
+  Dynamics, Plasma Dynamics and Lasers Conference\/}, June 1987.
+
+\bibitem{azzazy89}
+Azzazy, M., Modarress, D., and Hall, R., \enquote{Optical Boundary-Layer
+  Transition Detection in a Transonic Wind Tunnel,} {\em AIAA Journal\/},
+  Vol.~27, No.~4, April 1989.
+
+\bibitem{salyer97}
+Salyer, T., Randall, L., Collicott, S., and Schneider, S., \enquote{Use of
+  Laser Differential Interferometry to Study Receptivity on a HemisphericalNose
+  at Mach 4,} {\em 36th AIAA Aerospace Sciences Meeting and Exhibit\/}, 1997.
+
+\bibitem{salyer00}
+Salyer, T., Collicott, S., and Schneider, S., \enquote{Feedback Stabilized
+  Laser Differential Interferometry for Supersonic Blunt Body Receptivity
+  Experiments,} {\em 38th AIAA Aerospace Sciences Meeting and Exhibit\/},
+  January 2000.
+
+\bibitem{salyer02}
+Salyer, T., {\em Laser differential interferometry for supersonic blunt body
+  receptivity experiments\/}, Ph.D. thesis, Purdue University, West Lafayette,
+  Indiana, 2002.
+
+\bibitem{segura07}
+Segura, R., {\em Oscillations in a forward-facing cavity measured using
+  laser-differential interferometry in a hypersonic quiet tunnel\/}, Master's
+  thesis, Purdue University, West Lafayette, Indiana, 2007.
+
+\bibitem{harris18}
+Harris, A., Kreth, P., Combs, C., and Schmisseur, J., \enquote{Laser
+  Differential Interferometry and Schlieren as an Approach to Characterizing
+  Freestream Disturbance Levels,} {\em AIAA\/}, January 2018.
+
+\bibitem{parziale_thesis}
+Parziale, N., {\em Slender-Body Hypervelocity Boundary-Layer Instability\/},
+  Ph.D. thesis, California Institute of Technology, Pasadena, California, 2013.
+
+\bibitem{fulghum16}
+Settles, G. and Fulghum, M., \enquote{The Focusing Laser Differential
+  Interferometer, an Instrument for Localized Turbulence Measurements in
+  Refractive Flows,} {\em Journal of Fluids Engineering\/}, Vol.~~138, October
+  2016.
+
+\bibitem{ceruzzi17}
+Ceruzzi, A. and Cadou, C., \enquote{Turbulent air jet investigation using
+  focused laser differential interferometry,} {\em AIAA\/}, July 2017.
+
+\bibitem{lawson19}
+Lawson, J., Neet, M., Grossman, I., and Austin, J., \enquote{Characterization
+  of a Focused Laser Differential Interferometer,} {\em AIAA\/}, January 2019.
+
+\bibitem{houpt18}
+Houpt, A. and Leonov, S., \enquote{Focused Laser Differential Interferometer
+  for Supersonic Boundary Layer Measurements on Flat Plate Geometries,} {\em
+  AIAA Aviation Forum\/}, June 2018.
+
+\bibitem{jewell16}
+Jewell, J., Parziale, N., Lam, K., Hagen, B., and Kimmel, R.,
+  \enquote{Disturbance and Phase Speed Measurements for Shock Tubes and
+  Hypersonic Boundary-Layer Instability,} {\em AIAA Aviation 2016\/}, June
+  2016.
+
+\bibitem{jewell19}
+Jewell, J., Hameed, A., Parziale, N., and Gogineni, S., \enquote{Disturbance
+  Speed Measurements in a Circular Jet via Double Focused Laser Differential
+  Interferometry,} {\em AIAA\/}, January 2019.
+
+\bibitem{ceruzzi19}
+Ceruzzi, A. and Cadou, C., \enquote{Simmultaneous Velocity and Density Gradient
+  Measurements using Two-point Focused Laser Differential Interferometry,} {\em
+  AIAA\/}, January 2019.
+
+\bibitem{edelman16}
+Edelman, J., {\em Secondary instabilities of hypersonic stationary crossflow
+  waves\/}, Master's thesis, Purdue University, West Lafayette, Indiana, 2016.
+
+\bibitem{sullivan12}
+Sullivan, J., Schneider, S., Liu, T., Rubal, J., Ward, C., Dussling, J., Rice,
+  C., Foley, R., Cai, Z., Wang, B., and Woodiga, S., \enquote{Quantitative
+  Global Heat Transfer in a Mach-6 Quiet Tunnel,} Tech. Rep. CR-2012-217331,
+  NASA, Feb. 2012.
+
+\end{thebibliography}
