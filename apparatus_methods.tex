@@ -77,31 +77,57 @@ To simplify explanations a coordinate system for the optical and aerodynamic sys
 
 \FloatBarrier
 \subsection{Photoreceiver}
-An Ultrafast Sensors SDX318 balance photoreceiver was used to capture the FLDI measurements.
+An Ultrafast Sensors SDX318 balanced photoreceiver was used to capture the FLDI measurements.  Balanced photoreceivers have dual photodiodes, one as a reference and one as a signal.  The output it produces is .  This photoreceiver was customized to have 3 mm diameter photodiodes, and has an 8-15 MHz 3 dB bandwidth (depending on the gain).  It is designed for IR through UV radiation (350 - 1000 nm) with a peak responsivity of 0.6 A/W at 850 nm.
+
+To test the frequency response of the photoreceiver, a circuirt with an LED was put together to be driven by an HP33120A Function Generator (see Figure \ref{fig:led_circuit}) and powered by an Agilent E3620A DC Power Supply.  The photoreceiver voltage output, signal generator ouput, and transducer voltage output from the circuit were all fed to a Tektronix MDO3014 100 MHz oscilloscope.  The LED was directed at one of the two photodiodes, with the other covered by electrical tape (see Figure \ref{fig:led_setup}).
 
 \begin{figure}[!htb]
 	\centering
-	\subfigure[Coordinate system looking upstream]{
-		\label{fig:coordinates1}
-		\includegraphics[width=0.45\textwidth]{figures/photo_ref_side.png}
+	\subfigure[Circuit used to drive LED blinking]{
+		\label{fig:led_circuit}
+		\includegraphics[width=0.45\textwidth]{figures/led_circuit.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Coordinate system looking down from above]{
-		\label{fig:coordinates2}
+	\subfigure[Setup of LED test with photoreceiver and circuit]{
+		\label{fig:led_setup}
+		\includegraphics[width=0.45\textwidth]{figures/led_testing_setup.jpg}
+	}
+	\caption{LED testing of photoreceiver}
+	\label{fig:led_test}
+\end{figure}
+
+A linear sweep of a square wave with frequencies from 100 Hz to 5 MHz was input to the circuit over the course of 500 ms.  Figure \ref{fig:photo_freq_sweep} summarizes the results of this sweep.  The photoreceiver response remained above the 3 dB power dropoff until about 2.25 MHz when inputting the LED signal to either side.  However, that does not mean the photoreceiver bandwidth is only 2.25 MHz, as the transistor driving the LED also begins dropping in voltage around this frequency; therefore, the 2.25 MHz value is a minimum bandwidth.  Higher frequencies were also looked at by inputting a continous square wave signal into the circuit at 5, 10, and 15 MHz.  Despite the lower amplitude, the photoreceiver was able to clearly track each of the higher frequencies (see Figure \ref{fig:photo_response}).
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[LED input at reference side photoreceiver voltage]{
+		\label{fig:refresp}
+		\includegraphics[width=0.45\textwidth]{figures/photo_ref_side.png}
+	}
+	\hskip 0.25truein
+	\subfigure[LED input at reference side transducer voltage]{
+		\label{fig:refinp}
 		\includegraphics[width=0.45\textwidth]{figures/photo_ref_inp.png}
 	}
 	\hskip 0.25truein
-	\subfigure[Coordinate system looking upstream]{
-		\label{fig:coordinates1}
+	\subfigure[LED input at signal side photoreceiver voltage]{
+		\label{fig:sigresp}
 		\includegraphics[width=0.45\textwidth]{figures/photo_sig_side.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[Coordinate system looking down from above]{
-		\label{fig:coordinates2}
-		\includegraphics[width=0.45\textwidth]{figures/photo_sig_inp.png}
 	}
-	\caption{Coordinate system from two different orientations}
-	\label{fig:coordinates}
+	\hskip 0.25truein
+	\subfigure[LED input at signal side transducer voltage]{
+		\label{fig:siginp}
+		\includegraphics[width=0.45\textwidth]{figures/photo_sig_inp.png}
+	}%
+	\caption{Photoreceiver response to linear frequency sweep between 100 Hz and 5 MHz}
+	\label{fig:photo_freq_sweep}
+\end{figure}
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/photo_freq_response.png}
+	\caption{Power spectra of photoreceiver response to LED blinking at 5, 10, and 15 MHz}
+	\label{fig:photo_response}
 \end{figure}
 
 \FloatBarrier
@@ -120,9 +146,11 @@ Roughness inserts were not used during these tests, so a smooth inert was placed
 
 \FloatBarrier
 \subsubsection{3.5$^{\circ}$ Cone-Cylinder-Cone}
+\hl{todo}
 
 \FloatBarrier
 \subsubsection{10$^{\circ}$ Cone-Cylinder-Cone}
+\hl{todo}
 
 \FloatBarrier
 \subsection{PCB Piezotronics Pressure Sensors}
@@ -130,6 +158,7 @@ To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B3
 
 \FloatBarrier
 \subsection{Temperature Sensitive Paint (TSP)}
+\hl{todo}
 Temperature sensitive paint (TSP) is a type of paint that allows for temperature measurements to be made across the surface of a model.  Using TSP involves coating the model in a paint that contains the molecule 99.95\% Tris(2,22-bipyridine) dichlororuthenium(II) Hexahydrate (known as Ru(bpy)).  Ru(bpy) is a luminophore molecule that emits light in a way that it is related to its temperature.  Using TSP is advantageous due to its high spatial resolution when compared to placing sensors on the surface of a model \cite{sullivan12}.
 
 The paint is formed by dissolving the Ru(Bpy) molecule in a solvent (ethanol).  A polymer coating of Urethane Clearcoat is then added to the solution, followed by an activator of paint hardener.  It is applied to the surface of the model with a paint gun after applying an insulating layer of white paint.  The white paint helps to thermally isolate the TSP from the model as well as increase the signal-to-noise ratio.
@@ -175,6 +204,7 @@ Prior to each run, several images with all lights off were captured, as well as 
 
 \FloatBarrier
 \subsection{Schmidt-Boelter Heat Transfer Gauges}
+\hl{todo}
 One Schmidt-Boelter (SB) gauge was utilized in this experiment to calibrate the TSP data.  SB gauges measure heat transfer with a thermopile, which is a series of thermocouples.  The temperature difference between these thermocouples can be measured, and from that difference heat transfer can be computed.  The primary output from the SB gauge, the heat transfer signal, was connected to a Stanford Research Systems Model SR560 amplifier with a gain of 100 and a 30 kHz filter, and the amplified signal was passed to a Tektronix oscilloscope.  Output from one of the two thermocouples was connected to an Omega MCJ cold junction compensator, whose voltage signal was sent to a multimeter.  Prior to each run, the thermocouple voltage was recorded to compute a model surface reference temperature for TSP post-processing.
 
 \FloatBarrier
