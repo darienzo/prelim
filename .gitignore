@@ -6,3 +6,5 @@
 *.log
 *.lot
 *.toc
+
+figures/photo_freq_response.fig
