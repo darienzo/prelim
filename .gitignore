@@ -6,5 +6,6 @@
 *.log
 *.lot
 *.toc
+*.synctex(busy)
 
 figures/photo_freq_response.fig

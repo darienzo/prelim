@@ -8,24 +8,41 @@
 \FloatBarrier
 \section{Facilities and Instrumentation}
 \subsection{Boeing/AFOSR Mach 6 Quiet Tunnel (BAM6QT)}
-\hl{todo}
+The hypersonic experiments of this research were conducted in the Boeing/AFOSR Mach 6 Quiet Tunnel (BAM6QT) at Purdue University.  The BAM6QT is a Ludweig tube that is capable of being run with noisy or quiet flow with run times of up to 6 seconds.  The test section is located in the latter end of the diverging section of the nozzle, and includes optical access with contoured windows.  A diagram of the tunnel can be found in Figure \ref{fig:bam6qt_diagram}.
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[width=1.0\textwidth]{figures/BAM6QTschematic-english.png}
-	\caption{Schematic of the BAM6QT}
-	\label{fig:bam6qt}
+	\input{figures/schematic.tikz}
+	\caption{BAM6QT diagram}
+	\label{fig:bam6qt_diagram}
 \end{figure}
 
+The BAM6QT consists of a 40.8 meter driver tube connected to a converging-diverging nozzle  that exhausts into a 113 cubic meter vacuum tank.  The air is heated and dried to prevent condensation from forming and liquification from occurring due to the low static temperatures reached during a run.  The tunnel uses a diaphragm system consisting of two thin aluminum sheets separated by an air gap to start.  Prior to a run, the tunnel is filled to the desired stagnation pressure everywhere upstream of the two diaphragms.  While filling, a gap pressure is maintained between the diaphragms of approximately half the upstream pressure.  Once full, if a quiet run is desired, a minimum of ten minutes is allowed to pass for the air to settle.  The diaphragms are then burst by evacuating the pressure in the gap between them; this allows the full pressure difference between the tunnel and the vacuum tank to be carried by the upstream diaphragm, causing it to burst, shortly followed by the downstream diaphragm bursting.  A shock is sent towards the vacuum tank, while an expansion wave propagates upstream.  After the expansion wave passes through the throat, the air in the driver tube begins accelerating through the nozzle and the tunnel starts.
+
+After about 200 ms, the expansion wave has reflected off the back of the driver tube and crosses the nozzle again, lowering the stagnation pressure.  The expansion wave can bounce back and forth several times during a run, reducing the stagnation pressure (and therefore the Reynolds number) each time, before the tunnel unstarts.  During the time between reflections, steady Mach 5.8 (for noisy runs) or 6 (for quiet runs) flow is achieved.  Because of this, it is possible to obtain data from a variety of Reynolds numbers in one run.
+
+To obtain quiet flow, a combination of several features are implemented to reduce disturbances in the flow and keep the boundary layer on the nozzle laminar.  The nozzle of the BAM6QT is polished to a mirror finish to reduce the presence of roughness on the surface.  Additionally, the nozzle itself is long so that the radius of curvature in the streamwise direction is large, preventing amplification of the G\"ortler instability.  Finally, bleed slots are located at the throat of the nozzle.  These slots use suction to remove the boundary layer from the nozzle so it begins again at the throat, therefore reducing the size of the boundary layer by the time it reaches the test chamber.  Together, these features allow the tunnel to operate with very low freestream noise levels (less than 0.02\%).  However, at high enough Reynolds numbers the flow will still be noisy; currently the tunnel can operate quietly at up to 155 psia stagnation pressure.
+
+To use the tunnel for a noisy run, the same steps are followed as for a quiet run with a couple of exceptions.  There is no need to wait for the air to settle, so the diaphrams can be burst upon reaching the desired stagnation pressure.  Additionally, the bleed slots are disabled.  By not restarting the boundary layer at the throat, transition occurs on the nozzle wall, resulting in a noisy run.  Since the boundary layer along the diverging portion of the nozzle is thicker without the bleed slots in use, the effective diameter of that part of the nozzle is smaller, resulting in Mach 5.8 flow, as opposed to the Mach 6 achieved during a quiet run.
+
+A Senflex hot-film array, located at the downstream end of the nozzle, is used to determine when the flow is quiet or noisy.  Figure \ref{fig:quiet_trace} shows stagnation pressures and hot film voltages for a typical noisy and quiet run.  The quiet run has much lower hot film voltage fluctuations, despite being at a higher stagnation pressure than the noisy run; however, the duration of usable data only lasts about 3 seconds for the quiet run, while it continues for more than 6 for the noisy one.  A couple of turbulent bursts can also be seen around times 1.5 and 2.5 during the quiet portion of the flow.  During data analysis, those bursts need to be excluded to determine true quiet flow performance.
+
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[width=0.75\textwidth]{figures/quiet_trace.png}
-	\caption{Stagnation pressures and hot film AC voltages during quiet run}
-	\label{fig:quiet_trace}
+	\subfigure[Noisy run (entry 2 run 9)]{
+		\label{fig:noisy_trace}
+		\includegraphics[width=0.5\textwidth]{figures/noisy_trace.png}
+	}%
+	\subfigure[Quiet run (entry 2 run 19)]{
+		\label{fig:quiet_trace}
+		\includegraphics[width=0.5\textwidth]{figures/quiet_trace.png}
+	}
+	\caption{Stagnation pressures and hot film AC voltages during 2 typical runs}
+	\label{fig:quiet_noisy_trace}
 \end{figure}
 
 \FloatBarrier
-\subsection{FLDI Optical Setups}
+\subsection{FLDI Optical Setups}		\label{sec:fldi_setups}
 Three different FLDI optical setups are defined to be used for the different tests, displayed in Figure \ref{fig:fldi_setup}.  All setups utilize a Research Electro-Optics (REO), Inc., 1.5 mW linearly polarized, frequency-stabilized 633 nm laser system (part number 32734).  Two different balanced photoreceivers were used for the various tests:  a ThorLabs PDB210A Large-Area Balanced Photodetector with a 1 MHz 3 dB bandwidth was used for the sensitivity bench tests and an Ultrafast Sensors \& Applications SDX318 Balanced Photodetector with an 8-15 MHz 3 dB bandwidth (depending on the amplification) was used for everything else.  The distances between optical components were determined with ZEMAX, and ray-tracing optical analysis software.  The criteria used for finding these values were minimizing beamwidth at the focal point, centering the focal point inside the shock tube/BAM6QT, parallizing the two beams inside the shock tube/BAM6QT, and having a beam spacing on the order of 300 $\mu$m.
 
 \begin{figure}[!htb]
@@ -40,7 +57,12 @@ Three different FLDI optical setups are defined to be used for the different tes
 		\includegraphics[width=1.0\textwidth]{figures/fldi_shocktube_clean.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[FLDI setup used with BAM6QT (setup C)]{
+	\subfigure[FLDI setup for window testing (setup C)]{
+		\label{fig:fldi_tunnel_setup}
+		\includegraphics[width=1.0\textwidth]{figures/fldi_window_test.png}
+	}
+	\hskip 0.25truein
+	\subfigure[FLDI setup used with BAM6QT (setup D)]{
 		\label{fig:fldi_tunnel_setup}
 		\includegraphics[width=1.0\textwidth]{figures/fldi_tunnel.png}
 	}
@@ -52,7 +74,9 @@ Figure \ref{fig:fldi_basic_setup} displays setup A, the simplest iteration of th
 
 Setup B (shown in Figure \ref{fig:fldi_shock_setup}) adds some complexity to setup A.  This setup was used with the shock tube.  To get the laser light to the tube, a pair of mirrors were used to bounce the two beams up and through the plexiglass windows on either side of the shock tube.  The distances between the -15 mm lens, the first 2 arcminute Wollason prism, and the 300 mm lens are adjusted such that the focal point of the beams will be located in the center of the windows.  After passing back out of the shock tube, two more mirrors are used to bounce the light back to the 120.2 mm lens, after which the system is the same as setup A.
 
-Finally, setup C is the FLDI version used with the BAM6QT.  The primary change between this version and setup B is the decoupling of the parallelizing the focusing aspects of the 300 mm lens.  In setup C, the 300 mm lens is replaced by 2 cylindrical lenses; one (L2, focal length 250 mm) is oriented to parallelize the beams and focus them in the y-direction while the other (L3, focal length 300 mm) is perpendicular to the first to focus the beams in the x-direction.  The decoupling allows the beams to compensate for the curvature of the tunnel windows, creating a focal point halfway through the tunnel that is circular in shape.  In addition to this change, the -15 mm lens is changed to a -25 mm one (denoted by L1).
+Setup C is the FLDI version used to test how the BAM6QT windows affect the measurements.  The primary change between this version and setup B is the decoupling of the parallelizing the focusing aspects of the 300 mm lens.  In setup C, the 300 mm lens is replaced by 2 cylindrical lenses; one (L2, focal length 250 mm) is oriented to parallelize the beams and focus them in the y-direction while the other (L3, focal length 300 mm) is perpendicular to the first to focus the beams in the x-direction.  The decoupling allows the beams to compensate for the curvature of the tunnel windows, creating a focal point halfway through the tunnel that is circular in shape.  In addition to this change, the -15 mm lens is changed to a -25 mm one (denoted by L1).
+
+Finally, setup D is the FLDI actually used with the BAM6QT.  It utilizes the same optical components as setup C, but differs in the physical location of those components.  Due to the height of the tunnel test section relative to the optical table, the first Wollaston (W1) and two cylindrical lenses (L2 and L3) had to be raised up in order to maintain the correct relative distances between them.  The mirrors used in setup B are once again introduced to bounce the beams upward, and W1, L2, and L3 along with the mirrors themselves, are mounted on 24 inch rods.  See Appendix \ref{sec:fldi_complete_setup} for a complete list of all components used in, as well as a scale drawing of, the BAM6QT setup of the FLDI (setup D).  Comprehensive instructions for working with this FLDI can be found in Appendix \ref{sec:fldi_instructions}.
 
 Some key features that each of these FLDI setups share is the use of quarter-wave plates for polarization and a balanced photoreceiver for detection.  The quarter-wave plates turn the linearly-polarized laser light to circularly-polarized light.  When adjusted properly, this polarization allows for independent beam rotation at Wollaston prisms by simply rotating those prisms without any further adjustments.  The balance photoreceiver also provides the benefit of increasing the signal to noise ratio by essentially doubling the signal.  Additionally, it makes calibrating the system easier as the linear portion of the infinite fringe location can be found by simply adjusting the second Wollaston until the signal is zero, indicating that the energy received by each balanced photodiode is equal.
 
@@ -76,59 +100,8 @@ To simplify explanations a coordinate system for the optical and aerodynamic sys
 \end{figure}
 
 \FloatBarrier
-\subsection{Photoreceiver}
-An Ultrafast Sensors SDX318 balanced photoreceiver was used to capture the FLDI measurements.  Balanced photoreceivers have dual photodiodes, one as a reference and one as a signal.  The output it produces is .  This photoreceiver was customized to have 3 mm diameter photodiodes, and has an 8-15 MHz 3 dB bandwidth (depending on the gain).  It is designed for IR through UV radiation (350 - 1000 nm) with a peak responsivity of 0.6 A/W at 850 nm.
-
-To test the frequency response of the photoreceiver, a circuirt with an LED was put together to be driven by an HP33120A Function Generator (see Figure \ref{fig:led_circuit}) and powered by an Agilent E3620A DC Power Supply.  The photoreceiver voltage output, signal generator ouput, and transducer voltage output from the circuit were all fed to a Tektronix MDO3014 100 MHz oscilloscope.  The LED was directed at one of the two photodiodes, with the other covered by electrical tape (see Figure \ref{fig:led_setup}).
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[Circuit used to drive LED blinking]{
-		\label{fig:led_circuit}
-		\includegraphics[width=0.45\textwidth]{figures/led_circuit.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[Setup of LED test with photoreceiver and circuit]{
-		\label{fig:led_setup}
-		\includegraphics[width=0.45\textwidth]{figures/led_testing_setup.jpg}
-	}
-	\caption{LED testing of photoreceiver}
-	\label{fig:led_test}
-\end{figure}
-
-A linear sweep of a square wave with frequencies from 100 Hz to 5 MHz was input to the circuit over the course of 500 ms.  Figure \ref{fig:photo_freq_sweep} summarizes the results of this sweep.  The photoreceiver response remained above the 3 dB power dropoff until about 2.25 MHz when inputting the LED signal to either side.  However, that does not mean the photoreceiver bandwidth is only 2.25 MHz, as the transistor driving the LED also begins dropping in voltage around this frequency; therefore, the 2.25 MHz value is a minimum bandwidth.  Higher frequencies were also looked at by inputting a continous square wave signal into the circuit at 5, 10, and 15 MHz.  Despite the lower amplitude, the photoreceiver was able to clearly track each of the higher frequencies (see Figure \ref{fig:photo_response}).
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[LED input at reference side photoreceiver voltage]{
-		\label{fig:refresp}
-		\includegraphics[width=0.45\textwidth]{figures/photo_ref_side.png}
-	}
-	\hskip 0.25truein
-	\subfigure[LED input at reference side transistor voltage]{
-		\label{fig:refinp}
-		\includegraphics[width=0.45\textwidth]{figures/photo_ref_inp.png}
-	}
-	\hskip 0.25truein
-	\subfigure[LED input at signal side photoreceiver voltage]{
-		\label{fig:sigresp}
-		\includegraphics[width=0.45\textwidth]{figures/photo_sig_side.png}
-	}
-	\hskip 0.25truein
-	\subfigure[LED input at signal side transistor voltage]{
-		\label{fig:siginp}
-		\includegraphics[width=0.45\textwidth]{figures/photo_sig_inp.png}
-	}%
-	\caption{Photoreceiver response to linear frequency sweep between 100 Hz and 5 MHz}
-	\label{fig:photo_freq_sweep}
-\end{figure}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=1.0\textwidth]{figures/photo_freq_response.png}
-	\caption{Power spectra of photoreceiver response to LED blinking at 5, 10, and 15 MHz}
-	\label{fig:photo_response}
-\end{figure}
+\subsection{PCB Piezotronics Pressure Sensors}
+To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B38 sensors were utilized, manufactured by PCB Piezotronics.  These sensors are high-pass filtered above 11 kHz and have a high frequency response limit of 1 MHz.  Therefore, their output is always sampled at a frequency of at least 2 MHz with the Tektronix oscilloscopes to satisfy the Nyquist criterion.  The PCB factory calibrations provide a single conversion ratio to reference when converting voltages to pressure fluctuations; this value was used to scale the voltages to pressure measurements.  The sensors have a stated resolution of 0.001 psi with a rise time of less than 3 $\mu$s.
 
 \FloatBarrier
 \subsection{Models}
@@ -163,49 +136,11 @@ Temperature sensitive paint (TSP) is a type of paint that allows for temperature
 
 The paint is formed by dissolving the Ru(Bpy) molecule in a solvent (ethanol).  A polymer coating of Urethane Clearcoat is then added to the solution, followed by an activator of paint hardener.  It is applied to the surface of the model with a paint gun after applying an insulating layer of white paint.  The white paint helps to thermally isolate the TSP from the model as well as increase the signal-to-noise ratio.
 
-There are two mechanisms by which the Ru(bpy) molecule returns to the ground state after absorbing photons.  The first way is by the radiative process, which results in high intensity release of photons.  The second way is by the radiationless process, where the photons are released at a lower intensity.  It has been showing by Sullivan et al.  that in the BAM6QT the radiationless process is the one that dominates \cite{sullivan12}.  The TSP can be used to measure temperature when the radiationless process is dominant.  When this happens, the intensity of the photons released from the Ru(bpy) is inversely proportional to the surface temperature at a wavelength longer than 460 nm.
-
-Figure 3, from Sullivan et al., demonstrates how the TSP works.  The model is coated with the insulating layer of white paint (with primer below that if the model is new), on top of which the TSP is painted.  Short-wave incident light strikes the surface of the TSP, where the molecule Ru(bpy) luminesces.  This light passes through a band-pass filter and is captured by a camera.  The purpose of the filter is to reduce the amount of the excitation light from the LEDs that gets through to the camera, while allowing the lower frequency emission from the Ru(bpy) to pass.  The images can then be post-processed to back out the surface temperature.
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=0.7\textwidth]{figures/tsp_process.PNG}
-	\caption{TSP system \cite{sullivan12}.}
-	\label{fig:tsp_process}
-\end{figure}
-
-The process of setting up the model with TSP involves several steps over the course of three days.  On the first day, the model is taped and dowel pins are inserted into the sensor ports to prevent paint from getting where it should not.  It is then painted with 2-3 coats of a self-etching primer, followed by 3-4 coats of white model paint (see Figure \ref{fig:tsp_white}).  The tape and dowel pins are removed, and the model is left to dry overnight.  The next day, the TSP is mixed by combining the Ru(Bpy) with ethanol, clear-coat, and an activator.  The model is sanded to achieve a smooth surface, with extra focus on the step at the top edge of the white paint.  It is then taped with the dowel pins being reinserted into the sensor ports.  The TSP is applied over the white-coat from the previous day using a paint gun to air-spray the model evenly.  8-10 coats are applied, until the model appears to be a glossy yellow (see Figure \ref{fig:tsp_final}).  The tape and dowel pins are then removed, and the model is left to dry overnight once more.  On the third day, the TSP is carefully sanded with wet sandpaper, focusing again on the step at the front edge of the paint. After the model is sufficiently smooth, the model setup process is complete.
-
-The system for acquiring the TSP signal is shown in Figure \ref{fig:TSP_setup}.  Two 460 nm blue-light LED arrays were utilized to excite the Ru(bpy) in the TSP:  a water-cooled ISSI LM2xLZ-465 LED array (on right of image) and an air-cooled ISSI LMA LM4 LED array (left).  A 14-bit ISSI PSP-CCD-M camera (center) was used with a long-pass filter to capture the images.  Both the LEDs and the camera are triggered with an Agilent 33220A Function Generator.  The entire setup was enclosed under black cloths to prevent external light sources from interfering with the signal.
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[White coat]{
-		\label{fig:tsp_white}
-		\includegraphics[width=0.45\textwidth]{figures/white.jpg}
-	}%
-	\hskip 0.25truein
-	\subfigure[Completed TSP]{
-		\label{fig:tsp_final}
-		\includegraphics[width=0.45\textwidth]{figures/tsp.jpg}
-	}
-	\caption{Temperature Sensitive Paint}
-	\label{fig:tsp}
-\end{figure}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/tsp_setup.jpg}
-	\caption{TSP acquisition system}
-	\label{fig:TSP_setup}
-\end{figure}
-
-Prior to each run, several images with all lights off were captured, as well as several other images with the LEDs illuminated, for later comparison to the TSP images taken during the tunnel run.  The camera would then be set to trigger with the beginning of the run, and would capture around 80 images at a frequency of 15 Hz during the run itself.  After the run, all the images would be read and post-processed in Matlab to find the surface temperatures and heat flux along the model. Temperature changes were found based on the changes in reflected intensity from the surface of the TSP between images taken before and during runs. The Schmidt-Boelter signal is read in and used to calibrate the TSP temperature change measurements and to determine heat flux values along the model surface.
-
 \FloatBarrier
 \subsection{Schmidt-Boelter Heat Transfer Gauges}
-\hl{todo}
-One Schmidt-Boelter (SB) gauge was utilized in this experiment to calibrate the TSP data.  SB gauges measure heat transfer with a thermopile, which is a series of thermocouples.  The temperature difference between these thermocouples can be measured, and from that difference heat transfer can be computed.  The primary output from the SB gauge, the heat transfer signal, was connected to a Stanford Research Systems Model SR560 amplifier with a gain of 100 and a 30 kHz filter, and the amplified signal was passed to a Tektronix oscilloscope.  Output from one of the two thermocouples was connected to an Omega MCJ cold junction compensator, whose voltage signal was sent to a multimeter.  Prior to each run, the thermocouple voltage was recorded to compute a model surface reference temperature for TSP post-processing.
+To calibrate the TSP measurements, Schmidt-Boelter (SB) heat transfer gauges are used.  The SB gauges consist of a series of thermocouples called a thermopile, which is used to measure heat transfer.  The voltage output from the SB gauge corresponds to the the temperature gradient between the two thermocouples, which can be used to compute the heat transfer as the thermal characteristics of the gauge are known.  One of the two thermocouples in the sensor is attached to an Omega MCJ cold junction compensator whose output is sent to a multimeter.  The voltage of that thermocouple is recorded before each run as a reference of the surface temperature of the model.
+
+One or more SB gauges are installed at locations in the model where they can be seen by the camera used for the TSP.  The signal from the thermopile is sent through a Stanford Research Systems Model SR560 amplifier using a gain of 100 and a 30 kHz filter.  This amplified signal as then sent to a Tektronix oscilloscope to be recorded during the run.  The recorded signal, along with the thermocouple voltage and the imaged TSP in a region near the SB gauge, is used to calibrate the TSP signal from just a temperature gradient map of the surface to a heat transfer one.
 
 \FloatBarrier
 \subsection{Infrared Camera Measurements}

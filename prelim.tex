@@ -15,20 +15,45 @@
 %\usepackage{xfrac} % Allows for creation of slanted fractions with command \sfrac
 
 % Other Formatting Packages
-\usepackage{multicol}  % Allows rows spanning multiple columns
-\usepackage{multirow}  % Allows columns spanning multiple rows
-\usepackage{textcomp}  % Supports other fonts for Euro, degrees, etc.
-\usepackage{booktabs}  % For fancy tables
-\usepackage{placeins}  % Creates float barrier
-\usepackage{subfigure} % Define "subfigure" environment
-\usepackage{graphicx}  % Expands graphics package
-\usepackage{capt-of}   % Put caption on something that is not a float
-\usepackage{dcolumn}   % Decimal-aligned tabular math columns
-%\usepackage{subfigmat} % Matrices of similar subfigures, aka small mulitples
-\usepackage{wrapfig}   % Wrap figures/tables in text (i.e., Di Vinci style)
-%\usepackage{csquotes}  % Allows use of \enquote
-\usepackage{fullpage}
-\usepackage{rotating}
+%\usepackage{multicol}  % Allows rows spanning multiple columns
+%\usepackage{multirow}  % Allows columns spanning multiple rows
+%\usepackage{textcomp}  % Supports other fonts for Euro, degrees, etc.
+%\usepackage{booktabs}  % For fancy tables
+%\usepackage{placeins}  % Creates float barrier
+%\usepackage{subfigure} % Define "subfigure" environment
+%%\usepackage{graphicx}  % Expands graphics package
+%\usepackage{capt-of}   % Put caption on something that is not a float
+%\usepackage{dcolumn}   % Decimal-aligned tabular math columns
+%%\usepackage{subfigmat} % Matrices of similar subfigures, aka small mulitples
+%\usepackage{wrapfig}   % Wrap figures/tables in text (i.e., Di Vinci style)
+%%\usepackage{csquotes}  % Allows use of \enquote
+%\usepackage{fullpage}
+%\usepackage{rotating}
+\usepackage{amsmath}
+\usepackage{multicol}
+\usepackage{subfigure}\usepackage[english]{babel}
+%\usepackage{graphicx}
+%\usepackage{subcaption}
+\usepackage{soul}
+
+\usepackage{listings}
+\usepackage[T1]{fontenc}
+%\usepackage{bigfoot} % to allow verbatim in footnote
+\usepackage[numbered,framed]{matlab-prettifier}
+%\lstMakeShortInline[style=Matlab-editor]~
+
+\usepackage{blindtext}
+\usepackage{placeins}
+\usepackage{siunitx}
+\usepackage{url}
+\usepackage{amssymb}
+\usepackage{mdframed}
+
+\usepackage{titlesec}
+\setcounter{secnumdepth}{4}
+
+\usepackage{tikz,xcolor}
+\usetikzlibrary{calc,intersections,arrows.meta}
 
 \title{Measurements of Transition and Separation in Mach 6 Hypersonic Flow using Focused Laser Differential Interferometry}   % type title between braces
 \author{\normalsize A Proposal Submitted to the Faculty of Purdue University \\ \normalsize by \\ \normalsize Elizabeth K. Benitez \\ \normalsize In Partial Fulfillment of the Requirements for the Degree  of Doctor of Philosophy} 
@@ -54,7 +79,7 @@
 \input{research_plan}
 %
 \clearpage
-\bibliographystyle{aiaa}
+\bibliographystyle{unsrt}
 \bibliography{sources}
 
 \end{document}

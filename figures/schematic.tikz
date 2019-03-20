@@ -1,0 +1,301 @@
+\begin{tikzpicture}[scale=0.65]
+	\footnotesize
+	
+	% The initial coordinate (end of driver tube)
+ 	\coordinate (O) at (0,0);
+ 	
+ 	\newif\ifdrawPHWin;
+ 	\drawPHWintrue;				% use this if you want porthole windows
+ 	%\drawPHWinfalse;   % use this if you DON'T want porthole windows
+ 	
+ 	% defining values and functions
+ 	\def\tunD{1}						% tunnel diameter
+ 	\def\tunR{0.5*\tunD}		 % tunnel radius (1/2 D, duh)
+ 	\def\flgT{0.15};				  % flange thickness
+ 	\def \flgH {0.6*\tunD};		% flange height 
+ 	 \def \dtlen {4};				  % driver tube length
+ 	 \def \bvlen {1};				  % ball valve length
+ 	 \def \sslen {1.5};				 % sliding sleeve length
+ 	 \def \difflen {1.5}	      % initial diffuser length
+ 	 \def \odifflen {2}			  % length of the diffuser section before the diaphragms
+
+ 	 \def \vacR {2*\tunD};		% vacuum tank diameter
+ 	 
+ 	 \def \bst {0.08};				  % bleed slot thickness
+ 	 \def \bsh {0.75*\vacR};   % bleed slot height
+ 	 
+ 	 \def \xo {1.25};				  % The \x and \r are nozzle
+ 	 \def \xt {1.5};                   % Bezier curve control points
+ 	 \def \xh {3};                      % You should NOT need to adjust these
+ 	 \def \xf {4};						% but if you do, \x is distance from contraction entrance
+ 	 \def \xv {6};						% and \r are relative distance inward from top of driver tube
+ 	 \def \xs {7};
+ 	 
+ 	 \def \ro {0};
+ 	 \def \rt {-0.9*\tunR};
+ 	 \def \rh {-0.5*\tunR};
+ 	 \def \rf {-0.35*\tunR};
+ 	 
+ 	 \def \winw {1.5*\tunR};	% window width 	 
+ 	 \def \phr {0.4*0.7*\tunR}; % porthole window radius
+ 	 \def \winh {0.7*\tunR};    % window height
+ 	 
+ 	 \def \th {asin(\tunR/\vacR)};			% This defines connection between vacuum and
+ 	 \def \x {\vacR*cos(\th) + \vacR};   % tunnel. You should NOT need to adjust these
+ 	
+ 	% Macros to make things easier
+ 	
+ 	% \mkflg draws a flange with the center start coordinate as the input
+ 	\def\mkflg#1{
+ 	\coordinate (T) at ($(#1)+(0,{-\flgH})$);
+ 	\coordinate(T1) at ($(#1) + ({\flgT},{\flgH})$);
+ 	\draw (T) rectangle (T1);
+	 }
+  
+   % \mkflgFill makes a filled flange (for burst diaphragms)
+ \def\mkflgFill#1{
+ 	\coordinate (T) at ($(#1)+(0,{-0.6*\tunD})$);
+ 	\coordinate(T1) at ($(#1) + ({\flgT},{0.6*\tunD})$);
+ 	\draw[fill=black] (T) rectangle (T1);
+ }
+
+	% \mktb makes a tube (a rectangle) starting at the first argument
+	% and with length defined by the second argument
+	% (First arg is the coordinate on the centerline at the initial x pos)
+ 	\def\mktb#1#2{
+ 		\coordinate (T) at ($(#1)+(0,{-\tunR})$);
+ 		\coordinate(T1) at ($(#1) + (#2,{\tunR})$);
+ 		\draw (T) rectangle (T1);
+ 	}
+ 
+   % \mvO shifts the (O) coordinate by the input distance in the x dir
+ 	\def\mvO#1{
+ 	    \coordinate (O) at ($(O) + (#1,0)$);
+ 	}
+
+	% generating driver tube
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mktb{O}{\dtlen};
+ 	\coordinate (DTLabel) at ($(O) + ({0.1*\dtlen},0)$);  % pos for label
+ 	\mvO{\dtlen};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	
+ 	% generating nozzle	
+ 	% first we define the control point coordinates
+ 	% First, the top wall
+ 	\coordinate (T) at ($(O) + (0,\tunR)$);
+ 	\coordinate (Tp) at ($(O) - (0,\tunR)$);
+ 	
+ 	\coordinate (X1) at ($(T) + (\xo,\ro)$);
+ 	\coordinate (X2) at ($(T)+(\xt,\rt)$);
+ 	\coordinate (X3) at ($(T)+(\xh,\rt)$);
+ 	\coordinate (X4) at ($(T)+(\xf,\rh)$);
+ 	\coordinate (X5) at ($(T)+(\xv,\rf)$);
+ 	\coordinate (X6) at ($(T)+(\xs,\rf)$);
+ 	
+ 	% the Xe coordinates are for connecting the two Bezier curves
+ 	\coordinate (Xe1) at ($(X2) + ({(\xh-\xt)/2},0)$);
+ 	\coordinate (Xe2) at ($(X4) + ({(\xv-\xf)/2},{(\rf-\rh)/2})$);
+ 	
+ 	% These are along the bottom wall
+ 	\coordinate (X1p) at ($(Tp) + (\xo,-\ro)$);
+ 	\coordinate (X2p) at ($(Tp)+(\xt,-\rt)$);
+ 	\coordinate (X3p) at ($(Tp)+(\xh,-\rt)$);
+ 	\coordinate (X4p) at ($(Tp)+(\xf,-\rh)$);
+ 	\coordinate (X5p) at ($(Tp)+(\xv,-\rf)$);
+ 	\coordinate (X6p) at ($(Tp)+(\xs,-\rf)$);
+ 	
+ 	\coordinate (Xpe1) at ($(X2p) + ({(\xh-\xt)/2},0)$);
+ 	\coordinate (Xpe2) at ($(X4p) + ({(\xv-\xf)/2},{(-\rf+\rh)/2})$);
+ 	
+ 	% labelling coordinates
+ 	\coordinate (CTLabel) at (X1p);
+ 	\coordinate (NozLabel) at (X5p);
+ 	
+	% draw the nozzle
+ 	\draw (T)
+ 	.. controls (X1) and (X2) .. (Xe1)
+ 	.. controls (X3) and (X4) .. (Xe2)
+ 	.. controls (X5) .. (X6);
+ 	\draw (Tp)
+ 	.. controls (X1p) and (X2p) .. (Xpe1)
+ 	.. controls (X3p) and (X4p) .. (Xpe2)
+ 	.. controls (X5p) .. (X6p);
+ 	
+ 	% aft structures
+ 	% first diffuser
+ 	\mvO{\xs};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mktb{O}{\difflen};
+ 	\mvO{\difflen};
+ 	
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	
+ 	\mktb{O}{\odifflen};
+ 	\mvO{\odifflen};
+ 	
+ 	% burst diaphragms
+ 	\mkflgFill{O};
+ 	\mvO{\flgT};
+ 	
+ 	\coordinate (BDLabel) at ($(O) + (0,{-\flgH})$);
+ 	
+ 	% setting coordinates for fast valve, above the center of the burst diaphragms
+ 	\coordinate (BSV) at ($(O) + (0,\bsh) + (0,{\tunR+\rt})$);
+ 	\coordinate (BSVl) at ($(O) + (0,\bsh-\bst) + (0,{\tunR+\rt})$);
+ 	\coordinate (BSVu) at ($(O) + (0,\bsh+\bst)+ (0,{\tunR+\rt})$);
+ 	
+ 	% continuing with burst diaphragms
+ 	\mkflgFill{O};
+ 	\mvO{\flgT};
+ 	
+ 	% ball valve
+ 	\mktb{O}{\bvlen};
+ 	\coordinate (BVLabel) at ($(O) + ({0.5*\bvlen},{-\tunR})$);
+ 	\mvO{\bvlen};
+ 	
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	
+ 	% sliding sleeve
+ 	\coordinate (T) at ($(O) + (0,{\tunR})$);
+ 	\coordinate (Tp) at ($(O) + (0,{-\tunR})$);
+ 	\coordinate (Q) at ($(T) + (\sslen,0)$);
+ 	\coordinate (Qp) at ($(Tp) + (\sslen,0)$);
+ 	
+ 	\draw (T)--(Q);
+ 	\draw (Tp)--(Qp);
+ 	\coordinate (SSLabel) at (Q);
+ 	
+ 	% These are magic numbers to define the sliding sleeve
+ 	% separation gap. They should be fine unless you need
+ 	% a really small or large figure
+ 	\coordinate (R) at  ($(T) + (0.2*\tunD,0.05*\tunD)$);
+ 	\coordinate (Rp) at  ($(Tp) + (0.2*\tunD,-0.05*\tunD)$);
+ 	\coordinate (S) at ($(R)+(\sslen,0)$);
+ 	\coordinate (Sp) at ($(Rp)+(\sslen,0)$);
+ 	
+ 	\draw (R)--(S);
+ 	\draw (Rp)--(Sp);
+ 	
+ 	% sliding sleeve horizontal gap
+ 	\mvO{\sslen};
+ 	\mvO{0.2*\tunD};
+ 	
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	\mkflg{O};
+ 	\mvO{\flgT};
+ 	
+ 	% vacuum tank, 0.75 is length of tube to vacuum tank
+ 	\coordinate (T) at ($(O) + (0,{\tunR})$);
+ 	\coordinate (Q) at ($(T) + (0.75,0)$);
+ 	\coordinate (Tp) at ($(O) + (0,{-\tunR})$);
+ 	\coordinate (Qp) at ($(Tp) + (0.75,0)$);
+ 	
+ 	\draw (T)--(Q) coordinate (S);
+ 	\draw (Tp)--(Qp) coordinate (Sp);
+ 	
+ 	% getting starting point for arc and ending points
+ 	\coordinate (E) at ($(S)+({\x},{-\tunR})$);
+ 	\coordinate (BSendu) at ($(E)+(-\vacR,\bsh+\bst+\tunR+\rt)$);
+ 	\coordinate (BSendl) at ($(E)+(-\vacR,\bsh-\bst+\tunR+\rt)$);
+ 	
+ 	\coordinate (VacLabel) at ($(E) + (-\vacR,0)$);
+ 	
+   % draw two arcs from the back end to each of the tube surfaces
+ 	\draw[name path=uparc] (E) arc(0:{180-\th}:\vacR);
+ 	\draw (E) arc(0:{-180+\th}:\vacR);
+ 	
+ 	% bleed slot
+ 	\coordinate (BS1) at ($(Xe1)+(\bst,0)$);
+ 	\coordinate (BS2) at ($(Xe1)+(-\bst,0)$);
+ 	
+ 	\coordinate (B1u) at ($(BS1) + (0,{\bsh-\bst})$);
+ 	\coordinate (B2u) at ($(BS2) + (0,{\bsh+\bst})$);
+ 	
+ 	\coordinate (BSLabel) at (B1u);
+ 	
+ 	\draw (BS1) -- (B1u)--(BSVl);
+ 	\draw (BS2) -- (B2u)--(BSVu);
+
+ 	% we need to find coordinates where slot
+ 	% intersects the vacuum tank
+ 	\path[name path=A] (BSVl)--(BSendl);		% path is like draw, but doesn't actually draw
+ 	\path[name path=B] (BSVu)--(BSendu);
+ 	
+ 	% draw up to intersections
+ 	\draw [name intersections={of=uparc and A, by=x}] (BSVl)--(x);
+ 	\draw [name intersections={of=uparc and B, by=x}] (BSVu)--(x);
+ 	
+ 	% make the fast valve
+ 	\filldraw[fill=white,draw=black] (BSV) circle [radius=2.5*\bst];
+ 	
+ 	 \coordinate (X1) at ($(BSV) + ({-cos(45)*2.5*\bst},{sin(45)*2.5*\bst})$);
+ 	\coordinate (X2) at ($(BSV) + ({cos(45)*2.5*\bst},{-sin(45)*2.5*\bst})$);
+ 	\coordinate (X3) at ($(BSV) + ({-cos(45)*2.5*\bst},{-sin(45)*2.5*\bst})$);
+ 	\coordinate (X4) at ($(BSV) + ({cos(45)*2.5*\bst},{sin(45)*2.5*\bst})$);
+ 	
+ 	\draw (X1) -- (X2);
+ 	\draw (X3)--(X4);
+ 	
+ 	% window
+ 	\coordinate (W1) at ($(X6) + ({-0.3*\tunR},{-0.3*\tunR})$);
+ 	\coordinate (W2) at ($(W1) + ({-\winw},{-\winh})$);
+ 	
+ 	\draw (W1) rectangle (W2);
+ 	
+ 	\coordinate (WinLabel) at ($(W1)+({-0.5*\winw},0)$);
+ 	
+ 	\ifdrawPHWin
+ 	\coordinate (PH1) at ($(W1) + ({-\phr-0.1*\winw},{-0.5*\winh})$);
+ 	\coordinate (PH2) at ($(PH1) + ({-2*\phr-0.1*\winw},0)$);
+	\draw (PH1) circle [radius=\phr];
+	\draw(PH2) circle [radius=\phr];
+	\fi
+	
+	% labels
+	\node [right] at (DTLabel){Driver Tube};
+	
+ 	\coordinate (CTLabPt) at ($(CTLabel) + (0,{-\tunR})$) ;
+ 	\node [below] at (CTLabPt) {Contraction};
+ 	\draw [-Stealth] (CTLabPt.north) -- (CTLabel.south);
+ 	
+ 	\coordinate (NozLabPt) at ($(NozLabel) + (-1.2*\tunR,{-0.7*\tunR})$);
+ 	\node [below] at (NozLabPt) {0.242 m Nozzle};
+ 	\draw [-Stealth] (NozLabPt.north) -- (NozLabel.south);
+ 	
+ 	\coordinate (BDLabPt) at ($(BDLabel) + (-2*\tunR,-0.75*\tunR)$);
+ 	\node [below] at (BDLabPt) {Burst Diaphragms};
+ 	\draw [-Stealth] (BDLabPt.north) -- (BDLabel.south);
+ 	
+ 	\coordinate (BVLabPt) at ($(BVLabel) + ({2*\tunR},{-2.5*\tunR})$);
+ 	\coordinate (Z) at ($(BVLabPt) + (0,\tunR)$);
+ 	
+ 	\node [below] at (BVLabPt) {Ball Valve};
+ 	\draw [-Stealth] (BVLabPt.north)--(Z)--(BVLabel.south);
+ 	
+ 	\coordinate (SSLabPt) at ($(SSLabel) + ({-\tunR},{\tunR})$);
+ 	\node [] at (SSLabPt) {Sliding Sleeve};
+ 	\draw [-Stealth] (SSLabPt.south)--(SSLabel.north);
+ 	
+ 	\node at (VacLabel) {Vacuum Tank};
+ 	
+ 	\node [above right,yshift={1.5*\tunR}] at (BSLabel) {Bleed-Slot Suction};
+ 	
+ 	\coordinate (WinLabPt) at ($(WinLabel) + (0,{\tunR})$);
+ 	\node [above] at (WinLabPt) {Windows};
+ 	\draw [-Stealth] (WinLabPt.south) -- (WinLabel);
+\end{tikzpicture}
