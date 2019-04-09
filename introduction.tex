@@ -6,13 +6,6 @@
 
 
 \section{Introduction}
-
-The hypersonic regime (generally defined by flow with a Mach number greater than 5) is of growing interest to our nation and the world.  Hypersonic vehicles are being developed by the US, China, and Russia for scientific and defense purposes, while the ever-growing number of launch vehicles in the expanding space industry also encounter hypersonic flow.  However, despite the large interest, transition in hypersonic flow is not well understood.  In particular, separated flow due to shock-boundary interactions on a compression corner may be creating instabilities in the high speed flow.  This scenario is a common occurrence on control surfaces, and understanding transition on such surfaces is extremely important for computing heating and other aerodynamic properties that affect controllability and material survivability.  This dissertation research is helping to explore this problem.
-
-Traditional high-speed wind tunnels are frequently used in hypersonic research, but are not entirely accurate representations of real flight.  Turbulent boundary layers on the tunnel wall can radiate noise onto the model being tested, causing transition and ultimately altering the heating and separation conditions of the model.  The Boeing/Air Force Mach 6 Quiet Tunnel (BAM6QT) at Purdue maintains laminar boundary layers on the tunnel wall, significantly reducing the radiated noise and allowing for results that better match what has been measured in flight tests.  This unique facility coupled with a new interferometer are what allow this research to take place.
-
-Many experimental tests performed used surface-based sensors such as PCBs, Kulites, and Schmidt-Boelters.  These sensors work well, but are limited in the fact that they can only measure pressure or temperature fluctuations along the model surface.  Off-the-surface options such as pitot probes or hot wires introduce an intrusion to the flow, which can change the features of the flow they were designed to measure.  Current optical techniques also have drawbacks.  For example, Schlieren imaging integrates signal across the flowfield, while PIV requires seeding the flow with particles; both techniques are limited in time resolution by the speed of the camera used.  This research involves developing a fast, non-intrusive optical technique called focused laser differential interferometry (FLDI) to obtain high-speed, spatially resolved measurements of density fluctuations in the flow off the surface of the model.  An FLDI is a common-path interferometer that is unique in that it has the ability to suppress a signal outside of its sensitive region.  This ability allows it to effectively reduce the impact of the boundary layer of a wind tunnel on desired measurements.  The FLDI will allow previously never before done high speed measurements to be made inside a hypersonic separation bubble in quiet flow, and from that data the instabilities of the separated region and their effects on hypersonic transition can be studied.
-
 \subsection{Research Objectives}
 The proposed research project involves creating a focused laser differential interferometer and then using it to study the instability effects of flow separation.  This data will add to what is already known of pressure and heat transfer fluctuations along the surface at separation, and will provide high-speed, spatially resolved measurements of density fluctuations inside the separated flow itself.  Specific research objectives are summarized below:
 
@@ -90,48 +83,7 @@ When the shock to be traversed is sufficiently strong, the boundary layer can se
 	\label{fig:sep_ramp}
 \end{figure}
 
-Separation in supersonic flows is defined by a free-interaction process as the boundary layer interacts with the inviscid freestream.  Chapman, Kuehn, and Larson coined the term "free interaction" in their 1958 report, where they confirmed the independence of the flow solution from direct influences such as downstream geometry and source of separation \cite{chapman58}.  In their analysis, they provide a simple derivation of this concept, beginning with the steady momentum equation including viscosity (Equation \ref{eq:steady_momentum}):
-\begin{align}
-p = p_{inviscid} + \frac{\rho_eu_e^2}{\sqrt{M_e^2 - 1}}\frac{d\delta}{dx} \label{eq:steady_momentum}
-\end{align}
-where $p$ is the pressure at a given location, $p_{inviscid}$ is the pressure due to inviscid flow, $\rho_e$ is the boundary layer edge density, $u_e$ is the edge velocity, $M_e$ is the edge Mach number, and $\frac{d\delta}{dx}$ is the rate of boundary layer growth (with $\delta$ being the displacement thickness of the boundary layer).  Nondimensionalizing this equation with dynamic pressure $q_e = \frac{1}{2}\rho_eu_e^2$, it becomes:
-\begin{align}
-\frac{p - p_{inviscid}}{q_e} = \frac{2}{\sqrt{M_e^2 - 1}}\frac{d\delta}{dx}	\label{eq:momentum_nondim}
-\end{align}
-
-If the subscript $i$ is used to define quantities at the beginning of the interaction region (that is, at the point most downstream that is immediately upstream of any SBLI effects), Equation \ref{eq:steady_momentum} can be rewritten as:
-\begin{align}
-\frac{p - p_i}{q_i} &= \frac{2}{\sqrt{M_i^2 - 1}}\frac{d\delta}{dx}	\label{eq:momentum_nondim2}
-\end{align}
-since the differences in value of the flow states at interaction onset and those in the inviscid region should be negligible.
-
-Assuming the boundary layer grows at a small rate and using a characteristic length of the interaction region, $l_i$, an order of magnitude analysis can be done on Equation \ref{eq:momentum_nondim2}, resulting in the relationship below:
-\begin{align}
-\frac{p - p_i}{q_i} &\sim \frac{\delta}{l_i\sqrt{M_i^2 - 1}}	\label{eq:momentum_oom}
-\end{align}
-
-Next, the boundary layer equation for viscous flows (Equation \ref{eq:boundary_layer}) is introduced.  For this application, Equation \ref{eq:boundary_layer} is applied near the wall, where $u = v = 0$, shown by Equation \ref{eq:bl_wall} (with the subscript $w$ denoting the position at the wall).  Assuming small gradients, an order of magnitude analysis applied at the beginning of the interaction region results in the relationship of Equation \ref{eq:bl_wall_small}.
-\begin{align}
-\rho u\frac{\delta u}{\delta x} + \rho v\frac{\delta u}{\delta y} &= -\frac{dp}{dx} + \frac{\delta\tau}{\delta y}		\label{eq:boundary_layer}	\\
-\frac{dp}{dx} &= \left(\frac{\delta\tau}{\delta y}\right)_w		\label{eq:bl_wall}	\\
-\frac{p - p_i}{l_i} &\sim \frac{\tau_{wi}}{\delta}				\label{eq:bl_wall_small}
-\end{align}
-
-Multiplying Equations \ref{eq:momentum_oom} and \ref{eq:bl_wall_small} by each other and the term $\frac{l_i}{q_i}$ and then taking the square root leads to the following relationship:
-\begin{align}
-\frac{p - p_i}{q_i} &\sim \left(\frac{\tau_{wi}}{q_i\sqrt{M_i^2 - 1}}\right)^{1/2}	\label{eq:mult1}
-\end{align}
-Dividing Equation \ref{eq:momentum_oom} by \ref{eq:bl_wall_small} gives the relationship:
-\begin{align}
-\frac{l_i}{\delta} &\sim \frac{q_i}{\tau_{wi}\sqrt{M_i^2 - 1}}		\label{eq:div1}
-\end{align}
-Using the nondimensional coefficient of skin friction, $c_f = \frac{\tau_w}{q}$, these two relationships can be rewritten:
-\begin{align}
-\frac{p - p_i}{q_i} &\sim \sqrt{c_f}(M_i^2 - 1)^{-1/4}				\label{eq:mult2}	\\
-\frac{l_i}{\delta} &\sim \frac{1}{\sqrt{c_f}}(M_i^2 - 1)^{-1/4}		\label{eq:div2}
-\end{align}
-
-For hypersonic flows, $\sqrt{M_i^2 - 1} \approx M_i$, so these relationships can be reduced to:
+Separation in supersonic flows is defined by a free-interaction process as the boundary layer interacts with the inviscid freestream.  Chapman, Kuehn, and Larson coined the term "free interaction" in their 1958 report, where they confirmed the independence of the flow solution from direct influences such as downstream geometry and source of separation \cite{chapman58}.  For hypersonic flows, the "free interaction" relationships can be reduced to:
 \begin{align}
 \frac{p - p_i}{q_i} &\sim \sqrt{c_fM_i}								\label{eq:mult3}	\\
 \frac{l_i}{\delta} &\sim \frac{1}{\sqrt{c_fM_i}}					\label{eq:div3}

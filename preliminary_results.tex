@@ -35,8 +35,23 @@ The RMS of the trace with the mean subtracted out is 0.018 nm.  Therefore, it ca
 It should be noted that this was a best-case measurement made with setup A and no external noise-producing events (such as the air conditioning or vacuum pump running).  When these environmental noise generators are included, the sensitivity drops to $\lambda/14,000$.  However, this value is still sufficient for these tests.
 
 \FloatBarrier
-\subsubsection{Spatial Sensitivity}
-\hl{todo}
+\subsection{Acoustic Sensitivity}
+The first test performed on the FLDI was to determine whether the interferometer was sensitive enough to pick up acoustic waves.  A sine tone generator app with an HTC Pixel XL smartphone was used to play pure sine tones.  The speaker of the phone was pointed roughly towards the focus of the beams and tones between 1 and 12 kHz were played out.  The signal was recorded for 10 seconds at a frequency of 500 kHz.  Figure \ref{fig:tone_psds} shows the power spectra from 0.1 second selections of each tone.  The frequencies of the tones are clearly distinguishable above the noise floor.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=0.75\textwidth]{figures/sine_tones.png}
+	\caption{PSDs in response to pure sine tones of various frequencies}
+	\label{fig:tone_psds}
+\end{figure}
+
+In addition to pure sine tones, music was also played from the phone while pointed at the FLDI.  20 seconds of FLDI voltages were recorded at a frequency of 250 kHz.  This voltage signal was then played back through Matlab and the recorded song was audibly recognizable.
+
+\FloatBarrier
+\subsection{Spatial Sensitivity}
+A 1 mm diameter needle-nozzle on an airgun was used to produce a jet to test the spatial sensitivity of the FLDI.  The airgun was mounted on a Newport ULTRAlign 562-XYZ Steel Linear Stage with 13 mm translation capability, which was itself mounted on a Newport UMR8.51 Double-Row Ball Bearing Linear Stage with 50 mm translation, allowing total translation in the z-direction of 63 mm.  The stagnation pressure was set to 10 psia for all tests.
+
+Figure \ref{fig:spatial_rms} shows the normalized phase change measured by the FLDI when the air gun nozzle was 1, 4, and 7 mm away from the beams in the y-direction.  The jet was shifted along the x-axis near $z = 0$ until the maximum signal was seen, and then translated along the z-axis to determine the signal falloff with distance from the focus.  The FLDI showed the same changes in optical axis sensitivity with distance from the jet nozzle that has been seen by Fulghum \cite{fulghum16,fulghum_thesis} and Cerruzzi \cite{ceruzzi17} in the past; as the jet moves away from the beams, the normalized sensitivity region broadens.  Fulghum's results for a similar test can be seen in Figure \ref{fig:spatial_rms_fulghum}.  Fulghum's test involved an air jet with a 1 mm nozzle at 30 psia stagnation pressure, and in his setup  $D$ is the jet diameter, $z_0$ is the $z$-location of the focal points, and the $x$ axis is equivalent to the $y$ axis from this work (distance from the beams in the plane of the beam separation).
 
 \begin{figure}[!htb]
 	\centering
@@ -45,13 +60,15 @@ It should be noted that this was a best-case measurement made with setup A and n
 		\includegraphics[width=0.45\textwidth]{figures/z_sensitivity.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Normalized RMS found by Fulghum \cite{fulghum14}]{
-		\label{fig:spatial_rms_normal}
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}]{
+		\label{fig:spatial_rms_fulghum}
 		\includegraphics[width=0.45\textwidth]{figures/fulghum_z_sensitivity.png}
 	}
 	\caption{Normalized RMS of phase change caused by a small turbulent jet translated along the optical axis.}
 	\label{fig:spatial_sensitivity}
 \end{figure}
+
+The spatial sensitivity along the $x$-axis, perpendicular to the optical axis as well as the plane of beam separation.  The results are summarized in Figure \ref{fig:spatial_x_rms}.  Note that the air jet had a nozzle of 1 mm, so the sensitivity could not be measured much smaller than that physical constraint.  The actual beam widths, however, were less than 50 $\mu$m, so the actual $x$-axis sensitivity is likely on that scale as no signal should be obtainable by the FLDI where no laser is present.  As before, the test was repeated for several $y$ values between 1 and 7 mm and the trends found were similar to those seen by Fulghum \cite{fulghum16,fulghum_thesis} and Ceruzzi \cite{ceruzzi17}.  Figure \ref{fig:spatial_x_rms_fulghum} shows the results Fulghum got from a similar test.  As before, both tests show that, with increasing distance from the beams, the normalized RMS of the phase change decreases and widens.  Additionally, when the nozzle gets close enough to the beams, there is a dip in signal near $z=0$mm due to the FLDI measuring the potential core of the turbulent jet.  In this core, the flow is not yet turbulent, and the fluctuations are therefore decreased.  However, as the nozzle moves away from the beams, the fluctuation measurements become gaussian.
 
 \begin{figure}[!htb]
 	\centering
@@ -60,13 +77,15 @@ It should be noted that this was a best-case measurement made with setup A and n
 		\includegraphics[width=0.45\textwidth]{figures/x_sensitivity_norm.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Normalized RMS found by Fulghum \cite{fulghum14}]{
-		\label{fig:spatial_x_rms_normal}
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}]{
+		\label{fig:spatial_x_rms_fulghum}
 		\includegraphics[width=0.45\textwidth]{figures/fulghum_x_sensitivity.png}
 	}
-	\caption{Normalized RMS of phase change caused by a small turbulent jet translated perpendicular to optical axis.  Note that Fulghum's y-axis is equivalent to this project's x-axis.}
+	\caption{Normalized RMS of phase change caused by a small turbulent jet translated perpendicular to optical axis.  Note that Fulghum's $y$-axis is equivalent to the $x$-axis in this research.}
 	\label{fig:spatial_x_sensitivity}
 \end{figure}
+
+To get an overall picture of the spatial sensitivity for the simple FLDI, a complete grid was tested with the air jet.  Measurements were made at 2 mm intervals across 20 mm along the $z$-axis, and at 0.1 mm intervals across 2 mm along the $x$-axis.  The airgun nozzle was 4 mm away from the beams in the $y$-axis.  The resulting phase change RMS values are plotted in Figure \ref{fig:3dsensitivity}.
 
 \begin{figure}[!htb]
 	\centering
@@ -76,54 +95,84 @@ It should be noted that this was a best-case measurement made with setup A and n
 \end{figure}
 
 \FloatBarrier
-\subsubsection{Frequency Sensitivity}
-\hl{todo}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=0.75\textwidth]{figures/sine_tones.png}
-	\caption{PSDs in response to pure sine tones of various frequencies}
-	\label{fig:tone_psds}
-\end{figure}
-
-\FloatBarrier
 \subsection{FLDI Sensitivity through Tunnel Windows}
 \subsubsection{Beam Uniformity}
+Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams for the traditional and BAM6QT versions.  The traditional version maintains gaussian beams at the foci, while the beam profiles for the BAM6QT version is distorted.  Additionally, the BAM6QT foci are not as small and circular as the traditional ones; the traditional foci measured around 26 $\mu$m across with a 168 $\mu$m separation while the BAM6QT foci were between 50 and 100 $\mu$m across with a 103 $\mu$m separation.
 \hl{todo}
 
 \begin{figure}[!htb]
 	\centering
-	\subfigure[Unexpanded beams near focus]{
-		\label{fig:unexpanded}
-		\includegraphics[width=0.45\textwidth]{figures/unexpanded_beams.png}
+	\subfigure[Traditional FLDI setup beam foci]{
+		\label{fig:fldi_foci}
+		\includegraphics[width=0.45\textwidth]{figures/fldi_focus.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Expanded beams near focus]{
-		\label{fig:expanded}
-		\includegraphics[width=0.45\textwidth]{figures/expanded_beams.png}
+	\subfigure[BAM6QT FLDI setup beam foci]{
+		\label{fig:window_foci}
+		\includegraphics[width=0.45\textwidth]{figures/window_focus.png}
 	}
-	\caption{Comparison of unexpanded vs. expanded beams through tunnel windows}
-	\label{fig:tone_psds}
+	\caption{FLDI beam foci for the traditional setup (without any windows) and the BAM6QT setup (with the Plexiglas\texttrademark\ contoured windows)}
+	\label{fig:beam_foci}
 \end{figure}
 
+
 \FloatBarrier
-\subsubsection{Frequency Sensitivity}
+\subsection{Acoustic Sensitivity}
 \hl{todo}
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[width=0.75\textwidth]{figures/setup2_overlap.png}
+	\includegraphics[width=0.75\textwidth]{figures/sine_tones_window.png}
 	\caption{Beam overlap (as a percent of total beam area) about the focal point of the FLDI (setup A)}
-	\label{fig:setup2_overlap}
+	\label{fig:sine_tones_window}
 \end{figure}
 
 \FloatBarrier
-\subsubsection{Spatial Sensitivity}
-\hl{todo}
+\subsection{Spatial Sensitivity}
+Figure \ref{fig:sensitivity} compares the optical axis sensitivity of the simple FLDI (setup A) and the BAM6QT FLDI (setup D).  The normalized data is from the $y=4$mm air jet test.  A Lorentz curve was fitted to the data to allow for extrapolation at further locations.  The "sensitivity region", defined by a $1/e$ falloff of the signal, was seen to be about 35 mm for the traditional FLDI setup, but stretched out to near 65 mm for the BAM6QT version.  It is believed that this extension of the sensitivity region is due to the nonuniformity of the beams after they pass through the tunnel windows; the Plexiglas\texttrademark\ material is not optical grade, and as the beams are expanded before the windows they must pass through a not-insignificant portion of the window.  This traversal leads to localized hot-spots in the beams' intensities, which remain distinct in the two beams at further locations from the focus despite the beams' overlap.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Simple FLDI setup sensitivity (setup A)]{
+		\label{fig:fldi_sensitivity}
+		\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[BAM6QT FLDI setup sensitivity (setup D)]{
+		\label{fig:window_sensitivity}
+		\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm_window.png}
+	}
+	\caption{FLDI signal response to jet traversing along optical axis}
+	\label{fig:sensitivity}
+\end{figure}
 
 \FloatBarrier
 \subsection{Shock Tube Measurements}
-\hl{todo}
+Initial basic testing of the traditional FLDI was conducted with the Purdue 3-inch shock tube.  This test was conducted to check the high frequency response of the FLDI and see that it behaved similarly to previous FLDI setups from the literature.  Voltage data was recorded at a rate of 250 MHz for 4 ms triggered by a PCB sensor 12 inches upstream of the FLDI beams.  Figure \ref{fig:shock_spectrogram} shows a spectrogram of a sample run from the shock data.  The shock passes the FLDI foci just around time 0.25 ms, where a broadband response can be seen.  The reflected noise is displayed by more broadband data around 2 ms in.
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[width=1.0\textwidth]{figures/shock_spectrogram.png}
+	\caption{Spectrogram for shock and reflection}
+	\label{fig:shock_spectrogram}
+\end{figure}
+
+Figure \ref{fig:shock_plots} shows the density time trace of the shock passing the FLDI just after time 0.5 ms and its reflected noise near 2 ms (Figure \ref{fig:shock_drho}), as well as a few power spectra from different times during the run (Figure \ref{fig:shock_psd}).  The power spectra were taken before the shock passes, as the shock passes, and as the reflected noise passes the FLDI, with 0.5 ms of data used for each sample.  The results are qualitatively similar to what Jewell et al. saw in \cite{jewell16}.  The ringing seen for the shock data is not due to the shock amplitude being cut off in the oscilloscope, but to it extending beyond the linear region of the interference curve, causing a signal dropout (flat response) near the peak.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[FLDI density fluctuations as a function of time]{
+		\label{fig:shock_drho}
+		\includegraphics[width=0.45\textwidth]{figures/shock_drho.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PSD of density fluctuations before the shock passes, while the shock passes, and while the reflected shock/noise passes the sensitive region of the FLDI]{
+		\label{fig:shock_psd}
+		\includegraphics[width=0.45\textwidth]{figures/shock_psd.png}
+	}
+	\caption{Shock density fluctuations and PSD}
+	\label{fig:shock_plots}
+\end{figure}
 
 \FloatBarrier
 \subsection{7$^{\circ}$ Straight Cone Measurements}
@@ -139,4 +188,12 @@ It should be noted that this was a best-case measurement made with setup A and n
 
 \FloatBarrier
 \subsubsection{FLDI Results}
+\hl{todo}
+
+\FloatBarrier
+\subsection{3.5$^{\circ}$ Cone-Cylinder-Flare Measurements}
+\hl{todo}
+
+\FloatBarrier
+\subsection{10$^{\circ}$ Cone-Cylinder-Flare Measurements}
 \hl{todo}
