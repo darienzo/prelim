@@ -1,11 +1,16 @@
 # Add any directories, files, or patterns you don't want to be tracked by version control
-*.db
+*.asv
 *.aux
 *.blg
+*.bbl
+*.db
+*.gz
 *.lof
 *.log
 *.lot
+*.onetoc2
+*.syntex.gz
 *.toc
-*.synctex(busy)
 
 figures/photo_freq_response.fig
+templates/*

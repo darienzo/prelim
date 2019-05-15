@@ -105,32 +105,6 @@ To simplify explanations a coordinate system for the optical and aerodynamic sys
 
 \FloatBarrier
 \subsection{PCB Piezotronics Pressure Sensors}
-To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B38 sensors were utilized, manufactured by PCB Piezotronics.  These sensors are high-pass filtered above 11 kHz and have a high frequency response limit of 1 MHz.  Therefore, their output is always sampled at a frequency of at least 2 MHz with the Tektronix oscilloscopes to satisfy the Nyquist criterion.  The PCB factory calibrations provide a single conversion ratio to reference when converting voltages to pressure fluctuations; this value was used to scale the voltages to pressure measurements.  The sensors have a stated resolution of 0.001 psi with a rise time of less than 3 $\mu$s.
-
-\FloatBarrier
-\subsection{Models}
-\subsubsection{7$^{\circ}$ Straight Cone}
-An aluminum 7$^{\circ}$ half-angle straight cone model with a stainless steel nosetip was used to do initial testing on the FLDI apparatus.  This simple shape was chosen due to the its low-complexity; the flowfield around it is relatively well studied and therefore the density fluctuations measured with the FLDI can be checked computationally.  A drawing of this model can be found in Figure \ref{fig:7degcone}.
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=1.0\textwidth]{figures/mark2.png}
-	\caption{7$^{\circ}$ straight cone model \cite{edelman16}}
-	\label{fig:7degcone}
-\end{figure}
-
-Roughness inserts were not used during these tests, so a smooth inert was placed near the nosetip.  Additionally, no heat transfer measurements were made during the FLDI testing entries, so the position marked for the Schmidt-Boelter heat transfer gauge ("SB Position") was used instead by another PCB, labeled "PCB 0".  This position is located 11.09 inches downstream of the nose and 1.34$^{\circ}$ offset in the azimuthal direction.  PCBs 1-5 are located 12.33, 13.32, 14.31, 14.81, and 15.30 inches downstream, and -7.54$^{\circ}$, -4.73$^{\circ}$, -2.24$^{\circ}$, -1.09$^{\circ}$, and 0$^{\circ}$ off-axis, respectively.  Locations for PCBs 6-14 were not used, and instead filled with dental plaster.
-
-\FloatBarrier
-\subsubsection{3.5$^{\circ}$ Cone-Cylinder-Cone}
-\hl{todo}
-
-\FloatBarrier
-\subsubsection{10$^{\circ}$ Cone-Cylinder-Cone}
-\hl{todo}
-
-\FloatBarrier
-\subsection{PCB Piezotronics Pressure Sensors}
 To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B38 sensors were utilized, manufactured by PCB Piezotronics.  These sensors are high-pass filtered above 11 kHz and have a high frequency response limit of 1 MHz.  Therefore, their output is always sampled at 2 MHz with the Tektronix oscilloscopes to satisfy the Nyquist criterion.  The PCB factory calibrations provide a single conversion ratio to reference when converting voltages to pressure fluctuations; this value was used to scale the voltages to pressure measurements.  The PCB sensors have a stated resolution of 0.001 psi with a rise time of less than 3 $\mu$s.
 
 \FloatBarrier
@@ -139,12 +113,6 @@ To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B3
 Temperature sensitive paint (TSP) is a type of paint that allows for temperature measurements to be made across the surface of a model.  Using TSP involves coating the model in a paint that contains the molecule 99.95\% Tris(2,22-bipyridine) dichlororuthenium(II) Hexahydrate (known as Ru(bpy)).  Ru(bpy) is a luminophore molecule that emits light in a way that it is related to its temperature.  Using TSP is advantageous due to its high spatial resolution when compared to placing sensors on the surface of a model \cite{sullivan12}.
 
 The paint is formed by dissolving the Ru(Bpy) molecule in a solvent (ethanol).  A polymer coating of Urethane Clearcoat is then added to the solution, followed by an activator of paint hardener.  It is applied to the surface of the model with a paint gun after applying an insulating layer of white paint.  The white paint helps to thermally isolate the TSP from the model as well as increase the signal-to-noise ratio.
-
-\FloatBarrier
-\subsection{Schmidt-Boelter Heat Transfer Gauges}
-To calibrate the TSP measurements, Schmidt-Boelter (SB) heat transfer gauges are used.  The SB gauges consist of a series of thermocouples called a thermopile, which is used to measure heat transfer.  The voltage output from the SB gauge corresponds to the the temperature gradient between the two thermocouples, which can be used to compute the heat transfer as the thermal characteristics of the gauge are known.  One of the two thermocouples in the sensor is attached to an Omega MCJ cold junction compensator whose output is sent to a multimeter.  The voltage of that thermocouple is recorded before each run as a reference of the surface temperature of the model.
-
-One or more SB gauges are installed at locations in the model where they can be seen by the camera used for the TSP.  The signal from the thermopile is sent through a Stanford Research Systems Model SR560 amplifier using a gain of 100 and a 30 kHz filter.  This amplified signal as then sent to a Tektronix oscilloscope to be recorded during the run.  The recorded signal, along with the thermocouple voltage and the imaged TSP in a region near the SB gauge, is used to calibrate the TSP signal from just a temperature gradient map of the surface to a heat transfer one.
 
 \FloatBarrier
 \subsection{Infrared Camera Measurements}
