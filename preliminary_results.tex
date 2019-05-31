@@ -7,48 +7,29 @@
 
 \section{Preliminary Results}
 \subsection{FLDI Sensitivity}
-\subsubsection{Minimum Optical Path Length Difference}
-The minimum change in optical path length that the FLDI can obtain is computed by finding the optical path difference (OPD) of the noise floor and comparing that to the wavelength of the laser.  Figure \ref{fig:fldi_noise} displays a sample measurement of noise from the FLDI.
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[Raw trace of optical path difference]{
-		\label{fig:noise_raw}
-		\includegraphics[width=1.0\textwidth]{figures/noise_raw.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[Trace with the mean OPD subtracted out]{
-		\label{fig:noise_nomean}
-		\includegraphics[width=1.0\textwidth]{figures/noise_nomean.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[Power spectrum of the noise]{
-		\label{fig:noise_psd}
-		\includegraphics[width=1.0\textwidth]{figures/noise_psd.png}
-	}
-	\caption{FLDI noise}
-	\label{fig:fldi_noise}
-\end{figure}
-
-The RMS of the trace with the mean subtracted out is 0.018 nm.  Therefore, it can be assumed that a disturbance which causes an optical path length change greater than 0.018 nm can be picked up by the FLDI.  Since the laser used has a wavelenth of 632 nm, this corresponds to a sensitivity of approximately $\lambda/34,000$.
-
-It should be noted that this was a best-case measurement made with setup A and no external noise-producing events (such as the air conditioning or vacuum pump running).  When these environmental noise generators are included, the sensitivity drops to $\lambda/14,000$.  However, this value is still sufficient for these tests.
-
-\FloatBarrier
 \subsection{Acoustic Sensitivity}
 The first test performed on the FLDI was to determine whether the interferometer was sensitive enough to pick up acoustic waves.  A sine tone generator app with an HTC Pixel XL smartphone was used to play pure sine tones.  The speaker of the phone was pointed roughly towards the focus of the beams and tones between 1 and 12 kHz were played out.  The signal was recorded for 10 seconds at a frequency of 500 kHz.  Figure \ref{fig:tone_psds} shows the power spectra from 0.1 second selections of each tone.  The frequencies of the tones are clearly distinguishable above the noise floor.
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[width=0.75\textwidth]{figures/sine_tones.png}
+	\subfigure[No tunnel windows (setup A)]{
+		\label{fig:tone_psds}
+		\includegraphics[width=0.45\textwidth]{figures/sine_tones.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Tunnel windows (setup D)]{
+		\label{fig:sine_tones_window}
+		\includegraphics[width=0.45\textwidth]{figures/sine_tones_window.png}
+	}
 	\caption{PSDs in response to pure sine tones of various frequencies}
-	\label{fig:tone_psds}
+	\label{fig:acoustic_meas}
 \end{figure}
 
 In addition to pure sine tones, music was also played from the phone while pointed at the FLDI.  20 seconds of FLDI voltages were recorded at a frequency of 250 kHz.  This voltage signal was then played back through Matlab and the recorded song was audibly recognizable.
 
 \FloatBarrier
 \subsection{Spatial Sensitivity}
+\subsubsection{Without Tunnel Windows}
 A 1 mm diameter needle-nozzle on an airgun was used to produce a jet to test the spatial sensitivity of the FLDI.  The airgun was mounted on a Newport ULTRAlign 562-XYZ Steel Linear Stage with 13 mm translation capability, which was itself mounted on a Newport UMR8.51 Double-Row Ball Bearing Linear Stage with 50 mm translation, allowing total translation in the z-direction of 63 mm.  The stagnation pressure was set to 10 psia for all tests.
 
 Figure \ref{fig:spatial_rms} shows the normalized phase change measured by the FLDI when the air gun nozzle was 1, 4, and 7 mm away from the beams in the y-direction.  The jet was shifted along the x-axis near $z = 0$ until the maximum signal was seen, and then translated along the z-axis to determine the signal falloff with distance from the focus.  The FLDI showed the same changes in optical axis sensitivity with distance from the jet nozzle that has been seen by Fulghum \cite{fulghum16,fulghum_thesis} and Cerruzzi \cite{ceruzzi17} in the past; as the jet moves away from the beams, the normalized sensitivity region broadens.  Fulghum's results for a similar test can be seen in Figure \ref{fig:spatial_rms_fulghum}.  Fulghum's test involved an air jet with a 1 mm nozzle at 30 psia stagnation pressure, and in his setup  $D$ is the jet diameter, $z_0$ is the $z$-location of the focal points, and the $x$ axis is equivalent to the $y$ axis from this work (distance from the beams in the plane of the beam separation).
@@ -95,7 +76,25 @@ To get an overall picture of the spatial sensitivity for the simple FLDI, a comp
 \end{figure}
 
 \FloatBarrier
-\subsection{FLDI Sensitivity through Tunnel Windows}
+\subsection{With Tunnel Windows}
+Figure \ref{fig:sensitivity} compares the optical axis sensitivity of the simple FLDI (setup A) and the BAM6QT FLDI (setup D).  The normalized data is from the $y=4$mm air jet test.  A Lorentz curve was fitted to the data to allow for extrapolation at further locations.  The "sensitivity region", defined by a $1/e$ falloff of the signal, was seen to be about 35 mm for the traditional FLDI setup, but stretched out to near 65 mm for the BAM6QT version.  It is believed that this extension of the sensitivity region is due to the nonuniformity of the beams after they pass through the tunnel windows; the Plexiglas\texttrademark\ material is not optical grade, and as the beams are expanded before the windows they must pass through a not-insignificant portion of the window.  This traversal leads to localized hot-spots in the beams' intensities, which remain distinct in the two beams at further locations from the focus despite the beams' overlap.
+
+\begin{figure}[!htb]
+\centering
+\subfigure[Simple FLDI setup sensitivity (setup A)]{
+	\label{fig:fldi_sensitivity}
+	\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm.png}
+}%
+\hskip 0.25truein
+\subfigure[BAM6QT FLDI setup sensitivity (setup D)]{
+	\label{fig:window_sensitivity}
+	\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm_window.png}
+}
+\caption{FLDI signal response to jet traversing along optical axis}
+\label{fig:sensitivity}
+\end{figure}
+
+\FloatBarrier
 \subsubsection{Beam Uniformity}
 Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams for the traditional and BAM6QT versions.  The traditional version maintains gaussian beams at the foci, while the beam profiles for the BAM6QT version is distorted.  Additionally, the BAM6QT foci are not as small and circular as the traditional ones; the traditional foci measured around 26 $\mu$m across with a 168 $\mu$m separation while the BAM6QT foci were between 50 and 100 $\mu$m across with a 103 $\mu$m separation.
 \hl{todo}
@@ -113,37 +112,6 @@ Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams fo
 	}
 	\caption{FLDI beam foci for the traditional setup (without any windows) and the BAM6QT setup (with the Plexiglas\texttrademark\ contoured windows)}
 	\label{fig:beam_foci}
-\end{figure}
-
-
-\FloatBarrier
-\subsection{Acoustic Sensitivity}
-\hl{todo}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=0.75\textwidth]{figures/sine_tones_window.png}
-	\caption{Beam overlap (as a percent of total beam area) about the focal point of the FLDI (setup A)}
-	\label{fig:sine_tones_window}
-\end{figure}
-
-\FloatBarrier
-\subsection{Spatial Sensitivity}
-Figure \ref{fig:sensitivity} compares the optical axis sensitivity of the simple FLDI (setup A) and the BAM6QT FLDI (setup D).  The normalized data is from the $y=4$mm air jet test.  A Lorentz curve was fitted to the data to allow for extrapolation at further locations.  The "sensitivity region", defined by a $1/e$ falloff of the signal, was seen to be about 35 mm for the traditional FLDI setup, but stretched out to near 65 mm for the BAM6QT version.  It is believed that this extension of the sensitivity region is due to the nonuniformity of the beams after they pass through the tunnel windows; the Plexiglas\texttrademark\ material is not optical grade, and as the beams are expanded before the windows they must pass through a not-insignificant portion of the window.  This traversal leads to localized hot-spots in the beams' intensities, which remain distinct in the two beams at further locations from the focus despite the beams' overlap.
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[Simple FLDI setup sensitivity (setup A)]{
-		\label{fig:fldi_sensitivity}
-		\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[BAM6QT FLDI setup sensitivity (setup D)]{
-		\label{fig:window_sensitivity}
-		\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm_window.png}
-	}
-	\caption{FLDI signal response to jet traversing along optical axis}
-	\label{fig:sensitivity}
 \end{figure}
 
 \FloatBarrier
