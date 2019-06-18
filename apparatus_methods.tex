@@ -109,11 +109,10 @@ To get surface pressure fluctuation measurements, PCB132A31 sensors and PCB132B3
 
 \FloatBarrier
 \subsection{Temperature Sensitive Paint (TSP)}
-\hl{todo}
 Temperature sensitive paint (TSP) is a type of paint that allows for temperature measurements to be made across the surface of a model.  Using TSP involves coating the model in a paint that contains the molecule 99.95\% Tris(2,22-bipyridine) dichlororuthenium(II) Hexahydrate (known as Ru(bpy)).  Ru(bpy) is a luminophore molecule that emits light in a way that it is related to its temperature.  Using TSP is advantageous due to its high spatial resolution when compared to placing sensors on the surface of a model \cite{sullivan12}.
 
-The paint is formed by dissolving the Ru(Bpy) molecule in a solvent (ethanol).  A polymer coating of Urethane Clearcoat is then added to the solution, followed by an activator of paint hardener.  It is applied to the surface of the model with a paint gun after applying an insulating layer of white paint.  The white paint helps to thermally isolate the TSP from the model as well as increase the signal-to-noise ratio.
+Two 460 nm blue light LED arrays (one water-cooled ISSI LM2xLZ-465 and one air-cooled ISSI LMA LM4) are used to provide the excitation light to the Ru(bpy).  A 14-bit ISSI PSP-CCD-M camera with a long-pass filter captures the images used to extract the temperature values.  An Agilent 33220A Function Generator is utilized to trigger the camera and the LEDs at a frequency of 15 Hz.  A black cloth is usually draped over the setup to prevent interference from external light sources.  When combined with the data from a Schmidt-Boelter heat flux gauge, the temperatures obtained from the TSP photographs of the model can be used to compute surface heat transfer.
 
 \FloatBarrier
 \subsection{Infrared Camera Measurements}
-\hl{todo}
+An InfraTec ImageIR camera with a PEEK model is also used to measure heat transfer at the model surface.  IR thermography provides less noisy temperature measurements that are not dependent on the quality of the paint job prior to each entry, as is the case with TSP.  The InfraTec thermographic software IRBIS 3 is used to control the camera and record the temperature data.  The Purdue Infrared Registration ANd Heat transfer App (PIRAHNHA) developed by Josh Edelman is used to convert these temperature measurements to surface heat transfer.

@@ -115,53 +115,67 @@ Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams fo
 \end{figure}
 
 \FloatBarrier
-\subsection{Shock Tube Measurements}
-Initial basic testing of the traditional FLDI was conducted with the Purdue 3-inch shock tube.  This test was conducted to check the high frequency response of the FLDI and see that it behaved similarly to previous FLDI setups from the literature.  Voltage data was recorded at a rate of 250 MHz for 4 ms triggered by a PCB sensor 12 inches upstream of the FLDI beams.  Figure \ref{fig:shock_spectrogram} shows a spectrogram of a sample run from the shock data.  The shock passes the FLDI foci just around time 0.25 ms, where a broadband response can be seen.  The reflected noise is displayed by more broadband data around 2 ms in.
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=1.0\textwidth]{figures/shock_spectrogram.png}
-	\caption{Spectrogram for shock and reflection}
-	\label{fig:shock_spectrogram}
-\end{figure}
-
-Figure \ref{fig:shock_plots} shows the density time trace of the shock passing the FLDI just after time 0.5 ms and its reflected noise near 2 ms (Figure \ref{fig:shock_drho}), as well as a few power spectra from different times during the run (Figure \ref{fig:shock_psd}).  The power spectra were taken before the shock passes, as the shock passes, and as the reflected noise passes the FLDI, with 0.5 ms of data used for each sample.  The results are qualitatively similar to what Jewell et al. saw in \cite{jewell16}.  The ringing seen for the shock data is not due to the shock amplitude being cut off in the oscilloscope, but to it extending beyond the linear region of the interference curve, causing a signal dropout (flat response) near the peak.
-
-\begin{figure}[!htb]
-	\centering
-	\subfigure[FLDI density fluctuations as a function of time]{
-		\label{fig:shock_drho}
-		\includegraphics[width=0.45\textwidth]{figures/shock_drho.png}
-	}%
-	\hskip 0.25truein
-	\subfigure[PSD of density fluctuations before the shock passes, while the shock passes, and while the reflected shock/noise passes the sensitive region of the FLDI]{
-		\label{fig:shock_psd}
-		\includegraphics[width=0.45\textwidth]{figures/shock_psd.png}
-	}
-	\caption{Shock density fluctuations and PSD}
-	\label{fig:shock_plots}
-\end{figure}
-
-\FloatBarrier
 \subsection{7$^{\circ}$ Straight Cone Measurements}
-\subsubsection{Eigenfunction Signal Estimation}
-\hl{todo}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[width=0.75\textwidth]{figures/eigenfunction_diagram2.png}
-	\caption{Diagram showing density eigenfunctions along the model surface.  Beam vertical diameter is taken from measured data, while eigenfunction values and boundary layer thickness is from STABL computations.  A zoomed-in view of the focal area is shown below the plot to get an idea of the size of the focus as compared to the boundary layer.}
-	\label{fig:eigen_diagram}
-\end{figure}
-
-\FloatBarrier
-\subsubsection{FLDI Results}
 \hl{todo}
 
 \FloatBarrier
 \subsection{3.5$^{\circ}$ Cone-Cylinder-Flare Measurements}
+PCB, TSP, and FLDI measurements have been made on the 3.5$^{\circ}$ cone-cylinder-flare model.  Figure \ref{fig:3_5deg_pcb} displays some of the PCB pressure fluctuation measurements at various Reynolds numbers and downstream positions.  Second mode fluctuations are apparent on the cone section between 200 and 300 kHz at Reynolds numbers \num{1.0e7}/m (corresponding to 115 psia) and above.  It appears that the fluctuations from second mode along the flare (found between 100 and 150 kHz) seem to have transmitted upstream to the cone and cylinder segments, most likely through electrical interference.
+
 \hl{todo}
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[PCB on Cone (0.387 m downstream)]{
+		\label{fig:3_5deg_pcb_5}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb_5.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Cylinder (0.511 m downstream)]{
+		\label{fig:3_5deg_pcb_8}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb_8.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.600 m downstream)]{
+		\label{fig:3_5deg_pcb_11}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb_11.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.701 m downstream)]{
+		\label{fig:3_5deg_pcb_13}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb_13.png}
+	}
+	\caption{Pressure fluctuations along 3.5$^{\circ}$ cone-cylinder-flare model}
+	\label{fig:3_5deg_pcb}
+\end{figure}
 
 \FloatBarrier
 \subsection{10$^{\circ}$ Cone-Cylinder-Flare Measurements}
+PCB and IR measurements have been made on the 10$^{\circ}$ cone-cylinder-flare model so far, with plans for Schlieren and FLDI measurements in the coming months.  Figure \ref{fig:10deg_pcb} plots some of the pressure fluctuation data from the PCB sensors during quiet flow.  Second mode fluctuations are clearly visible on the cone segment at higher Reynolds number (again between 200 and 300 kHz), but are damped out over the cylinder.  On the flare, apparent second mode fluctuations can be seen between 100 and 200 kHz, while lower-frequency fluctuations can be seen around 100 kHz.  The heat transfer measurements taken from IR did not reveal any obvious reattachment heating, so whether these measurements are inside the separation bubble or after reattachment is uncertain.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[PCB on Cone (0.387 m downstream)]{
+		\label{fig:10deg_pcb_5}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_5.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Cylinder (0.511 m downstream)]{
+		\label{fig:10deg_pcb_8}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_8.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.576 m downstream)]{
+		\label{fig:10deg_pcb_11}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_11.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.630 m downstream)]{
+		\label{fig:10deg_pcb_14}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_14.png}
+	}
+	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model}
+	\label{fig:10deg_pcb}
+\end{figure}
+
 \hl{todo}
