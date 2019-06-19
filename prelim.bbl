@@ -1,0 +1,436 @@
+\begin{thebibliography}{10}
+
+\bibitem{white11}
+{F.M.} White.
+\newblock {\em Viscous fluid flow}.
+\newblock McGraw-Hill Higher Education, New York, NY, 2011.
+
+\bibitem{martellucci69}
+{A.} Martellucci, {R. S.} Neff, and {W. H.} True.
+\newblock An experimental investigation of boundary layer transition on a cone
+  at angle of attack.
+\newblock Technical Report AD-A-864-331, Space and Missile System Organization,
+  Sept 1969.
+
+\bibitem{schneider16}
+Steven Schneider.
+\newblock Laminar-turbulent transition: Introduction lecture.
+\newblock Course Lecture, 2016.
+
+\bibitem{reda78}
+{Daniel C.} Reda.
+\newblock Boundary-layer transition experiments on sharp, slender cones in
+  supersonic freeflight.
+\newblock {\em AIAA Journal}, 17(8):803–810, Aug 1979.
+
+\bibitem{schneider01}
+{Steven P.} Schneider.
+\newblock Effects of high-speed tunnel noise on laminar-turbulent transition.
+\newblock {\em Journal of Spacecraft and Rockets}, 38(3):323–333, May-June
+  2001.
+
+\bibitem{babinsky14}
+Holger Babinsky and John Harvey.
+\newblock {\em Shock wave-boundary-layer interactions}.
+\newblock Cambridge University Press, 2014.
+
+\bibitem{settles76}
+{Gary Stuart} Settles.
+\newblock {\em An experimental study of compressible turbulent boundary layer
+  separation at high reynolds numbers}.
+\newblock PhD thesis, Princeton University, Princeton, New Jersey, 1976.
+
+\bibitem{stewartson69}
+{K.} Stewartson and {P. G.} Williams.
+\newblock Self-induced separation.
+\newblock {\em Proceedings of the Royal Society of London. Series A,
+  Mathematical and Physical Sciences}, 312(1509):181--206, Sept 1969.
+
+\bibitem{chapman58}
+{Dean R.} Chapman, {Donald M.} Kuehn, and {Howard K} Larson.
+\newblock Investigation of separated flows in supersonic and subsonic streams
+  with emphasis on the effect of transition.
+\newblock Technical Report 1356, NACA, January 1958.
+
+\bibitem{parziale12}
+Nick Parziale.
+\newblock Reflected shock tunnel noise measurement by focused differential
+  interferometry.
+\newblock {\em AIAA}, June 2012.
+
+\bibitem{parziale13}
+Nick Parziale.
+\newblock {\em Slender-body hypervelocity boundary-layer instability}.
+\newblock PhD thesis, California Institute of Technology, Pasadena, California,
+  2013.
+
+\bibitem{parziale15}
+{N. J} Parziale, {J. E.} Shepherd, and {H. G.} Hornung.
+\newblock Observations of hypervelocity boundary-layer instability.
+\newblock {\em Journal of Fluid Mechanics}, ~781:~87--112, 2015.
+
+\bibitem{fulghum_thesis}
+{Matthew R.} Fulghum.
+\newblock {\em Turbulence measurements in high-speed wind tunnels using
+  focusing laser differential interferometry}.
+\newblock PhD thesis, The Pennsylvania State University, State College,
+  Pennsylvania, 2014.
+
+\bibitem{pedrotti07}
+{F. L.} Pedrotti, {L. S.} Pedrotti, and {L. M.} Pedrotti.
+\newblock {\em Introduction to optics}.
+\newblock Pearson Prentice Hall, 2007.
+
+\bibitem{lawson19}
+{Joel M. } Lawson, {Mallory C. } Neet, {Ilan J.} Grossman, and {Joanna M.}
+  Austin.
+\newblock Characterization of a focused laser differential interferometer.
+\newblock {\em AIAA}, January 2019.
+
+\bibitem{gladstone1863}
+{J. H.} Gladstone and {T. P.} Dale.
+\newblock Researches on the refraction, dispersion, and sensitiveness of
+  liquids.
+\newblock {\em Proceedings of the Royal Society of London}, 12:448–453, Mar
+  1863.
+
+\bibitem{larson60}
+{Howard K.} Larson and {Stephen J., Jr.} Keating.
+\newblock Transition reynolds numbers of separated flows at supersonic speeds.
+\newblock Technical Report D-349, NASA, January 1958.
+
+\bibitem{schaefer62}
+{John W.} Schaefer.
+\newblock {Investigation of Separation and Associated Heat Transfer and
+  Pressure Distribution on Cone-Cylinder-Flare Configurations at Mach Five}.
+\newblock {\em ARS Journal}, 32(5):762--770, May 1962.
+
+\bibitem{becker62}
+{John V.} Becker and {Peter F.} Korycinski.
+\newblock Heat transfer and pressure distribution at a mach number of 6.8 on
+  bodies with conical flares and extensive flow separation.
+\newblock Technical Report D-1260, NASA, April 1962.
+
+\bibitem{ginoux65}
+{Jean J.} Ginoux.
+\newblock Investigation of flow separation over ramps at m$_{\infty}$=3.
+\newblock Technical Report AEDC-TR-65-273, Von Karman Gas Dynamics Facility,
+  Arnold Engineering Development Center, December 1965.
+
+\bibitem{needham66}
+{David A.} Needham and {John L.} Stollery.
+\newblock Boundary layer separation in hypersonic flow.
+\newblock {\em AIAA 4th Aerospace Sciences Meeting}, (66-455), Oct 1966.
+
+\bibitem{roberts70}
+{M. L.} Roberts.
+\newblock {Transitional flow separation upstream of a compression corner}.
+\newblock {\em Journal of Spacecraft and Rockets}, 7(9):1113--1117, sep 1970.
+
+\bibitem{holden77}
+M.~Holden.
+\newblock {Shock wave-turbulent boundary layer interaction in hypersonic flow}.
+\newblock In {\em 15th Aerospace Sciences Meeting}, volume~30, pages
+  1480--1481, Reston, Virigina, jan 1977. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{heffner93}
+K.~Heffner, A.~Chpoun, and J.~Lengrand.
+\newblock {Experimental study of transitional axisymmetric shock-boundary
+  layerinteractions at Mach 5}.
+\newblock In {\em 23rd Fluid Dynamics, Plasmadynamics, and Lasers Conference},
+  Reston, Virigina, jul 1993. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{holden95}
+Michael Holden and Kenneth Chadwick.
+\newblock {Studies of laminar, transitional, and turbulent hypersonic flows
+  over curved compression surfaces}.
+\newblock In {\em 33rd Aerospace Sciences Meeting and Exhibit}, Reston,
+  Virigina, jan 1995. American Institute of Aeronautics and Astronautics.
+
+\bibitem{vandomme03}
+L.~Vandomme, B.~Chanetz, R.~Benay, and J.~Parraud.
+\newblock {Shock Wave Transitional Boundary Layer Interaction in Hypersonic
+  Flow}.
+\newblock In {\em 12th AIAA International Space Planes and Hypersonic Systems
+  and Technologies}, number December, Reston, Virigina, dec 2003. American
+  Institute of Aeronautics and Astronautics.
+
+\bibitem{benay06}
+Richard Benay, Bruno Chanetz, Bruno Mangin, Ludovic Vandomme, and Jean Perraud.
+\newblock {Shock Wave/Transitional Boundary-Layer Interactions in Hypersonic
+  Flow}.
+\newblock {\em AIAA Journal}, 44(6):1243--1254, jun 2006.
+
+\bibitem{balakumar05}
+Ponnampalam Balakumar, Hongwu Zhao, and Harold Atkins.
+\newblock {Stability of Hypersonic Boundary Layers over a Compression Corner}.
+\newblock {\em AIAA Journal}, 43(4):760--767, apr 2005.
+
+\bibitem{bur09}
+R.~Bur and B.~Chanetz.
+\newblock {Experimental study on the PRE-X vehicle focusing on the transitional
+  shock-wave/boundary-layer interactions}.
+\newblock {\em Aerospace Science and Technology}, 13(7):393--401, oct 2009.
+
+\bibitem{estruchsamper12}
+David {Estruch-Samper}, Bharathram Ganapathisubramani, Leon Vanstone, and
+  Richard Hiller.
+\newblock {Axisymmetric flare-induced separation of high-speed transitional
+  boundary layers}.
+\newblock In {\em 50th AIAA Aerospace Sciences Meeting including the New
+  Horizons Forum and Aerospace Exposition}, number January, pages 1--14,
+  Reston, Virigina, jan 2012. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{vanstone13}
+Leon Vanstone, David {Estruch-Samper}, Richard Hillier, and Bharathram
+  Ganapathisubramani.
+\newblock {Shock Induced Separation in Transitional Hypersonic Boundary
+  Layers}.
+\newblock In {\em 43rd Fluid Dynamics Conference}, pages 1--9, Reston,
+  Virginia, jun 2013. American Institute of Aeronautics and Astronautics.
+
+\bibitem{vanstone17}
+Leon Vanstone, David {Estruch-Samper}, Richard Hillier, and Bharathram
+  Ganapathisubramani.
+\newblock {Establishment Times of Hypersonic Shock-Wave/Boundary-Layer
+  Interactions in Intermittent Facilities}.
+\newblock {\em AIAA Journal}, pages 2875--2887, sept 2017.
+
+\bibitem{vanstone19}
+Leon Vanstone and {Noel T.} Clemens.
+\newblock {Upstream and Downstream influence on STBLI Instability}.
+\newblock In {\em AIAA Scitech 2019 Forum}, pages 1--19. American Institute of
+  Aeronautics and Astronautics, jan 2019.
+
+\bibitem{willems13}
+Sebastian Willems and Ali G{\"{u}}lhan.
+\newblock {Experiments on Shock Induced Laminar-Turbulent Transition on a Flat
+  Plate at Mach 6}.
+\newblock {\em 5th European Conference for Aeronautics and Space Sciences},
+  (July), 2013.
+
+\bibitem{sandham14}
+{N. D.} Sandham, E.~Sch\"ulein, A.~Wagner, S.~Willems, and J.~Steelant.
+\newblock {Transitional shock-wave/boundary-layer interactions in hypersonic
+  flo}.
+\newblock {\em Journal of Fluid Mechanics}, 752:349--382, jun 2014.
+
+\bibitem{willems15}
+Sebastian Willems, Ali G\"ulhan, and Johan Steelant.
+\newblock Experiments on the effect of laminar–turbulent transition on the
+  swbli in h2k at mach 6.
+\newblock {\em Experiments in Fluids}, 56(49):1--19, feb 2015.
+
+\bibitem{combs16}
+Christopher~S. Combs, E.~Lara Lash, and John~D. Schmisseur.
+\newblock {Investigation of a Cylinder-Induced Transitional Shock Wave-Boundary
+  Layer Interaction using Laser Diagnostics}.
+\newblock In {\em 32nd AIAA Aerodynamic Measurement Technology and Ground
+  Testing Conference}, number June, pages 1--21, Reston, Virginia, jun 2016.
+  American Institute of Aeronautics and Astronautics.
+
+\bibitem{lash16}
+E.~Lara Lash, Christopher~S. Combs, Phillip~A. Kreth, Emily~A. Beckman, and
+  John~D. Schmisseur.
+\newblock {Developing an Image-Based Analysis of the Dynamics of Transitional
+  Shock Wave-Boundary Layer Interactions}.
+\newblock In {\em 32nd AIAA Aerodynamic Measurement Technology and Ground
+  Testing Conference}, number June, pages 1--15, Reston, Virginia, jun 2016.
+  American Institute of Aeronautics and Astronautics.
+
+\bibitem{lash17}
+E.~L. Lash, Christopher~S. Combs, Phillip~A. Kreth, and John~D. Schmisseur.
+\newblock {Experimental Investigation of a Cylinder-Induced Transitional Shock
+  Wave-Boundary Layer Interaction}.
+\newblock In {\em 55th AIAA Aerospace Sciences Meeting}, number January, pages
+  1--24, Reston, Virginia, jan 2017. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{leidy17}
+Andrew Leidy, Ian Neel, Rodney~D. Bowersox, and John~D. Schmisseur.
+\newblock {Influence of Perturbations on 3-D Hypersonic Shock Laminar Boundary
+  Interactions}.
+\newblock In {\em 55th AIAA Aerospace Sciences Meeting}, number January, pages
+  1--23, Reston, Virginia, jan 2017. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{dwivedi18}
+Anubhav Dwivedi, Sidharth Gs, Graham~V. Candler, Joseph~W. Nichols, and Mihailo
+  Jovanovic.
+\newblock {Input-Output Analysis of Shock Boundary Layer Interaction}.
+\newblock In {\em 2018 Fluid Dynamics Conference}, pages 1--17, Reston,
+  Virginia, jun 2018. American Institute of Aeronautics and Astronautics.
+
+\bibitem{edelman16}
+Joshua Edelman.
+\newblock Secondary instabilities of hypersonic stationary crossflow waves.
+\newblock Master's thesis, Purdue University, West Lafayette, Indiana, 2016.
+
+\bibitem{edelman17}
+Brandon~C. Chynoweth, Josh Edelman, Kathryn Gray, Gregory McKiernan, and
+  Steven~P. Schneider.
+\newblock {Measurements in the Boeing/AFOSR Mach-6 Quiet Tunnel on Hypersonic
+  Boundary-Layer Transition}.
+\newblock In {\em 47th AIAA Fluid Dynamics Conference}, number January, pages
+  1--29, Reston, Virginia, jun 2017. American Institute of Aeronautics and
+  Astronautics.
+
+\bibitem{oberkampf92}
+{William L.} Oberkampf and {Daniel P.} Aeschliman.
+\newblock {Joint computational/experimental aerodynamics research on a
+  hypersonic vehicle. I - Experimental results}.
+\newblock {\em AIAA Journal}, 30(8):2000--2009, aug 1992.
+
+\bibitem{leinemann19}
+Madlen Leinemann, Rolf Radespiel, Federico Mu\~noz, Sebastien Esquieu, Greg
+  McKiernan, and {Steven P.} Schneider.
+\newblock {Boundary Layer Transition on a Generic Model of Control Flaps in
+  Hypersonic Flow}.
+\newblock In {\em AIAA Scitech 2019 Forum}, pages 1--21, Reston, Virginia, jan
+  2019. American Institute of Aeronautics and Astronautics.
+
+\bibitem{smeets71}
+G.~Smeets and A.~George.
+\newblock Gas-dynamic investigations in a shock tube using a highly sensitive
+  interferometer.
+\newblock Technical Report 14/71, Institut Saint-Louis, 1971.
+
+\bibitem{smeets72}
+G.~Smeets.
+\newblock Laser interferometer for high sensitivity measurements on transient
+  phase objects.
+\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 8(2):~186--190, March
+  1972.
+
+\bibitem{smeets73}
+G.~Smeets and A.~George.
+\newblock Laser-differential interferometer applications in gas dynamics.
+\newblock Technical Report 28/73, Institut Saint-Louis, 1973.
+
+\bibitem{smeets77}
+G.~Smeets.
+\newblock Flow diagnostics by laser interferometry.
+\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 13(2):~82--90, March 1977.
+
+\bibitem{laderman76}
+{A. J.} Laderman and {A.} Demetriades.
+\newblock Detection of boundary-layer transition with a laser beam.
+\newblock {\em AIAA}, 14(1):~102--104, January 1976.
+
+\bibitem{ohare85}
+{J. E.} {O'Hare}.
+\newblock A nonperturbing boundary-layer transition detector.
+\newblock {\em SPIE 0569, High Speed Photography, Videography, and Photonics
+  III}, January 1985.
+
+\bibitem{azzazy87}
+M.~Azzazy, D.~Modarress, and {R. M.} Hall.
+\newblock Optical boundary-layer transition detection in a transonic wind
+  tunnel.
+\newblock {\em AlAA 19th Fluid Dynamics, Plasma Dynamics and Lasers
+  Conference}, June 1987.
+
+\bibitem{azzazy89}
+M.~Azzazy, D.~Modarress, and {R. M.} Hall.
+\newblock Optical boundary-layer transition detection in a transonic wind
+  tunnel.
+\newblock {\em AIAA Journal}, 27(4), April 1989.
+
+\bibitem{salyer97}
+{Terry R.} Salyer, {Laura A.} Randall, {Steven H.} Collicott, and {Steven P.}
+  Schneider.
+\newblock Use of laser differential interferometry to study receptivity on a
+  hemisphericalnose at mach 4.
+\newblock {\em 36th AIAA Aerospace Sciences Meeting and Exhibit}, 1997.
+
+\bibitem{salyer00}
+{T. R.} Salyer, {S. H.} Collicott, and {S. P.} Schneider.
+\newblock Feedback stabilized laser differential interferometry for supersonic
+  blunt body receptivity experiments.
+\newblock {\em 38th AIAA Aerospace Sciences Meeting and Exhibit}, January 2000.
+
+\bibitem{salyer02}
+{Terry R.} Salyer.
+\newblock {\em Laser differential interferometry for supersonic blunt body
+  receptivity experiments}.
+\newblock PhD thesis, Purdue University, West Lafayette, Indiana, 2002.
+
+\bibitem{segura07}
+Rodrigo Segura.
+\newblock Oscillations in a forward-facing cavity measured using
+  laser-differential interferometry in a hypersonic quiet tunnel.
+\newblock Master's thesis, Purdue University, West Lafayette, Indiana, 2007.
+
+\bibitem{harris18}
+{Adam J.} Harris, {Phillip A.} Kreth, {Christopher S.} Combs, and {John D.}
+  Schmisseur.
+\newblock Laser differential interferometry and schlieren as an approach to
+  characterizing freestream disturbance levels.
+\newblock {\em AIAA}, January 2018.
+
+\bibitem{parziale_thesis}
+Nick Parziale.
+\newblock {\em Slender-Body Hypervelocity Boundary-Layer Instability}.
+\newblock PhD thesis, California Institute of Technology, Pasadena, California,
+  2013.
+
+\bibitem{fulghum16}
+{Gary S.} Settles and {Matthew R.} Fulghum.
+\newblock The focusing laser differential interferometer, an instrument for
+  localized turbulence measurements in refractive flows.
+\newblock {\em Journal of Fluids Engineering}, ~138, October 2016.
+
+\bibitem{ceruzzi17}
+Andrew Ceruzzi and Christopher Cadou.
+\newblock Turbulent air jet investigation using focused laser differential
+  interferometry.
+\newblock {\em AIAA}, July 2017.
+
+\bibitem{houpt18}
+Alec Houpt and Sergey Leonov.
+\newblock Focused laser differential interferometer for supersonic boundary
+  layer measurements on flat plate geometries.
+\newblock {\em AIAA Aviation Forum}, June 2018.
+
+\bibitem{jewell16}
+{J. S.} Jewell, {N. J.} Parziale, {K. -Y.} Lam, {B. J.} Hagen, and {R. L.}
+  Kimmel.
+\newblock Disturbance and phase speed measurements for shock tubes and
+  hypersonic boundary-layer instability.
+\newblock {\em AIAA Aviation 2016}, June 2016.
+
+\bibitem{jewell19}
+{Joseph S.} Jewell, Ahsan Hameed, {Nicholaus J.} Parziale, and Sivaram
+  Gogineni.
+\newblock Disturbance speed measurements in a circular jet via double focused
+  laser differential interferometry.
+\newblock {\em AIAA}, January 2019.
+
+\bibitem{ceruzzi19}
+Andrew Ceruzzi and Christopher Cadou.
+\newblock Simultaneous velocity and density gradient measurements using
+  two-point focused laser differential interferometry.
+\newblock {\em AIAA}, January 2019.
+
+\bibitem{berridge15}
+{Dennis C.} Berridge.
+\newblock {\em Generating Low-Pressure Shock Waves for Calibrating
+  High-Frequency Pressure Sensors}.
+\newblock PhD thesis, Purdue University, West Lafayette, Indiana, 2015.
+
+\bibitem{wason19}
+{Mark} Wason.
+\newblock Calibration of high-frequency pressure sensors using low-pressure
+  shock waves.
+\newblock Master's thesis, Purdue University, West Lafayette, Indiana, 2019.
+
+\bibitem{sullivan12}
+{J.P.} Sullivan, {S.P.} Schneider, {T.} Liu, {J.} Rubal, {C.} Ward, {J.}
+  Dussling, {C.} Rice, {R.} Foley, {Z.} Cai, {B.} Wang, and {S.} Woodiga.
+\newblock Quantitative global heat transfer in a mach-6 quiet tunnel.
+\newblock Technical Report CR-2012-217331, NASA, February 2012.
+
+\end{thebibliography}
