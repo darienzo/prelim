@@ -128,14 +128,14 @@ Nick Parziale.
 \newblock {\em Journal of Spacecraft and Rockets}, 7(9):1113--1117, sep 1970.
 
 \bibitem{holden77}
-M.~Holden.
+{M.} Holden.
 \newblock {Shock wave-turbulent boundary layer interaction in hypersonic flow}.
-\newblock In {\em 15th Aerospace Sciences Meeting}, volume~30, pages
-  1480--1481, Reston, Virigina, jan 1977. American Institute of Aeronautics and
-  Astronautics.
+\newblock In {\em 15th Aerospace Sciences Meeting}, volume 30, pages
+   1480--1481, Reston, Virigina, jan 1977. American Institute of Aeronautics
+  and Astronautics.
 
 \bibitem{heffner93}
-K.~Heffner, A.~Chpoun, and J.~Lengrand.
+K. Heffner, A. Chpoun, and J. Lengrand.
 \newblock {Experimental study of transitional axisymmetric shock-boundary
   layerinteractions at Mach 5}.
 \newblock In {\em 23rd Fluid Dynamics, Plasmadynamics, and Lasers Conference},
@@ -225,7 +225,7 @@ Sebastian Willems, Ali G\"ulhan, and Johan Steelant.
 \newblock {\em Experiments in Fluids}, 56(49):1--19, feb 2015.
 
 \bibitem{combs16}
-Christopher~S. Combs, E.~Lara Lash, and John~D. Schmisseur.
+Christopher S. Combs, E. Lara Lash, and John D. Schmisseur.
 \newblock {Investigation of a Cylinder-Induced Transitional Shock Wave-Boundary
   Layer Interaction using Laser Diagnostics}.
 \newblock In {\em 32nd AIAA Aerodynamic Measurement Technology and Ground
@@ -233,8 +233,8 @@ Christopher~S. Combs, E.~Lara Lash, and John~D. Schmisseur.
   American Institute of Aeronautics and Astronautics.
 
 \bibitem{lash16}
-E.~Lara Lash, Christopher~S. Combs, Phillip~A. Kreth, Emily~A. Beckman, and
-  John~D. Schmisseur.
+E. Lara Lash, Christopher S. Combs, Phillip A. Kreth, Emily A. Beckman, and
+  John D. Schmisseur.
 \newblock {Developing an Image-Based Analysis of the Dynamics of Transitional
   Shock Wave-Boundary Layer Interactions}.
 \newblock In {\em 32nd AIAA Aerodynamic Measurement Technology and Ground
@@ -270,8 +270,8 @@ Joshua Edelman.
 \newblock Master's thesis, Purdue University, West Lafayette, Indiana, 2016.
 
 \bibitem{edelman17}
-Brandon~C. Chynoweth, Josh Edelman, Kathryn Gray, Gregory McKiernan, and
-  Steven~P. Schneider.
+Brandon C. Chynoweth, Josh Edelman, Kathryn Gray, Gregory McKiernan, and
+  Steven P. Schneider.
 \newblock {Measurements in the Boeing/AFOSR Mach-6 Quiet Tunnel on Hypersonic
   Boundary-Layer Transition}.
 \newblock In {\em 47th AIAA Fluid Dynamics Conference}, number January, pages
@@ -299,10 +299,10 @@ G.~Smeets and A.~George.
 \newblock Technical Report 14/71, Institut Saint-Louis, 1971.
 
 \bibitem{smeets72}
-G.~Smeets.
+G. Smeets.
 \newblock Laser interferometer for high sensitivity measurements on transient
   phase objects.
-\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 8(2):~186--190, March
+\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 8(2): 186--190, March
   1972.
 
 \bibitem{smeets73}
@@ -311,14 +311,14 @@ G.~Smeets and A.~George.
 \newblock Technical Report 28/73, Institut Saint-Louis, 1973.
 
 \bibitem{smeets77}
-G.~Smeets.
+G. Smeets.
 \newblock Flow diagnostics by laser interferometry.
-\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 13(2):~82--90, March 1977.
+\newblock {\em IEEE Trans. Aerosp. Electron. Syst.}, 13(2): 82--90, March 1977.
 
 \bibitem{laderman76}
 {A. J.} Laderman and {A.} Demetriades.
 \newblock Detection of boundary-layer transition with a laser beam.
-\newblock {\em AIAA}, 14(1):~102--104, January 1976.
+\newblock {\em AIAA}, 14(1): 102--104, January 1976.
 
 \bibitem{ohare85}
 {J. E.} {O'Hare}.
@@ -381,7 +381,7 @@ Nick Parziale.
 {Gary S.} Settles and {Matthew R.} Fulghum.
 \newblock The focusing laser differential interferometer, an instrument for
   localized turbulence measurements in refractive flows.
-\newblock {\em Journal of Fluids Engineering}, ~138, October 2016.
+\newblock {\em Journal of Fluids Engineering},  138, October 2016.
 
 \bibitem{ceruzzi17}
 Andrew Ceruzzi and Christopher Cadou.
@@ -414,18 +414,6 @@ Andrew Ceruzzi and Christopher Cadou.
 \newblock Simultaneous velocity and density gradient measurements using
   two-point focused laser differential interferometry.
 \newblock {\em AIAA}, January 2019.
-
-\bibitem{berridge15}
-{Dennis C.} Berridge.
-\newblock {\em Generating Low-Pressure Shock Waves for Calibrating
-  High-Frequency Pressure Sensors}.
-\newblock PhD thesis, Purdue University, West Lafayette, Indiana, 2015.
-
-\bibitem{wason19}
-{Mark} Wason.
-\newblock Calibration of high-frequency pressure sensors using low-pressure
-  shock waves.
-\newblock Master's thesis, Purdue University, West Lafayette, Indiana, 2019.
 
 \bibitem{sullivan12}
 {J.P.} Sullivan, {S.P.} Schneider, {T.} Liu, {J.} Rubal, {C.} Ward, {J.}
