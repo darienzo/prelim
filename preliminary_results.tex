@@ -200,12 +200,52 @@ PCB and IR measurements have been made on the 10$^{\circ}$ cone-cylinder-flare m
 		\label{fig:10deg_pcb_14}
 		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_14.png}
 	}
-	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model}
-	\label{fig:10deg_pcb}
+	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model in quiet flow}
+	\label{fig:10deg_pcb_quiet}
 \end{figure}
 
-Based on the pressure spectra, the flow appears to remain laminar across the entire model for all quiet conditions up to the maximum quiet stagnation pressure.  In noisy conditions, the flow appears turbulent at or shortly after the compression corner, depending on the stagnation pressure.  At the lowest pressure in noisy flow (31 psia), frequency peaks between 50-100 kHz appeared 0.605 m downstream and persisted for the remained of the model.  At 70 psia, these peaks appear at the downstream end of the cylinder and the beginning of the flare, but are not visible after 0.534 m downstream.
+Based on the pressure spectra (see Figures \ref{fig:10deg_pcb_quiet} and \ref{fig:10deg_pcb_noisy}), the flow appears to remain laminar across the entire model for all quiet conditions up to the maximum quiet stagnation pressure.  In noisy conditions, the flow appears turbulent at or shortly after the compression corner, depending on the stagnation pressure.  At the lowest pressure in noisy flow (\num{2.76e6}/m), frequency peaks between 50-100 kHz appeared 0.605 m downstream and persisted for the remained of the model.  At \num{6.10e6}/m, these peaks appear at the downstream end of the cylinder and the beginning of the flare, but are not visible after 0.534 m downstream.
 
-No clear reattachment heating was seen in the quiet runs or the low pressure noisy runs.  This result is consistent with the observations of Schaefer and Ferguson for their 10$^{\circ}$ flare with laminar separation in Mach 5 flow \cite{schaefer62}.  For the noisy cases with a stagnation pressure above 70 psia, a heat transfer peak was seen around 0.53 m downstream, with a similar pattern to that seen by Schaefer and Ferguson with transitional and turbulent separation.
+\begin{figure}[!htb]
+	\centering
+	\subfigure[PCB on Cone (0.387 m downstream)]{
+		\label{fig:10deg_noisy_5}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_5_all.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Cylinder (0.511 m downstream)]{
+		\label{fig:10deg_noisy_8}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_8_all.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.576 m downstream)]{
+		\label{fig:10deg_noisy_11}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_11_all.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[PCB on Flare (0.630 m downstream)]{
+		\label{fig:10deg_noisy_14}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_14_all.png}
+	}
+	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model in noisy flow}
+	\label{fig:10deg_pcb_noisy}
+\end{figure}
+
+Figure \ref{fig:10deg_ht} plots the nondimensionalized heat transfer for quiet and noisy runs at various Reynolds numbers.  No clear reattachment heating was seen in the quiet runs or the low pressure noisy runs.  This result is consistent with the observations of Schaefer and Ferguson for their 10$^{\circ}$ flare with laminar separation in Mach 5 flow \cite{schaefer62}.  Based on heating trends, all quiet runs except for the highest two Reynolds numbers appear laminar.  Quiet flow runs at and above \num{1.18e7}/m might be beginning to transition due to their increased heat transfer profiles.  It is unclear why quiet runs at or below \num{3.34e6}/m also show increased heating.  For the noisy cases with a Reynolds number above \num{7.22e6}/m, a heat transfer peak was seen around 0.535 m downstream, with a similar pattern to that seen by Schaefer and Ferguson with transitional and turbulent separation.  Noisy runs with Reynolds numbers above \num{6.50e6}/m seem to be turbulent all along the cylinder and flare, while Reynolds numbers of \num{6.10e6}/m and \num{6.50e6}/m seem to have been transitional starting on the cylinder.  Noisy runs at or below \num{3.71e6}/m seem to be laminar on the cylinder but transitional along the flare.  It is uncertain why the run at \num{2.79e6}/m has much lower heating throughout.
+
+\begin{figure}[!htb]
+	\centering
+	\subfigure[Quiet Flow]{
+		\label{fig:ht_quiet_nondim}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/ht_quiet_nondim.png}
+	}%
+	\hskip 0.25truein
+	\subfigure[Noisy Flow]{
+		\label{fig:ht_noisy_nondim}
+		\includegraphics[width=0.45\textwidth]{figures/10deg/ht_noisy_nondim.png}
+	}
+	\caption{Nondimensional heat transfer profiles along 10$^{\circ}$ cone-cylinder-flare model}
+	\label{fig:10deg_ht}
+\end{figure}
 
 \hl{todo}

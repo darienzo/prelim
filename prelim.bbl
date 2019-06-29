@@ -67,7 +67,7 @@ Nick Parziale.
 \bibitem{parziale15}
 {N. J} Parziale, {J. E.} Shepherd, and {H. G.} Hornung.
 \newblock Observations of hypervelocity boundary-layer instability.
-\newblock {\em Journal of Fluid Mechanics}, ~781:~87--112, 2015.
+\newblock {\em Journal of Fluid Mechanics},  781: 87--112, 2015.
 
 \bibitem{fulghum_thesis}
 {Matthew R.} Fulghum.
@@ -150,7 +150,7 @@ Michael Holden and Kenneth Chadwick.
   Virigina, jan 1995. American Institute of Aeronautics and Astronautics.
 
 \bibitem{vandomme03}
-L.~Vandomme, B.~Chanetz, R.~Benay, and J.~Parraud.
+L. Vandomme, B. Chanetz, R. Benay, and J. Parraud.
 \newblock {Shock Wave Transitional Boundary Layer Interaction in Hypersonic
   Flow}.
 \newblock In {\em 12th AIAA International Space Planes and Hypersonic Systems
@@ -169,7 +169,7 @@ Ponnampalam Balakumar, Hongwu Zhao, and Harold Atkins.
 \newblock {\em AIAA Journal}, 43(4):760--767, apr 2005.
 
 \bibitem{bur09}
-R.~Bur and B.~Chanetz.
+R. Bur and B. Chanetz.
 \newblock {Experimental study on the PRE-X vehicle focusing on the transitional
   shock-wave/boundary-layer interactions}.
 \newblock {\em Aerospace Science and Technology}, 13(7):393--401, oct 2009.
@@ -213,7 +213,7 @@ Sebastian Willems and Ali G{\"{u}}lhan.
   (July), 2013.
 
 \bibitem{sandham14}
-{N. D.} Sandham, E.~Sch\"ulein, A.~Wagner, S.~Willems, and J.~Steelant.
+{N. D.} Sandham, E. Sch\"ulein, A. Wagner, S. Willems, and J. Steelant.
 \newblock {Transitional shock-wave/boundary-layer interactions in hypersonic
   flo}.
 \newblock {\em Journal of Fluid Mechanics}, 752:349--382, jun 2014.
@@ -242,7 +242,7 @@ E. Lara Lash, Christopher S. Combs, Phillip A. Kreth, Emily A. Beckman, and
   American Institute of Aeronautics and Astronautics.
 
 \bibitem{lash17}
-E.~L. Lash, Christopher~S. Combs, Phillip~A. Kreth, and John~D. Schmisseur.
+E. L. Lash, Christopher S. Combs, Phillip A. Kreth, and John D. Schmisseur.
 \newblock {Experimental Investigation of a Cylinder-Induced Transitional Shock
   Wave-Boundary Layer Interaction}.
 \newblock In {\em 55th AIAA Aerospace Sciences Meeting}, number January, pages
@@ -250,7 +250,7 @@ E.~L. Lash, Christopher~S. Combs, Phillip~A. Kreth, and John~D. Schmisseur.
   Astronautics.
 
 \bibitem{leidy17}
-Andrew Leidy, Ian Neel, Rodney~D. Bowersox, and John~D. Schmisseur.
+Andrew Leidy, Ian Neel, Rodney D. Bowersox, and John D. Schmisseur.
 \newblock {Influence of Perturbations on 3-D Hypersonic Shock Laminar Boundary
   Interactions}.
 \newblock In {\em 55th AIAA Aerospace Sciences Meeting}, number January, pages
@@ -258,7 +258,7 @@ Andrew Leidy, Ian Neel, Rodney~D. Bowersox, and John~D. Schmisseur.
   Astronautics.
 
 \bibitem{dwivedi18}
-Anubhav Dwivedi, Sidharth Gs, Graham~V. Candler, Joseph~W. Nichols, and Mihailo
+Anubhav Dwivedi, Sidharth Gs, Graham V. Candler, Joseph W. Nichols, and Mihailo
   Jovanovic.
 \newblock {Input-Output Analysis of Shock Boundary Layer Interaction}.
 \newblock In {\em 2018 Fluid Dynamics Conference}, pages 1--17, Reston,
@@ -285,7 +285,7 @@ Brandon C. Chynoweth, Josh Edelman, Kathryn Gray, Gregory McKiernan, and
 \newblock {\em AIAA Journal}, 30(8):2000--2009, aug 1992.
 
 \bibitem{leinemann19}
-Madlen Leinemann, Rolf Radespiel, Federico Mu\~noz, Sebastien Esquieu, Greg
+Madlen Leinemann, Rolf Radespiel, Federico Mu\ noz, Sebastien Esquieu, Greg
   McKiernan, and {Steven P.} Schneider.
 \newblock {Boundary Layer Transition on a Generic Model of Control Flaps in
   Hypersonic Flow}.
@@ -293,7 +293,7 @@ Madlen Leinemann, Rolf Radespiel, Federico Mu\~noz, Sebastien Esquieu, Greg
   2019. American Institute of Aeronautics and Astronautics.
 
 \bibitem{smeets71}
-G.~Smeets and A.~George.
+G. Smeets and A. George.
 \newblock Gas-dynamic investigations in a shock tube using a highly sensitive
   interferometer.
 \newblock Technical Report 14/71, Institut Saint-Louis, 1971.
@@ -306,7 +306,7 @@ G. Smeets.
   1972.
 
 \bibitem{smeets73}
-G.~Smeets and A.~George.
+G. Smeets and A. George.
 \newblock Laser-differential interferometer applications in gas dynamics.
 \newblock Technical Report 28/73, Institut Saint-Louis, 1973.
 
@@ -327,14 +327,14 @@ G. Smeets.
   III}, January 1985.
 
 \bibitem{azzazy87}
-M.~Azzazy, D.~Modarress, and {R. M.} Hall.
+M. Azzazy, D. Modarress, and {R. M.} Hall.
 \newblock Optical boundary-layer transition detection in a transonic wind
   tunnel.
 \newblock {\em AlAA 19th Fluid Dynamics, Plasma Dynamics and Lasers
   Conference}, June 1987.
 
 \bibitem{azzazy89}
-M.~Azzazy, D.~Modarress, and {R. M.} Hall.
+M. Azzazy, D. Modarress, and {R. M.} Hall.
 \newblock Optical boundary-layer transition detection in a transonic wind
   tunnel.
 \newblock {\em AIAA Journal}, 27(4), April 1989.
