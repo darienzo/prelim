@@ -170,23 +170,23 @@ PCB, TSP, and some FLDI measurements have been made on the 3.5$^{\circ}$ cone-cy
 	\label{fig:3_5deg_pcb}
 \end{figure}
 
-Heat transfer measurements from TSP generally followed the trend computed by STABL while moving downstream, with an increase in heat transfer immediately after the compression corner until a roughly stable value is reached.  However, measurements were higher than the computed values and an increase in heat transfer not predicted by STABL could generally be seen along the last 4 cm of the model.  These heat transfer results were quite noisy and sometimes inconsistent; obtaining measurements through IR with a PEEK model should improve the results and offer a better comparison to computations.
+Heat transfer measurements from TSP generally followed the trend computed by STABL while moving downstream, with a slight increase in heat transfer immediately after the compression corner until a roughly stable value is reached (see Figure \ref{fig:3_5deg_ht}).  However, measurements were higher than the computed values and an increase in heat transfer not predicted by STABL could generally be seen along the last 4 cm of the model.  These heat transfer results were quite noisy and sometimes inconsistent; obtaining measurements through IR with a PEEK model should improve the results and offer a better comparison to computations.
 
 FLDI measurements were taken below PCB 15, 0.727 m downstream of the nosetip, at various distances normal to the model.  Their power spectra generally reveal a single frequency peak at a slightly lower frequency than seen by PCB 15.  Figure \ref{fig:3_5deg_run7} shows an example PSD from PCB 15 as well as from the FLDI during the same run.  It is uncertain why there is a mismatch in peak frequency; along the flare the second mode frequency remains the same moving downstream, so it most likely is not due to downstream misalignment.  The FLDI peak frequency remained the same (around 108 kHz) for each off-surface distance, while the PCB peaks remained around 120 kHz for PCBs 13 through 17.
 
 \begin{figure}[!htb]
 	\centering
-	\subfigure[PSD for PCB 15]{
-		\label{fig:3_5deg_run7_pcb}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/run7_pcb.png}
+	\subfigure[Nondimentional heat transfer along cylinder-flare (compression corner at 526 mm downstream)]{
+		\label{fig:3_5deg_ht}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/ht_nondim.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[PSD for FLDI with beams located 0.53 mm off the surface]{
-		\label{fig:3_5deg_run7_fldi}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/run7_fldi.png}
+	\subfigure[PSD for PCB 15 and FLDI with beams located 0.53 mm off the surface]{
+		\label{fig:3_5deg_run7}
+		\includegraphics[width=0.45\textwidth]{figures/3_5deg/run7.png}
 	}
-	\caption{PCB and FLDI power spectral densities}
-	\label{fig:3_5deg_run7}
+	\caption{Heat transfer and PCB and FLDI power spectral densities}
+	\label{fig:3_5deg_ht_fldi}
 \end{figure}
 
 \FloatBarrier
