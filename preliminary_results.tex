@@ -12,15 +12,16 @@ The first test performed on the FLDI was to determine whether the interferometer
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[No tunnel windows (setup A)]{
 		\label{fig:tone_psds}
-		\includegraphics[width=0.45\textwidth]{figures/sine_tones.png}
+		\includegraphics[width=0.6\textwidth]{figures/sine_tones.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[Tunnel windows (setup D)]{
 		\label{fig:sine_tones_window}
-		\includegraphics[width=0.45\textwidth]{figures/sine_tones_window.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/sine_tones_window.png}
+	}}
 	\caption{PSDs in response to pure sine tones of various frequencies}
 	\label{fig:acoustic_meas}
 \end{figure}
@@ -36,32 +37,34 @@ Figure \ref{fig:spatial_rms} shows the normalized phase change measured by the F
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[RMS of phase change normalized by maximum value]{
 		\label{fig:spatial_rms}
-		\includegraphics[width=0.45\textwidth]{figures/z_sensitivity_norm.png}
+		\includegraphics[width=0.6\textwidth]{figures/z_sensitivity_norm.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}, replotted]{
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}, replotted from digitized data]{
 		\label{fig:spatial_rms_fulghum}
-		\includegraphics[width=0.45\textwidth]{figures/fulghum_z.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/fulghum_z.png}
+	}}
 	\caption{Normalized RMS of phase change caused by a small turbulent jet translated along the optical axis.}
 	\label{fig:spatial_sensitivity}
 \end{figure}
 
-The spatial sensitivity along the $x$-axis, perpendicular to the optical axis as well as the plane of beam separation is summarized in Figure \ref{fig:spatial_x_rms}.  Note that the air jet had a nozzle of 1 mm, so the sensitivity could not be measured much smaller than that physical constraint.  The actual beam widths, however, were less than 50 $\mu$m, so the actual $x$-axis sensitivity is likely on that scale as no signal should be obtainable by the FLDI where no laser is present.  As before, the test was repeated for several $y$ values between 1 and 7 mm and the trends found were similar to those seen by Fulghum \cite{fulghum16,fulghum_thesis} and Ceruzzi \cite{ceruzzi17}.  Figure \ref{fig:spatial_x_rms_fulghum} shows the results Fulghum got from a similar test.  As before, both tests show that, with increasing distance from the beams, the normalized RMS of the phase change decreases and widens.  Additionally, when the nozzle gets close enough to the beams, there is a dip in signal near $z=0$ mm due to the FLDI measuring the potential core of the turbulent jet.  In this core, the flow is not yet turbulent, and the fluctuations are therefore decreased.  However, as the nozzle moves away from the beams, the fluctuation measurements become gaussian.
+The spatial sensitivity along the $x$-axis, perpendicular to the optical axis as well as the plane of beam separation is summarized in Figure \ref{fig:spatial_x_rms}.  Note that the air jet had a nozzle of 1 mm, so the sensitivity could not be measured more accurately that physical constraint.  The actual beam widths, however, were less than 50 $\mu$m, so the actual $x$-axis sensitivity is likely on that scale as no signal should be obtainable by the FLDI outside of the beam profile areas.  As before, the test was repeated for several $y$ values between 1 and 7 mm and the trends found were similar to those seen by Fulghum \cite{fulghum16,fulghum_thesis} and Ceruzzi \cite{ceruzzi17}.  Figure \ref{fig:spatial_x_rms_fulghum} shows the results Fulghum got from a similar test.  As before, both tests show that, with increasing distance from the beams, the normalized RMS of the phase change decreases and widens.  Additionally, when the nozzle gets close enough to the beams, there is a dip in signal near $z=0$ mm due to the FLDI measuring the potential core of the turbulent jet.  In this core, the flow is not yet turbulent, and the fluctuations are therefore decreased.  However, as the nozzle moves away from the beams, the fluctuation measurements become gaussian.
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[RMS of phase change normalized by area under the curve]{
 		\label{fig:spatial_x_rms}
-		\includegraphics[width=0.45\textwidth]{figures/x_sensitivity_norm.png}
+		\includegraphics[width=0.6\textwidth]{figures/x_sensitivity_norm.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}, replotted]{
+	\subfigure[Normalized RMS found by Fulghum \cite{fulghum_thesis}, replotted from digitized data]{
 		\label{fig:spatial_x_rms_fulghum}
-		\includegraphics[width=0.45\textwidth]{figures/fulghum_x.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/fulghum_x.png}
+	}}
 	\caption{Normalized RMS of phase change caused by a small turbulent jet translated perpendicular to optical axis.  Note that Fulghum's $y$-axis is equivalent to the $x$-axis in this research.}
 	\label{fig:spatial_x_sensitivity}
 \end{figure}
@@ -77,24 +80,23 @@ To get an overall picture of the spatial sensitivity for the simple FLDI, a comp
 
 \FloatBarrier
 \subsection{With Tunnel Windows}
-Figure \ref{fig:sensitivity} compares the optical axis sensitivity of the traditional FLDI (setup A) and the BAM6QT FLDI (setup C).  The normalized data is from the $y=4$ mm air jet test.  A Lorentz curve was fitted to the data to allow for extrapolation at further locations.  The "sensitivity region", defined by a $1/e$ falloff of the signal, was seen to be about 35 mm for the traditional FLDI setup, but stretched out to nearly 65 mm for the BAM6QT version.  It is believed that this extension of the sensitivity region is due to the nonuniformity of the beams after they pass through the tunnel windows; the Plexiglas\texttrademark\ material is not optical grade, and as the beams are expanded before the windows they must pass through a not-insignificant portion of the window.  This traversal leads to localized hot-spots in the beams' intensities, which remain distinct in the two beams at further locations from the focus despite the beams' overlap.
+Figure \ref{fig:sensitivity} compares the optical axis sensitivity of the traditional FLDI (setup A) and the BAM6QT FLDI (setup C).  The normalized data is from the $y=4$ mm air-jet test.  A Lorentz curve was fitted to the data to allow for extrapolation at further locations.  The "sensitivity region", defined by a $1/e$ falloff of the signal, was seen to be about 35 mm for the traditional FLDI setup, but stretched out to nearly 65 mm for the BAM6QT version.  It is believed that this extension of the sensitivity region is due to the nonuniformity of the beams after they pass through the tunnel windows.  The Plexiglas\texttrademark\ material is not optical grade, and as the beams are expanded before the windows they must pass through a not-insignificant portion of the window, distorting the beams.  This distortion leads to localized hot-spots in the beams' intensities, which remain distinct in the two beams at further locations from the focus despite the beams' overlap.  These hot-spots can be seen in Figure \ref{fig:beam_foci}, which shows images of the focal points of the FLDI beams for the traditional and BAM6QT versions.  The traditional version maintains gaussian beams at the foci, while the beam profiles for the BAM6QT version is distorted.  Additionally, the BAM6QT foci are not as small and circular as the traditional ones; the traditional foci measured around 26 $\mu$m across with a 168 $\mu$m separation while the BAM6QT foci were between 50 and 100 $\mu$m across with a 103 $\mu$m separation.
 
 \begin{figure}[!htb]
 \centering
+\makebox[\linewidth][c]{%
 \subfigure[Simple FLDI setup sensitivity (setup A)]{
 	\label{fig:fldi_sensitivity}
-	\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm.png}
+	\includegraphics[width=0.6\textwidth]{figures/z_sens_4mm.png}
 }%
 \hskip 0.25truein
 \subfigure[BAM6QT FLDI setup sensitivity (setup D)]{
 	\label{fig:window_sensitivity}
-	\includegraphics[width=0.45\textwidth]{figures/z_sens_4mm_window.png}
-}
+	\includegraphics[width=0.6\textwidth]{figures/z_sens_4mm_window.png}
+}}
 \caption{FLDI signal response to jet traversing along optical axis}
 \label{fig:sensitivity}
 \end{figure}
-
-Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams for the traditional and BAM6QT versions.  The traditional version maintains gaussian beams at the foci, while the beam profiles for the BAM6QT version is distorted.  Additionally, the BAM6QT foci are not as small and circular as the traditional ones; the traditional foci measured around 26 $\mu$m across with a 168 $\mu$m separation while the BAM6QT foci were between 50 and 100 $\mu$m across with a 103 $\mu$m separation.  Distortions acquired by traversing the Plexiglas\texttrademark\ windows causes the "hot spots" seen in Figure \ref{fig:window_foci}.  The presence of these hot spots is believed to be the cause of the widened sensitivity region for the BAM6QT FLDI.
 
 \begin{figure}[!htb]
 	\centering
@@ -112,152 +114,160 @@ Figure \ref{fig:beam_foci} shows images of the focal points of the FLDI beams fo
 \end{figure}
 
 \FloatBarrier
-\subsection{FLDI Validation through 7$^{\circ}$ Straight Cone Measurements}
-To validate the FLDI in the BAM6QT, a 7$^{\circ}$ straight cone with a sharp nosetip was used as a test model.  This geometry has been extensively studied and has a simple, well-defined flow field that can be computed by STABL.  PCB sensors were installed along the model surface to help zero the angle of attack and to compare fluctuation measurements with the FLDI.  The interferometer beams were placed directly below PCB 4, 0.3762 m downstream, at varying distances normal to the model surface.  The intent of this test was to measure the varying amplitudes of the density fluctuations off-the-surface and compare those to the scaled computed eigenfunctions from STABL.
+\subsection{FLDI Validation via 7$^{\circ}$ Straight Cone Measurements}
+To validate the FLDI in the BAM6QT, a 7$^{\circ}$ straight cone with a sharp nosetip was used as a test model.  This geometry has been extensively studied and has a simple, well-defined flow field that can be computed by STABL.  PCB sensors were installed along the model surface to help zero the angle of attack and to compare fluctuation measurements with the FLDI.  The interferometer beams were placed directly below PCB 4, 0.3762 m downstream of the tip, at varying distances normal to the model surface.  The beams were parallel to the optical table.  The intent of this test was to measure the varying amplitudes of the density fluctuations off-the-surface and compare those to the scaled computed eigenfunctions from STABL.
 
-Figure \ref{fig:cone_quiet_135_3d} plots the FLDI power spectral densities at various heights off the model in quiet flow at a stagnation pressure of 135 psia.  The frequency peak at 260 kHz can be seen to grow to a maximum at 1.25 mm normal to the surface, where it starts to decrease until the freestream is reached beyond 2.50 mm.  These spectra are plotted along the same axes in Figure \ref{fig:cone_psds_photoreceiver_135} to directly compare their relative peaks.  Figure \ref{fig:cone_quiet_eig_135} shows the computed STABL estimation along with the integrated peak amplitudes (integrated from 220 kHz to 320 kHz).  The STABL results were scaled to match the peak measured amplitude, as the initial disturbance amplitude cannot be measured to input into the computation.  The experimental results show good agreement with both the peak location off the surface, as well as the general shape of the eigenfunction.
+Figure \ref{fig:cone_quiet_135_3d} plots the FLDI power spectral densities at various heights off the model in quiet flow at a stagnation pressure of 135 psia.  The frequency peak at 260 kHz can be seen to grow to a maximum at 1.25 mm normal to the surface, where it starts to decrease until the freestream is reached beyond 2.50 mm.  These spectra are plotted along the same axes in Figure \ref{fig:cone_psds_photoreceiver_135} to directly compare their relative peaks.  Figure \ref{fig:cone_quiet_eig_135} shows the computed STABL estimation along with the integrated peak amplitudes (integrated from 220 kHz to 320 kHz).  The STABL results were scaled to match the peak measured amplitude.  The experimental results show good agreement with both the peak location off the surface, as well as the general shape of the eigenfunction.
 
 \begin{figure}[!htb]
 	\centering
 	\includegraphics[width=0.75\textwidth]{figures/cone/quiet_135_3d2.png}
-	\caption{FLDI power spectral densities plotted at the distanced off the model surface they were measured at}
+	\caption{FLDI power spectral densities plotted at the distanced off the model surface they were measured at $Re=$\num{1.15e7}/m}
 	\label{fig:cone_quiet_135_3d}
 \end{figure}
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[FLDI PSDs highlighting frequency peak amplitude variation with distance from model surface]{
 		\label{fig:cone_psds_photoreceiver_135}
-		\includegraphics[width=0.45\textwidth]{figures/cone/psds_photoreceiver_135.png}
+		\includegraphics[width=0.6\textwidth]{figures/cone/psds_photoreceiver_135.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[Integrated measured peak amplitudes compared to computed estimation]{
 		\label{fig:cone_quiet_eig_135}
-		\includegraphics[width=0.45\textwidth]{figures/cone/quiet_eig_135.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/cone/quiet_eig_135.png}
+	}}
 	\caption{FLDI PSD measurements and STABL computations}
 	\label{fig:cone_135_fldi}
 \end{figure}
 
-While in general the FLDI results agreed with expectations, repeatability runs revealed some uncertainty with voltage calibration.  Two features of the BAM6QT together are believed to be the cause of this uncertainty during a run.  First is the curvature and optical impurity of the windows, which make the calibration values dependent on the particular location at which the beams traverse.  Second is tunnel movement at the initiation of, and vibration during, a run.  Independently, neither of these features is a problem for the FLDI.  If the windows were optically imperfect and curved, but the tunnel did not move, the calibration taken before the run would be valid throughout.  Additionally, if the tunnel moved but the windows were flat and of optical grade, their movement would not affect the FLDI voltages, and therefore the calibration would again be consistent.  However, with both features present,the uncertainty in the calibration is much higher.  To determine if the calibration is valid for each individual data segment, the noise floor at the high frequency end of the FLDI PSD (around 4-5 MHz) is studied.  If this floor is at a similar level as during other times of the run and during other runs, the calibration is generally accepted as valid for the particular set of data, and otherwise cannot be accurately used.
+The relative distance between FLDI data points was determined by directly measuring the beam displacement with the beam profiler after moving the micrometers for the first Wollaston, second mirror, and $x$-axis focusing lens a known distance.  Measured displacements have a standard deviation of 15 $\mu$m for 500 $\mu$m micrometer movements.  The absolute displacement from the model surface was found by traversing the beams until they clipped the model, and then shifting them away until the surface was no longer seen in the beam profile at the second window.  This method is imprecise, and can cause uncertainty in the absolute displacement by as much as half the vertical beamwidth, which was 120 $\mu$m for this case.  Therefore, the uncertainty in the peak fluctuation location at 1.25 mm, as measured by the FLDI is as high as 100 $\mu$m, which is an 8\% error.
+
+While in general the FLDI results agreed with expectations, repeatability runs revealed some uncertainty with the voltage calibration.  Two features of the BAM6QT together are believed to be the cause of this uncertainty during a run.  First is the curvature and optical distortion of the windows, which make the calibration values dependent on the particular location at which the beams traverse.  The second is tunnel movement at the initiation of a run, along with vibration.  Independently, neither of these features is a problem for the FLDI.  If the windows were optically imperfect and curved, but the tunnel did not move, the calibration taken before the run would be valid throughout.  Additionally, if the tunnel moved but the windows were flat and of optical grade, their movement would not affect the FLDI voltages, and therefore the calibration would again be consistent.  However, with both features present,the uncertainty in the calibration is much higher.  To determine if the calibration is valid for each individual data segment, the noise floor at the high frequency end of the FLDI PSD (around 4-5 MHz) is studied.  If this floor is at a similar level as during other times of the run and during other runs, the calibration is generally accepted as valid for the particular set of data, otherwise it cannot be accurately used.  In approximately one third of runs made, this floor is seen to be a decade or higher at the time of interest than in other runs, preventing any quantitative conclusion from being drawn from the data.
 
 \FloatBarrier
 \subsection{3.5$^{\circ}$ Cone-Cylinder-Flare Measurements}
-PCB, TSP, and some FLDI measurements have been made on the 3.5$^{\circ}$ cone-cylinder-flare model in quiet flow.  All quiet runs provided primarily laminar flow with transition only potentially occurring at the very end of the model (where a slight increase in heat transfer was seen).  Figure \ref{fig:3_5deg_pcb} displays some of the PCB pressure fluctuation measurements at various Reynolds numbers and downstream positions.  Second mode fluctuations are apparent on the cone section between 200 and 300 kHz at Reynolds numbers \num{9.99e6}/m and above.  It appears that the fluctuations from second mode along the flare (found between 100 and 150 kHz) seem to have transmitted upstream to the cone and cylinder segments, most likely through electrical interference.  The second mode is damped along the cylinder, and amplified again along the flare.  The fluctuation peaks increase in amplitude and peak frequency with increasing Reynolds number both on the cone and on the flare.
+PCB, TSP, and some FLDI measurements have been made on the 3.5$^{\circ}$ cone-cylinder-flare model in quiet flow.  All quiet runs provided primarily laminar flow with transition only potentially occurring at the very end of the model (where a slight increase in heat transfer was seen).  Figure \ref{fig:3_5deg_pcb} displays some of the PCB pressure fluctuation measurements at various Reynolds numbers and downstream positions.  Second-mode fluctuations are apparent on the cone section between 200 and 300 kHz at Reynolds numbers \num{9.99e6}/m and above, and on the flare between 100 and 150 kHz at Reynolds numbers \num{8.50e6}/m and above.  It appears that the flare second mode fluctuations seem to have transmitted upstream to the cone and cylinder segments, most likely through electrical interference, causing peaks to be seen between 100 and 150 kHz on the cone and cylinder sections.  The second mode is damped along the cylinder (between 200 and 250 kHz), and amplified again along the flare.  The fluctuation peaks increase in amplitude and peak frequency with increasing Reynolds number both on the cone and on the flare.
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Cone (0.387 m downstream)]{
 		\label{fig:3_5deg_pcb_5}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb5.png}
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/pcb5.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Cylinder (0.511 m downstream)]{
 		\label{fig:3_5deg_pcb_8}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb8.png}
-	}%
-	\hskip 0.25truein
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/pcb8.png}
+	}}\\%
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Flare (0.600 m downstream)]{
 		\label{fig:3_5deg_pcb_11}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb11.png}
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/pcb11.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Flare (0.701 m downstream)]{
 		\label{fig:3_5deg_pcb_13}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/pcb13.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/pcb13.png}
+	}}
 	\caption{Pressure fluctuations along 3.5$^{\circ}$ cone-cylinder-flare model}
 	\label{fig:3_5deg_pcb}
 \end{figure}
 
-Heat transfer measurements from TSP generally followed the trend computed by STABL while moving downstream, with a slight increase in heat transfer immediately after the compression corner until a roughly stable value is reached (see Figure \ref{fig:3_5deg_ht}).  However, measurements were higher than the computed values and an increase in heat transfer not predicted by STABL could generally be seen along the last 4 cm of the model.  These heat transfer results were quite noisy and sometimes inconsistent; obtaining measurements through IR with a PEEK model should improve the results and offer a better comparison to computations.
+Heat transfer measurements from TSP generally followed the trend computed by Dr. Esquieu in STABL while moving downstream, with a slight increase in heat transfer immediately after the compression corner until a roughly stable value is reached (see Figure \ref{fig:3_5deg_ht}).  However, measurements were higher than the computed values and an increase in heat transfer not predicted by STABL could generally be seen along the last 4 cm of the model.  These heat transfer results were quite noisy and sometimes inconsistent; obtaining measurements through IR with a PEEK model should improve the results and offer a better comparison to computations.
 
-FLDI measurements were taken below PCB 15, 0.727 m downstream of the nosetip, at various distances normal to the model.  Their power spectra generally reveal a single frequency peak at a slightly lower frequency than seen by PCB 15.  Figure \ref{fig:3_5deg_run7} shows an example PSD from PCB 15 as well as from the FLDI during the same run.  It is uncertain why there is a mismatch in peak frequency; along the flare the second mode frequency remains the same moving downstream, so it most likely is not due to downstream misalignment.  The FLDI peak frequency remained the same (around 108 kHz) for each off-surface distance, while the PCB peaks remained around 120 kHz for PCBs 13 through 17.
+FLDI measurements were taken below PCB 15, 0.727 m downstream of the nosetip, at various distances normal to the model.  Their power spectra generally reveal a single frequency peak at a slightly lower frequency than seen by PCB 15.  Figure \ref{fig:3_5deg_run7} shows an example PSD from PCB 15 as well as from the FLDI during the same run.  It is uncertain why there is a mismatch in peak frequency; along the flare the second-mode frequency remains the same moving downstream, so it most likely is not due to downstream misalignment.  The FLDI peak frequency remained the same (around 108 kHz) for each off-surface distance, while the PCB peaks remained around 120 kHz for PCBs 13 through 17.
 
 \begin{figure}[!htb]
 	\centering
-	\subfigure[Nondimentional heat transfer along cylinder-flare (compression corner at 526 mm downstream)]{
+	\makebox[\linewidth][c]{%
+	\subfigure[Nondimensional measured heat transfer along cylinder-flare (compression corner at 526 mm downstream)]{
 		\label{fig:3_5deg_ht}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/ht_nondim.png}
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/ht_nondim.png}
 	}%
 	\hskip 0.25truein
-	\subfigure[PSD for PCB 15 and FLDI with beams located 0.53 mm off the surface]{
+	\subfigure[PCB and FLDI PSDs 0.727 m downstream with beams located 0.53 mm off the surface]{
 		\label{fig:3_5deg_run7}
-		\includegraphics[width=0.45\textwidth]{figures/3_5deg/run7.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/3_5deg/run7.png}
+	}}
 	\caption{Heat transfer and PCB and FLDI power spectral densities}
 	\label{fig:3_5deg_ht_fldi}
 \end{figure}
 
 \FloatBarrier
 \subsection{10$^{\circ}$ Cone-Cylinder-Flare Measurements}
-PCB and IR measurements have been made on the 10$^{\circ}$ cone-cylinder-flare model in both conventional noisy and quiet flow, with plans for FLDI measurements in the coming months.  Figure \ref{fig:10deg_pcb_quiet} plots some of the pressure fluctuation data from the PCB sensors during quiet flow.  Second mode fluctuations are clearly visible on the cone segment at higher Reynolds number (again between 200 and 300 kHz), but are damped out over the cylinder.  On the flare, apparent second mode fluctuations can be seen between 100 and 200 kHz, while lower-frequency fluctuations can be seen around 100 kHz.  The heat transfer measurements taken from IR did not reveal any obvious reattachment heating, so whether these measurements are inside the separation bubble or after reattachment is uncertain.
+PCB and IR measurements have been made on the 10$^{\circ}$ cone-cylinder-flare model in both conventional noisy and quiet flow, with plans for FLDI measurements in the coming months.  All runs shown were at a zero degree angle of attack, with second-mode peak frequencies on the upstream PCB sensors within 1.3\% of the average peak frequency.  Figure \ref{fig:10deg_pcb_quiet} plots some of the pressure-fluctuation data from the PCB sensors during quiet flow.  Second-mode fluctuations are clearly visible on the cone segment at higher Reynolds number (again between 200 and 300 kHz), but are damped out over the cylinder.  On the flare, apparent second mode fluctuations can be seen between 170 and 250 kHz, while lower-frequency fluctuations can be seen around 100 kHz.  The apparent second-mode fluctuations increase in amplitude and frequency with increasing Reynolds number, with the lower frequency fluctuations increase in amplitude but remain stationary with peak frequency.  These lower frequency peaks appear to be traveling waves, as the four farthest downstream PCBs show high coherence in their frequency range.  The heat transfer measurements taken using the IR camera did not reveal any obvious reattachment heating, so whether these measurements are inside the separation bubble or after reattachment is uncertain; however, computations by Dr. Esquieu place the bubble between 0.465 and 0.575 m downstream at the maximum quiet stagnation pressure.  Based on the quiet flow pressure spectra, the flow appears to remain laminar across the entire model for all Reynolds numbers up to the maximum quiet stagnation pressure.
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Cone (0.387 m downstream)]{
 		\label{fig:10deg_pcb_5}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_5.png}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/pcb_5.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Cylinder (0.511 m downstream)]{
 		\label{fig:10deg_pcb_8}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_8.png}
-	}%
-	\hskip 0.25truein
+		\includegraphics[width=0.6\textwidth]{figures/10deg/pcb_8.png}
+	}}\\%
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Flare (0.576 m downstream)]{
 		\label{fig:10deg_pcb_11}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_11.png}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/pcb_11.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Flare (0.630 m downstream)]{
 		\label{fig:10deg_pcb_14}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/pcb_14.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/pcb_14.png}
+	}}
 	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model in quiet flow}
 	\label{fig:10deg_pcb_quiet}
 \end{figure}
 
-Based on the pressure spectra (see Figures \ref{fig:10deg_pcb_quiet} and \ref{fig:10deg_pcb_noisy}), the flow appears to remain laminar across the entire model for all quiet conditions up to the maximum quiet stagnation pressure.  Apparent second mode peaks can be seen on the flare in the 200-250 kHz range, while additional fluctuations are seen around 100-150 kHz.  The apparent second mode fluctuations increase in amplitude and frequency with increasing Reynolds number, with the lower frequency fluctuations increase in amplitude but remain stationary with peak frequency.  In noisy conditions, the flow appears turbulent at or shortly after the compression corner, depending on the stagnation pressure.  At the lowest pressure in noisy flow (\num{2.76e6}/m), frequency peaks between 50-100 kHz appeared 0.605 m downstream and persisted for the remained of the model.  At \num{6.10e6}/m, these peaks appear at the downstream end of the cylinder and the beginning of the flare, but are not visible after 0.534 m downstream.
+In noisy conditions (Figure \ref{fig:10deg_pcb_noisy}), the flow appears turbulent at or shortly after the compression corner, depending on the stagnation pressure.  The second mode can again be seen on the cone with peaks between 110 and 140 kHz for Reynolds numbers below \num{3.71e6}/m peaks between 160 and 200 kHz fore Reynolds numbers above \num{6.10e6}/m.  At the lowest pressure in noisy flow (\num{2.76e6}/m), frequency peaks between 50-100 kHz appeared 0.605 m downstream and persisted for the remained of the model.  At \num{6.10e6}/m, these peaks appear at the downstream end of the cylinder and the beginning of the flare, but are not visible after 0.534 m downstream.  A peak near 11 kHz seen along the flare may be attributed to the high-pass filter associated with the PCB sensors.
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Cone (0.387 m downstream)]{
 		\label{fig:10deg_noisy_5}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_5_all.png}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/noisy_5_all.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Cylinder (0.511 m downstream)]{
 		\label{fig:10deg_noisy_8}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_8_all.png}
-	}%
-	\hskip 0.25truein
+		\includegraphics[width=0.6\textwidth]{figures/10deg/noisy_8_all.png}
+	}}\\%
+	\makebox[\linewidth][c]{%
 	\subfigure[PCB on Flare (0.576 m downstream)]{
 		\label{fig:10deg_noisy_11}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_11_all.png}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/noisy_11_all.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[PCB on Flare (0.630 m downstream)]{
 		\label{fig:10deg_noisy_14}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/noisy_14_all.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/noisy_14_all.png}
+	}}
 	\caption{Pressure fluctuations along 10$^{\circ}$ cone-cylinder-flare model in noisy flow}
 	\label{fig:10deg_pcb_noisy}
 \end{figure}
 
-Figure \ref{fig:10deg_ht} plots the nondimensionalized heat transfer for quiet and noisy runs at various Reynolds numbers.  No clear reattachment heating was seen in the quiet runs or the low pressure noisy runs.  This result is consistent with the observations of Schaefer and Ferguson for their 10$^{\circ}$ flare with laminar separation in Mach 5 flow \cite{schaefer62}.  Based on heating trends, all quiet runs except for the highest two Reynolds numbers appear laminar.  Quiet flow runs at and above \num{1.18e7}/m might be beginning to transition due to their increased heat transfer profiles.  It is unclear why quiet runs at or below \num{3.34e6}/m also show increased heating.  For the noisy cases with a Reynolds number above \num{7.22e6}/m, a heat transfer peak was seen around 0.535 m downstream, with a similar pattern to that seen by Schaefer and Ferguson with transitional and turbulent separation.  Noisy runs with Reynolds numbers above \num{6.50e6}/m seem to be turbulent all along the cylinder and flare, while Reynolds numbers of \num{6.10e6}/m and \num{6.50e6}/m seem to have been transitional starting on the cylinder.  Noisy runs at or below \num{3.71e6}/m seem to be laminar on the cylinder but transitional along the flare.  It is uncertain why the run at \num{2.79e6}/m has much lower heating throughout.
+Figure \ref{fig:10deg_ht} plots the nondimensionalized heat transfer for quiet and noisy runs at various Reynolds numbers.  No clear reattachment heating was seen in the quiet runs or the low pressure noisy runs.  This result is consistent with the observations of Schaefer and Ferguson for their 10$^{\circ}$ flare with laminar separation in Mach 5 flow \cite{schaefer62}.  Based on heating trends, all quiet runs except for the highest two Reynolds numbers appear laminar.  Quiet flow runs at and above \num{1.18e7}/m might be beginning to transition due to their increased heat transfer profiles.  It is unclear why quiet runs at or below \num{3.34e6}/m also show increased heating.  For the noisy cases with a Reynolds number above \num{7.22e6}/m, a heat transfer peak was seen around 0.533 m downstream (around 7 mm from the corner), with a similar pattern to that seen by Schaefer and Ferguson with transitional and turbulent separation.  Noisy runs with Reynolds numbers above \num{6.50e6}/m seem to be turbulent all along the cylinder and flare, while Reynolds numbers of \num{6.10e6}/m and \num{6.50e6}/m seem to have been transitional starting on the cylinder.  Noisy runs at or below \num{3.71e6}/m seem to be laminar on the cylinder but transitional along the flare.  It is uncertain why the run at \num{2.79e6}/m has much lower heating throughout.
 
 \begin{figure}[!htb]
 	\centering
+	\makebox[\linewidth][c]{%
 	\subfigure[Quiet Flow]{
 		\label{fig:ht_quiet_nondim}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/ht_quiet_nondim.png}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/ht_quiet_nondim.png}
 	}%
 	\hskip 0.25truein
 	\subfigure[Noisy Flow]{
 		\label{fig:ht_noisy_nondim}
-		\includegraphics[width=0.45\textwidth]{figures/10deg/ht_noisy_nondim.png}
-	}
+		\includegraphics[width=0.6\textwidth]{figures/10deg/ht_noisy_nondim.png}
+	}}
 	\caption{Nondimensional heat transfer profiles along 10$^{\circ}$ cone-cylinder-flare model}
 	\label{fig:10deg_ht}
 \end{figure}
